@@ -1,0 +1,11 @@
+id: adrian-cotta-arc
+name: Adrian Cotta-Arc
+type: character
+team: ""
+categories: [Arc]
+base_stats:
+  health: 150
+  armor: 10
+  damage: 54
+  healing: 0
+  speed: 5

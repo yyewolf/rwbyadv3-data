@@ -1,0 +1,11 @@
+id: mercury-black
+name: Mercury Black
+type: character
+team: ""
+categories: [Cinder's Faction]
+base_stats:
+  health: 195
+  armor: 20
+  damage: 40
+  healing: 0
+  speed: 5

@@ -1,0 +1,11 @@
+id: tock
+name: Tock
+type: character
+team: ""
+categories: [Salem's Inner Circle]
+base_stats:
+  health: 172
+  armor: 25
+  damage: 55
+  healing: 0
+  speed: 5

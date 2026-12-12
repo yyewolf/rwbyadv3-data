@@ -1,0 +1,15 @@
+id: kali-belladonna
+name: Kali Belladonna
+type: character
+team: ""
+categories: [Parenting Team]
+base_stats:
+  health: 175
+  armor: 28
+  damage: 42
+  healing: 10
+  speed: 5
+variants:
+- id: kali-belladonna/summer
+  name: Kali Belladonna Summer Edition
+  categories: [Parenting Team, Summer]

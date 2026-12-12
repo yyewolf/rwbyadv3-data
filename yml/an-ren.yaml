@@ -1,0 +1,15 @@
+id: an-ren
+name: An Ren
+type: character
+team: ""
+categories: [Parenting Team]
+base_stats:
+  health: 175
+  armor: 25
+  damage: 40
+  healing: 10
+  speed: 5
+variants:
+- id: an-ren/summer
+  name: An Ren Summer Edition
+  categories: [Parenting Team, Summer]

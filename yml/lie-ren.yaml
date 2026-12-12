@@ -1,0 +1,18 @@
+id: lie-ren
+name: Lie Ren
+type: character
+team: JNPR
+categories: [Team JNPR]
+base_stats:
+  health: 175
+  armor: 25
+  damage: 40
+  healing: 10
+  speed: 5
+variants:
+- id: lie-ren/halloween
+  name: Lie Ren Halloween Edition
+  categories: [Team JNPR, Halloween]
+- id: lie-ren/xmas
+  name: Lie Ren Christmas Edition
+  categories: [Team JNPR, Christmas]

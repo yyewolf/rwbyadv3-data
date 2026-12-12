@@ -1,0 +1,11 @@
+id: lil-miss-malachite
+name: Lil Miss Malachite
+type: character
+team: ""
+categories: ["/"]
+base_stats:
+  health: 180
+  armor: 15
+  damage: 45
+  healing: 0
+  speed: 5

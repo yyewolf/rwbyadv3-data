@@ -1,0 +1,11 @@
+id: xanthe-rumpole
+name: Xanthe Rumpole
+type: character
+team: ""
+categories: [Shade Academy, Ozpin's Group]
+base_stats:
+  health: 0
+  armor: 0
+  damage: 0
+  healing: 0
+  speed: 0

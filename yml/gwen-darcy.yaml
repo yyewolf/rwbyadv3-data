@@ -1,0 +1,15 @@
+id: gwen-darcy
+name: Gwen Darcy
+type: character
+team: NDGO
+categories: [Team NDGO]
+base_stats:
+  health: 140
+  armor: 5
+  damage: 50
+  healing: 0
+  speed: 5
+variants:
+- id: gwen-darcy/summer
+  name: Gwen Darcy Summer Edition
+  categories: [Team NDGO, Summer]

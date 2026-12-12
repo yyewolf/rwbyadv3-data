@@ -1,0 +1,11 @@
+id: vine-zeki
+name: Vine Zeki
+type: character
+team: ""
+categories: [Ace Operatives]
+base_stats:
+  health: 170
+  armor: 15
+  damage: 54
+  healing: 0
+  speed: 5

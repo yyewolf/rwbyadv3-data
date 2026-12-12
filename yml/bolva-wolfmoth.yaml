@@ -1,0 +1,11 @@
+id: bolva-wolfmoth
+name: Bolva Wolfmoth
+type: character
+team: ""
+categories: [OC Contest (Team WWZA)]
+base_stats:
+  health: 160
+  armor: 15
+  damage: 52
+  healing: 0
+  speed: 5

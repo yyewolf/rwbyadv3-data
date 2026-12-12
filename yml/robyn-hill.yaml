@@ -1,0 +1,11 @@
+id: robyn-hill
+name: Robyn Hill
+type: character
+team: ""
+categories: [Happy Huntresses]
+base_stats:
+  health: 170
+  armor: 15
+  damage: 50
+  healing: 0
+  speed: 5

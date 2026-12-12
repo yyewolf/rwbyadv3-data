@@ -1,0 +1,36 @@
+id: pyrrha-nikos
+name: Pyrrha Nikos
+type: character
+team: JNPR
+categories: [Team JNPR]
+base_stats:
+  health: 200
+  armor: 28
+  damage: 48
+  healing: 0
+  speed: 5
+variants:
+- id: pyrrha-nikos/cny
+  name: Pyrrha Nikos Chinese New Year Edition
+  categories: [Team JNPR, Chinese New Year]
+- id: pyrrha-nikos/easter
+  name: Pyrrha Nikos Easter Edition
+  categories: [Team JNPR, Easter]
+- id: pyrrha-nikos/halloween
+  name: Pyrrha Nikos Halloween Edition
+  categories: [Team JNPR, Halloween]
+- id: pyrrha-nikos/halloween-v2
+  name: Pyrrha Nikos Halloween V2 Edition
+  categories: [Team JNPR, Halloween V2]
+- id: pyrrha-nikos/summer
+  name: Pyrrha Nikos Summer Edition
+  categories: [Team JNPR, Summer]
+- id: pyrrha-nikos/summer-v2
+  name: Pyrrha Nikos Summer V2 Edition
+  categories: [Team JNPR, Summer V2]
+- id: pyrrha-nikos/valentines-day
+  name: Pyrrha Nikos Valentine's Day Edition
+  categories: [Team JNPR, Valentine's Day]
+- id: pyrrha-nikos/xmas
+  name: Pyrrha Nikos Christmas Edition
+  categories: [Team JNPR, Christmas]

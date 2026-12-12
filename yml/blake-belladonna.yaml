@@ -1,0 +1,33 @@
+id: blake-belladonna
+name: Blake Belladonna
+type: character
+team: RWBY
+categories: [Team RWBY]
+base_stats:
+  health: 150
+  armor: 25
+  damage: 50
+  healing: 10
+  speed: 7
+variants:
+- id: blake-belladonna/cny
+  name: Blake Belladonna Chinese New Year Edition
+  categories: [Team RWBY, Chinese New Year]
+- id: blake-belladonna/easter
+  name: Blake Belladonna Easter Edition
+  categories: [Team RWBY, Easter]
+- id: blake-belladonna/halloween
+  name: Blake Belladonna Halloween Edition
+  categories: [Team RWBY, Halloween]
+- id: blake-belladonna/halloween-v2
+  name: Blake Belladonna Halloween V2 Edition
+  categories: [Team RWBY, Halloween V2]
+- id: blake-belladonna/summer
+  name: Blake Belladonna Summer Edition
+  categories: [Team RWBY, Summer]
+- id: blake-belladonna/summer-v2
+  name: Blake Belladonna Summer V2 Edition
+  categories: [Team RWBY, Summer V2]
+- id: blake-belladonna/xmas
+  name: Blake Belladonna Christmas Edition
+  categories: [Team RWBY, Christmas]

@@ -1,0 +1,11 @@
+id: james-ironwood
+name: James Ironwood
+type: character
+team: ""
+categories: [Headmasters]
+base_stats:
+  health: 190
+  armor: 15
+  damage: 45
+  healing: 0
+  speed: 5

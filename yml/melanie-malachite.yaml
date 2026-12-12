@@ -1,0 +1,18 @@
+id: melanie-malachite
+name: Melanie Malachite
+type: character
+team: ""
+categories: [Junior's Club]
+base_stats:
+  health: 148
+  armor: 16
+  damage: 45
+  healing: 0
+  speed: 5
+variants:
+- id: melanie-malachite/summer
+  name: Melanie Malachite Summer Edition
+  categories: [Junior's Club, Summer]
+- id: melanie-malachite/xmas
+  name: Melanie Malachite Christmas Edition
+  categories: [Junior's Club, Christmas]

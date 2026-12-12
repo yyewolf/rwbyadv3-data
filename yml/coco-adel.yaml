@@ -1,0 +1,18 @@
+id: coco-adel
+name: Coco Adel
+type: character
+team: CFVY
+categories: [Team CFVY]
+base_stats:
+  health: 162
+  armor: 12
+  damage: 60
+  healing: 0
+  speed: 5
+variants:
+- id: coco-adel/easter
+  name: Coco Adel Easter Edition
+  categories: [Team CFVY, Easter]
+- id: coco-adel/summer
+  name: Coco Adel Summer Edition
+  categories: [Team CFVY, Summer]

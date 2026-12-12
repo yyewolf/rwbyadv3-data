@@ -1,0 +1,18 @@
+id: jaune-arc
+name: Jaune Arc
+type: character
+team: JNPR
+categories: [Team JNPR]
+base_stats:
+  health: 200
+  armor: 50
+  damage: 20
+  healing: 20
+  speed: 5
+variants:
+- id: jaune-arc/halloween
+  name: Jaune Arc Halloween Edition
+  categories: [Team JNPR, Halloween]
+- id: jaune-arc/summer
+  name: Jaune Arc Summer Edition
+  categories: [Team JNPR, Summer]

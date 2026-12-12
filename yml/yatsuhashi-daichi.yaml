@@ -1,0 +1,11 @@
+id: yatsuhashi-daichi
+name: Yatsuhashi Daichi
+type: character
+team: CFVY
+categories: [Team CFVY]
+base_stats:
+  health: 220
+  armor: 60
+  damage: 30
+  healing: 0
+  speed: 5

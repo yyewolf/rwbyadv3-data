@@ -1,0 +1,33 @@
+id: weiss-schnee
+name: Weiss Schnee
+type: character
+team: RWBY
+categories: [Team RWBY]
+base_stats:
+  health: 150
+  armor: 13
+  damage: 50
+  healing: 0
+  speed: 5
+variants:
+- id: weiss-schnee/cny
+  name: Weiss Schnee Chinese New Year Edition
+  categories: [Team RWBY, Chinese New Year]
+- id: weiss-schnee/easter
+  name: Weiss Schnee Easter Edition
+  categories: [Team RWBY, Easter]
+- id: weiss-schnee/halloween
+  name: Weiss Schnee Halloween Edition
+  categories: [Team RWBY, Halloween]
+- id: weiss-schnee/halloween-v2
+  name: Weiss Schnee Halloween V2 Edition
+  categories: [Team RWBY, Halloween V2]
+- id: weiss-schnee/summer
+  name: Weiss Schnee Summer Edition
+  categories: [Team RWBY, Summer]
+- id: weiss-schnee/summer-v2
+  name: Weiss Schnee Summer V2 Edition
+  categories: [Team RWBY, Summer V2]
+- id: weiss-schnee/xmas
+  name: Weiss Schnee Christmas Edition
+  categories: [Team RWBY, Christmas]

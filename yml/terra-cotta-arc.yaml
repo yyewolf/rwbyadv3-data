@@ -1,0 +1,11 @@
+id: terra-cotta-arc
+name: Terra Cotta-Arc
+type: character
+team: ""
+categories: [Arc]
+base_stats:
+  health: 160
+  armor: 10
+  damage: 50
+  healing: 0
+  speed: 5

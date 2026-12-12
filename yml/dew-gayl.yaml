@@ -1,0 +1,15 @@
+id: dew-gayl
+name: Dew Gayl
+type: character
+team: NDGO
+categories: [Team NDGO]
+base_stats:
+  health: 140
+  armor: 5
+  damage: 50
+  healing: 0
+  speed: 5
+variants:
+- id: dew-gayl/summer
+  name: Dew Gayl Summer Edition
+  categories: [Team NDGO, Summer]

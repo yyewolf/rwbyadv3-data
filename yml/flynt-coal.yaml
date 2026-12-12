@@ -1,0 +1,11 @@
+id: flynt-coal
+name: Flynt Coal
+type: character
+team: FNKI
+categories: [Team FNKI]
+base_stats:
+  health: 160
+  armor: 12
+  damage: 42
+  healing: 0
+  speed: 5

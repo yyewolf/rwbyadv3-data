@@ -1,0 +1,11 @@
+id: tyrian-callows
+name: Tyrian Callows
+type: character
+team: ""
+categories: [Salem's Inner Circle]
+base_stats:
+  health: 185
+  armor: 21
+  damage: 54
+  healing: 0
+  speed: 5

@@ -1,0 +1,15 @@
+id: reese-chloris
+name: Reese Chloris
+type: character
+team: ABRN
+categories: [Team ABRN]
+base_stats:
+  health: 170
+  armor: 15
+  damage: 50
+  healing: 0
+  speed: 5
+variants:
+- id: reese-chloris/summer
+  name: Reese Chloris Summer Edition
+  categories: [Team ABRN, Summer]

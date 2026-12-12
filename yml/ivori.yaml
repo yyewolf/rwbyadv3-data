@@ -1,0 +1,11 @@
+id: ivori
+name: Ivori
+type: character
+team: FNKI
+categories: [Team FNKI]
+base_stats:
+  health: 150
+  armor: 15
+  damage: 43
+  healing: 0
+  speed: 5

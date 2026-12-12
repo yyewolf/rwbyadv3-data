@@ -1,0 +1,11 @@
+id: joanna-greenleaf
+name: Joanna Greenleaf
+type: character
+team: ""
+categories: [Happy Huntresses]
+base_stats:
+  health: 180
+  armor: 20
+  damage: 43
+  healing: 0
+  speed: 5

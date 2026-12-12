@@ -1,0 +1,11 @@
+id: hazel-rainart
+name: Hazel Rainart
+type: character
+team: ""
+categories: [Salem's Inner Circle]
+base_stats:
+  health: 190
+  armor: 25
+  damage: 40
+  healing: 0
+  speed: 5

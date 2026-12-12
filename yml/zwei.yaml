@@ -1,0 +1,11 @@
+id: zwei
+name: Zwei
+type: character
+team: ""
+categories: [Zwei]
+base_stats:
+  health: 165
+  armor: 16
+  damage: 58
+  healing: 11
+  speed: 5

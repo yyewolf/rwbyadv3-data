@@ -1,0 +1,42 @@
+id: yang-xiao-long
+name: Yang Xiao Long
+type: character
+team: RWBY
+categories: [Team RWBY]
+base_stats:
+  health: 170
+  armor: 30
+  damage: 40
+  healing: 0
+  speed: 5
+variants:
+- id: yang-xiao-long/birthday
+  name: Yang Xiao Long Birthday Edition
+  categories: [Team RWBY, Birthday]
+  base_stats:
+    health: 173
+    armor: 30
+    damage: 40
+    healing: 0
+    speed: 5
+- id: yang-xiao-long/cny
+  name: Yang Xiao Long Chinese New Year Edition
+  categories: [Team RWBY, Chinese New Year]
+- id: yang-xiao-long/easter
+  name: Yang Xiao Long Easter Edition
+  categories: [Team RWBY, Easter]
+- id: yang-xiao-long/halloween
+  name: Yang Xiao Long Halloween Edition
+  categories: [Team RWBY, Halloween]
+- id: yang-xiao-long/halloween-v2
+  name: Yang Xiao Long Halloween V2 Edition
+  categories: [Team RWBY, Halloween V2]
+- id: yang-xiao-long/summer
+  name: Yang Xiao Long Summer Edition
+  categories: [Team RWBY, Summer]
+- id: yang-xiao-long/summer-v2
+  name: Yang Xiao Long Summer V2 Edition
+  categories: [Team RWBY, Summer V2]
+- id: yang-xiao-long/xmas
+  name: Yang Xiao Long Christmas Edition
+  categories: [Team RWBY, Christmas]

@@ -1,0 +1,15 @@
+id: amber
+name: Amber
+type: character
+team: ""
+categories: [Maiden]
+base_stats:
+  health: 155
+  armor: 10
+  damage: 54
+  healing: 0
+  speed: 5
+variants:
+- id: amber/summer
+  name: Amber Summer Edition
+  categories: [Maiden, Summer]

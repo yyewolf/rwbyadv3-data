@@ -1,0 +1,11 @@
+id: brawnz-ni
+name: Brawnz Ni
+type: character
+team: BRNZ
+categories: [Team BRNZ]
+base_stats:
+  health: 157
+  armor: 13
+  damage: 42
+  healing: 0
+  speed: 5

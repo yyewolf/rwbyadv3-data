@@ -1,0 +1,11 @@
+id: summer-rose
+name: Summer Rose
+type: character
+team: STRQ
+categories: [Team STRQ]
+base_stats:
+  health: 150
+  armor: 12
+  damage: 54
+  healing: 0
+  speed: 5

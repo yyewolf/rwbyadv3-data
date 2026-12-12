@@ -1,0 +1,18 @@
+id: ilia-amitola
+name: Ilia Amitola
+type: character
+team: ""
+categories: [White Fang]
+base_stats:
+  health: 170
+  armor: 12
+  damage: 52
+  healing: 0
+  speed: 5
+variants:
+- id: ilia-amitola/cny
+  name: Ilia Amitola Chinese New Year Edition
+  categories: [White Fang, Chinese New Year]
+- id: ilia-amitola/summer
+  name: Ilia Amitola Summer Edition
+  categories: [White Fang, Summer]

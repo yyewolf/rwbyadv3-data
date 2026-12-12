@@ -1,0 +1,11 @@
+id: peter-port
+name: Peter Port
+type: character
+team: ""
+categories: [Teachers]
+base_stats:
+  health: 200
+  armor: 20
+  damage: 41
+  healing: 0
+  speed: 5

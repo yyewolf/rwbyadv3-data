@@ -1,0 +1,11 @@
+id: young-salem
+name: Young Salem
+type: character
+team: ""
+categories: [Salem's Inner Circle]
+base_stats:
+  health: 160
+  armor: 15
+  damage: 53
+  healing: 0
+  speed: 5

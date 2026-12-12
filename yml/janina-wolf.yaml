@@ -1,0 +1,27 @@
+id: janina-wolf
+name: Janina Wolf
+type: character
+team: ""
+categories: [OC Contest (Team WWZA)]
+base_stats:
+  health: 170
+  armor: 15
+  damage: 50
+  healing: 0
+  speed: 5
+variants:
+- id: janina-wolf/cny
+  name: Janina Wolf Chinese New Year Edition
+  categories: [OC Contest (Team WWZA), Chinese New Year]
+- id: janina-wolf/easter
+  name: Janina Wolf Easter Edition
+  categories: [OC Contest (Team WWZA), Easter]
+- id: janina-wolf/halloween
+  name: Janina Wolf Halloween Edition
+  categories: [OC Contest (Team WWZA), Halloween]
+- id: janina-wolf/summer
+  name: Janina Wolf Summer Edition
+  categories: [OC Contest (Team WWZA), Summer]
+- id: janina-wolf/xmas
+  name: Janina Wolf Christmas Edition
+  categories: [OC Contest (Team WWZA), Christmas]

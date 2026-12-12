@@ -1,0 +1,11 @@
+id: negative-blake
+name: Negative Blake
+type: character
+team: ""
+categories: [Dream White Fang]
+base_stats:
+  health: 0
+  armor: 0
+  damage: 0
+  healing: 0
+  speed: 0

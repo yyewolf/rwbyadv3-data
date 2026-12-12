@@ -1,0 +1,21 @@
+id: winter-schnee
+name: Winter Schnee
+type: character
+team: ""
+categories: [Schnee Family]
+base_stats:
+  health: 170
+  armor: 12
+  damage: 52
+  healing: 0
+  speed: 5
+variants:
+- id: winter-schnee/easter
+  name: Winter Schnee Easter Edition
+  categories: [Schnee Family, Easter]
+- id: winter-schnee/summer
+  name: Winter Schnee Summer Edition
+  categories: [Schnee Family, Summer]
+- id: winter-schnee/summer-v2
+  name: Winter Schnee Summer V2 Edition
+  categories: [Schnee Family, Summer V2]

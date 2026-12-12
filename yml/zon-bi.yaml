@@ -1,0 +1,11 @@
+id: zon-bi
+name: Zon Bi
+type: character
+team: ""
+categories: [OC Contest (Team WWZA)]
+base_stats:
+  health: 150
+  armor: 12
+  damage: 54
+  healing: 0
+  speed: 5

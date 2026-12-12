@@ -1,0 +1,11 @@
+id: harriet-bree
+name: Harriet Bree
+type: character
+team: ""
+categories: [Ace Operatives]
+base_stats:
+  health: 175
+  armor: 20
+  damage: 48
+  healing: 0
+  speed: 5

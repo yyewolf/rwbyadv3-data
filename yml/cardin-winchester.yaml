@@ -1,0 +1,11 @@
+id: cardin-winchester
+name: Cardin Winchester
+type: character
+team: CRDL
+categories: [Team CRDL]
+base_stats:
+  health: 185
+  armor: 18
+  damage: 52
+  healing: 0
+  speed: 5

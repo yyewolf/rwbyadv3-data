@@ -1,0 +1,15 @@
+id: arslan-altan
+name: Arslan Altan
+type: character
+team: ABRN
+categories: [Team ABRN]
+base_stats:
+  health: 175
+  armor: 15
+  damage: 47
+  healing: 0
+  speed: 5
+variants:
+- id: arslan-altan/summer
+  name: Arslan Altan Summer Edition
+  categories: [Team ABRN, Summer]

@@ -1,0 +1,11 @@
+id: arthur-watts
+name: Arthur Watts
+type: character
+team: ""
+categories: [Salem's Inner Circle]
+base_stats:
+  health: 165
+  armor: 22
+  damage: 58
+  healing: 0
+  speed: 5

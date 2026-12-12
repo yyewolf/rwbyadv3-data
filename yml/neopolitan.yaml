@@ -1,0 +1,27 @@
+id: neopolitan
+name: Neopolitan
+type: character
+team: ""
+categories: [Cinder's Faction]
+base_stats:
+  health: 187
+  armor: 15
+  damage: 55
+  healing: 0
+  speed: 9
+variants:
+- id: neopolitan/cny
+  name: Neopolitan Chinese New Year Edition
+  categories: [Cinder's Faction, Chinese New Year]
+- id: neopolitan/easter
+  name: Neopolitan Easter Edition
+  categories: [Cinder's Faction, Easter]
+- id: neopolitan/halloween-v2
+  name: Neopolitan Halloween V2 Edition
+  categories: [Cinder's Faction, Halloween V2]
+- id: neopolitan/summer
+  name: Neopolitan Summer Edition
+  categories: [Cinder's Faction, Summer]
+- id: neopolitan/xmas
+  name: Neopolitan Christmas Edition
+  categories: [Cinder's Faction, Christmas]

@@ -1,0 +1,11 @@
+id: may-marigold
+name: May Marigold
+type: character
+team: ""
+categories: [Happy Huntresses]
+base_stats:
+  health: 170
+  armor: 20
+  damage: 50
+  healing: 0
+  speed: 5

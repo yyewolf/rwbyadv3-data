@@ -1,0 +1,11 @@
+id: whitley-schnee
+name: Whitley Schnee
+type: character
+team: ""
+categories: [Schnee Family]
+base_stats:
+  health: 150
+  armor: 10
+  damage: 56
+  healing: 0
+  speed: 5

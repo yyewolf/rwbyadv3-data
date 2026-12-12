@@ -1,0 +1,11 @@
+id: salem
+name: Salem
+type: character
+team: ""
+categories: [Salem's Inner Circle]
+base_stats:
+  health: 0
+  armor: 0
+  damage: 0
+  healing: 0
+  speed: 0

@@ -1,0 +1,11 @@
+id: maria-calavera
+name: Maria Calavera
+type: character
+team: ""
+categories: ["/"]
+base_stats:
+  health: 175
+  armor: 12
+  damage: 52
+  healing: 0
+  speed: 5

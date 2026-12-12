@@ -1,0 +1,11 @@
+id: sage-ayana
+name: Sage Ayana
+type: character
+team: SSSN
+categories: [Team SSSN]
+base_stats:
+  health: 143
+  armor: 12
+  damage: 30
+  healing: 20
+  speed: 5

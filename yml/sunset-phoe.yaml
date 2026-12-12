@@ -1,0 +1,11 @@
+id: sunset-phoe
+name: Sunset Phoe
+type: character
+team: ""
+categories: [OC Contest 2]
+base_stats:
+  health: 150
+  armor: 12
+  damage: 51
+  healing: 20
+  speed: 5

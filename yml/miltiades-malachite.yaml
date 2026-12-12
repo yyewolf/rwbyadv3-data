@@ -1,0 +1,18 @@
+id: miltiades-malachite
+name: Miltiades Malachite
+type: character
+team: ""
+categories: [Junior's Club]
+base_stats:
+  health: 148
+  armor: 16
+  damage: 45
+  healing: 0
+  speed: 5
+variants:
+- id: miltiades-malachite/summer
+  name: Miltiades Malachite Summer Edition
+  categories: [Junior's Club, Summer]
+- id: miltiades-malachite/xmas
+  name: Miltiades Malachite Christmas Edition
+  categories: [Junior's Club, Christmas]

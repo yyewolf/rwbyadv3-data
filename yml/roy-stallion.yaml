@@ -1,0 +1,11 @@
+id: roy-stallion
+name: Roy Stallion
+type: character
+team: BRNZ
+categories: [Team BRNZ]
+base_stats:
+  health: 149
+  armor: 20
+  damage: 45
+  healing: 0
+  speed: 5

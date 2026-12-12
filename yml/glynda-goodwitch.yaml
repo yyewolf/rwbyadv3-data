@@ -1,0 +1,15 @@
+id: glynda-goodwitch
+name: Glynda Goodwitch
+type: character
+team: ""
+categories: [Ozpin]
+base_stats:
+  health: 160
+  armor: 15
+  damage: 50
+  healing: 0
+  speed: 5
+variants:
+- id: glynda-goodwitch/summer
+  name: Glynda Goodwitch Summer Edition
+  categories: [Ozpin, Summer]

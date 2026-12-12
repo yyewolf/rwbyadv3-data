@@ -1,0 +1,15 @@
+id: sienna-khan
+name: Sienna Khan
+type: character
+team: ""
+categories: [White Fang]
+base_stats:
+  health: 175
+  armor: 15
+  damage: 50
+  healing: 0
+  speed: 5
+variants:
+- id: sienna-khan/summer
+  name: Sienna Khan Summer Edition
+  categories: [White Fang, Summer]

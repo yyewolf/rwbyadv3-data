@@ -1,0 +1,18 @@
+id: ciel-soleil
+name: Ciel Soleil
+type: character
+team: Penny
+categories: [Team Penny]
+base_stats:
+  health: 175
+  armor: 12
+  damage: 48
+  healing: 0
+  speed: 5
+variants:
+- id: ciel-soleil/easter
+  name: Ciel Soleil Easter Edition
+  categories: [Team Penny, Easter]
+- id: ciel-soleil/summer
+  name: Ciel Soleil Summer Edition
+  categories: [Team Penny, Summer]

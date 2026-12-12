@@ -1,0 +1,11 @@
+id: roman-torchwick
+name: Roman Torchwick
+type: character
+team: ""
+categories: [Cinder's Faction]
+base_stats:
+  health: 190
+  armor: 18
+  damage: 49
+  healing: 0
+  speed: 5

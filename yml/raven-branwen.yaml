@@ -1,0 +1,11 @@
+id: raven-branwen
+name: Raven Branwen
+type: character
+team: STRQ
+categories: [Team STRQ]
+base_stats:
+  health: 160
+  armor: 15
+  damage: 50
+  healing: 0
+  speed: 5

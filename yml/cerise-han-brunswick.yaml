@@ -1,0 +1,11 @@
+id: cerise-han-brunswick
+name: Cerise Han-Brunswick
+type: character
+team: ""
+categories: [OC Contest 2]
+base_stats:
+  health: 150
+  armor: 10
+  damage: 53
+  healing: 0
+  speed: 5

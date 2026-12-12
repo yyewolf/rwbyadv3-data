@@ -1,0 +1,11 @@
+id: mardi-gras
+name: Mardi Gras
+type: character
+team: ""
+categories: [OC Contest 2]
+base_stats:
+  health: 175
+  armor: 25
+  damage: 45
+  healing: 0
+  speed: 5

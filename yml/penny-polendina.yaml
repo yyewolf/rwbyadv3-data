@@ -1,0 +1,30 @@
+id: penny-polendina
+name: Penny Polendina
+type: character
+team: Penny
+categories: [Team Penny]
+base_stats:
+  health: 180
+  armor: 30
+  damage: 52
+  healing: 0
+  speed: 5
+variants:
+- id: penny-polendina/cny
+  name: Penny Polendina Chinese New Year Edition
+  categories: [Team Penny, Chinese New Year]
+- id: penny-polendina/easter
+  name: Penny Polendina Easter Edition
+  categories: [Team Penny, Easter]
+- id: penny-polendina/halloween
+  name: Penny Polendina Halloween Edition
+  categories: [Team Penny, Halloween]
+- id: penny-polendina/halloween-v2
+  name: Penny Polendina Halloween V2 Edition
+  categories: [Team Penny, Halloween V2]
+- id: penny-polendina/summer
+  name: Penny Polendina Summer Edition
+  categories: [Team Penny, Summer]
+- id: penny-polendina/xmas
+  name: Penny Polendina Christmas Edition
+  categories: [Team Penny, Christmas]

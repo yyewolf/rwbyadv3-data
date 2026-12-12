@@ -1,0 +1,11 @@
+id: nolan-porfirio
+name: Nolan Porfirio
+type: character
+team: BRNZ
+categories: [Team BRNZ]
+base_stats:
+  health: 152
+  armor: 14
+  damage: 45
+  healing: 0
+  speed: 5

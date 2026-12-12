@@ -1,0 +1,15 @@
+id: fiona-thyme
+name: Fiona Thyme
+type: character
+team: ""
+categories: [Happy Huntresses]
+base_stats:
+  health: 165
+  armor: 10
+  damage: 52
+  healing: 0
+  speed: 5
+variants:
+- id: fiona-thyme/summer
+  name: Fiona Thyme Summer Edition
+  categories: [Happy Huntresses, Summer]

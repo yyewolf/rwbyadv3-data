@@ -1,0 +1,18 @@
+id: sun-wukong
+name: Sun Wukong
+type: character
+team: SSSN
+categories: [Team SSSN]
+base_stats:
+  health: 165
+  armor: 15
+  damage: 40
+  healing: 0
+  speed: 7
+variants:
+- id: sun-wukong/halloween
+  name: Sun Wukong Halloween Edition
+  categories: [Team SSSN, Halloween]
+- id: sun-wukong/xmas
+  name: Sun Wukong Christmas Edition
+  categories: [Team SSSN, Christmas]

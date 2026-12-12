@@ -1,0 +1,11 @@
+id: vermillion-raddock
+name: Vermillion Raddock
+type: character
+team: ""
+categories: [Salem's Inner Circle, Hana Guild]
+base_stats:
+  health: 0
+  armor: 0
+  damage: 0
+  healing: 0
+  speed: 0

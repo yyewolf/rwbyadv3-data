@@ -1,0 +1,11 @@
+id: marrow-amin
+name: Marrow Amin
+type: character
+team: ""
+categories: [Ace Operatives]
+base_stats:
+  health: 175
+  armor: 15
+  damage: 48
+  healing: 0
+  speed: 5

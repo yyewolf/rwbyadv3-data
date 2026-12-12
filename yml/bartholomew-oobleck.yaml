@@ -1,0 +1,11 @@
+id: bartholomew-oobleck
+name: Bartholomew Oobleck
+type: character
+team: ""
+categories: [Teachers]
+base_stats:
+  health: 180
+  armor: 12
+  damage: 48
+  healing: 0
+  speed: 5

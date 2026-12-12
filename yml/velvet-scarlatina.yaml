@@ -1,0 +1,30 @@
+id: velvet-scarlatina
+name: Velvet Scarlatina
+type: character
+team: CFVY
+categories: [Team CFVY]
+base_stats:
+  health: 160
+  armor: 12
+  damage: 51
+  healing: 0
+  speed: 5
+variants:
+- id: velvet-scarlatina/cny
+  name: Velvet Scarlatina Chinese New Year Edition
+  categories: [Team CFVY, Chinese New Year]
+- id: velvet-scarlatina/easter
+  name: Velvet Scarlatina Easter Edition
+  categories: [Team CFVY, Easter]
+- id: velvet-scarlatina/halloween-v2
+  name: Velvet Scarlatina Halloween V2 Edition
+  categories: [Team CFVY, Halloween V2]
+- id: velvet-scarlatina/summer
+  name: Velvet Scarlatina Summer Edition
+  categories: [Team CFVY, Summer]
+- id: velvet-scarlatina/summer-v2
+  name: Velvet Scarlatina Summer V2 Edition
+  categories: [Team CFVY, Summer V2]
+- id: velvet-scarlatina/xmas
+  name: Velvet Scarlatina Christmas Edition
+  categories: [Team CFVY, Christmas]

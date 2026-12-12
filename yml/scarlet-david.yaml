@@ -1,0 +1,11 @@
+id: scarlet-david
+name: Scarlet David
+type: character
+team: SSSN
+categories: [Team SSSN]
+base_stats:
+  health: 150
+  armor: 10
+  damage: 44
+  healing: 0
+  speed: 5

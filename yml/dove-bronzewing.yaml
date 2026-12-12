@@ -1,0 +1,11 @@
+id: dove-bronzewing
+name: Dove Bronzewing
+type: character
+team: CRDL
+categories: [Team CRDL]
+base_stats:
+  health: 172
+  armor: 13
+  damage: 48
+  healing: 0
+  speed: 5

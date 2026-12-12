@@ -1,0 +1,11 @@
+id: saphron-cotta-arc
+name: Saphron Cotta-Arc
+type: character
+team: ""
+categories: [Arc]
+base_stats:
+  health: 150
+  armor: 12
+  damage: 52
+  healing: 0
+  speed: 5

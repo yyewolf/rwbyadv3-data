@@ -1,0 +1,11 @@
+id: umber-gorgoneion
+name: Umber Gorgoneion
+type: character
+team: ""
+categories: []
+base_stats:
+  health: 0
+  armor: 0
+  damage: 0
+  healing: 0
+  speed: 0

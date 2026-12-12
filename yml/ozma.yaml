@@ -1,0 +1,11 @@
+id: ozma
+name: Ozma
+type: character
+team: ""
+categories: [Ozpin]
+base_stats:
+  health: 180
+  armor: 20
+  damage: 47
+  healing: 0
+  speed: 5

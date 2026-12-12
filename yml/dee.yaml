@@ -1,0 +1,11 @@
+id: dee
+name: Dee
+type: character
+team: ""
+categories: ["[[Argus Limited (train)"]
+base_stats:
+  health: 0
+  armor: 0
+  damage: 0
+  healing: 0
+  speed: 0

@@ -1,0 +1,11 @@
+id: may-zedong
+name: May Zedong
+type: character
+team: BRNZ
+categories: [Team BRNZ]
+base_stats:
+  health: 157
+  armor: 9
+  damage: 42
+  healing: 0
+  speed: 5

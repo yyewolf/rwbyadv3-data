@@ -1,0 +1,11 @@
+id: taiyang-xiao-long
+name: Taiyang Xiao Long
+type: character
+team: STRQ
+categories: [Team STRQ]
+base_stats:
+  health: 180
+  armor: 20
+  damage: 45
+  healing: 0
+  speed: 5

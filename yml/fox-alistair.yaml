@@ -1,0 +1,11 @@
+id: fox-alistair
+name: Fox Alistair
+type: character
+team: CFVY
+categories: [Team CFVY]
+base_stats:
+  health: 144
+  armor: 10
+  damage: 60
+  healing: 0
+  speed: 5

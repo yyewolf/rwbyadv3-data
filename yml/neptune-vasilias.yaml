@@ -1,0 +1,15 @@
+id: neptune-vasilias
+name: Neptune Vasilias
+type: character
+team: SSSN
+categories: [Team SSSN]
+base_stats:
+  health: 155
+  armor: 10
+  damage: 45
+  healing: 0
+  speed: 5
+variants:
+- id: neptune-vasilias/halloween
+  name: Neptune Vasilias Halloween Edition
+  categories: [Team SSSN, Halloween]

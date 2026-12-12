@@ -1,0 +1,11 @@
+id: august-caspian
+name: August Caspian
+type: character
+team: ""
+categories: [Oscuro Academy]
+base_stats:
+  health: 0
+  armor: 0
+  damage: 0
+  healing: 0
+  speed: 0

@@ -1,0 +1,11 @@
+id: elm-ederne
+name: Elm Ederne
+type: character
+team: ""
+categories: [Ace Operatives]
+base_stats:
+  health: 180
+  armor: 40
+  damage: 38
+  healing: 0
+  speed: 5

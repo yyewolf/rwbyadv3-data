@@ -1,0 +1,15 @@
+id: trifa
+name: Trifa
+type: character
+team: ""
+categories: [White Fang]
+base_stats:
+  health: 160
+  armor: 15
+  damage: 48
+  healing: 0
+  speed: 5
+variants:
+- id: trifa/summer
+  name: Trifa Summer Edition
+  categories: [White Fang, Summer]

@@ -1,0 +1,11 @@
+id: nadir-shiko
+name: Nadir Shiko
+type: character
+team: ABRN
+categories: [Team ABRN]
+base_stats:
+  health: 175
+  armor: 20
+  damage: 42
+  healing: 0
+  speed: 5

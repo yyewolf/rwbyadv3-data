@@ -1,0 +1,15 @@
+id: octavia-ember
+name: Octavia Ember
+type: character
+team: NDGO
+categories: [Team NDGO]
+base_stats:
+  health: 140
+  armor: 5
+  damage: 50
+  healing: 0
+  speed: 5
+variants:
+- id: octavia-ember/summer
+  name: Octavia Ember Summer Edition
+  categories: [Team NDGO, Summer]

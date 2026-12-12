@@ -1,0 +1,11 @@
+id: somewhat
+name: Somewhat
+type: character
+team: ""
+categories: [Ever After]
+base_stats:
+  health: 0
+  armor: 0
+  damage: 0
+  healing: 0
+  speed: 0

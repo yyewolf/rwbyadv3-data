@@ -1,0 +1,15 @@
+id: emerald-sustrai
+name: Emerald Sustrai
+type: character
+team: ""
+categories: [Cinder's Faction]
+base_stats:
+  health: 180
+  armor: 20
+  damage: 54
+  healing: 0
+  speed: 5
+variants:
+- id: emerald-sustrai/summer
+  name: Emerald Sustrai Summer Edition
+  categories: [Cinder's Faction, Summer]

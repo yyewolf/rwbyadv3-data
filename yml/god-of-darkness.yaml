@@ -1,0 +1,11 @@
+id: god-of-darkness
+name: God of Darkness
+type: character
+team: ""
+categories: []
+base_stats:
+  health: 0
+  armor: 0
+  damage: 0
+  healing: 0
+  speed: 0

@@ -1,0 +1,11 @@
+id: johann-betula
+name: Johann Betula
+type: character
+team: ""
+categories: [Saints]
+base_stats:
+  health: 0
+  armor: 0
+  damage: 0
+  healing: 0
+  speed: 0
