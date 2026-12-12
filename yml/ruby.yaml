@@ -5,11 +5,11 @@ team: RWBY
 categories: [Team RWBY]
 base_stats:
   health: 175
-  aura: 80
-  armor: 15
+  aura: 90
+  armor: 10
   damage: 52
   healing: 0
-  speed: 5
+  speed: 8
 attacks:
   - id: scythe_sweep
     name: Scythe Sweep
@@ -32,6 +32,12 @@ attacks:
     power: 95
     speed: 5
     aura_cost: 20
+semblance:
+  name: Petal Burst
+  desc: Blurs into rose petals, striking fast before her foe can react.
+  aura_cost: 30
+  speed: 15
+script: ruby.star
 variants:
 - id: ruby/summer
   name: Ruby Rose Summer Edition

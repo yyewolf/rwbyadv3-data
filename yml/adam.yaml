@@ -1,0 +1,42 @@
+id: adam
+name: Adam Taurus
+type: character
+team: White Fang
+categories: [White Fang]
+base_stats:
+  health: 170
+  aura: 90
+  armor: 20
+  damage: 50
+  healing: 0
+  speed: 7
+attacks:
+  - id: slash
+    name: Wilt
+    power: 80
+    speed: 10
+  - id: draw
+    name: Quick Draw
+    power: 55
+    speed: 25
+    stun: 20
+  - id: sheathe
+    name: Sheathe
+    power: 0
+    speed: 30
+    aura_gain: 15
+    effects:
+      - { status: guard, target: self, strength: 40, turns: 1 }
+  - id: rend
+    name: Rend
+    power: 70
+    speed: 10
+    aura_cost: 20
+    script: rend_attack
+semblance:
+  name: Moonslice
+  desc: Releases part of the damage taken since the last use.
+  aura_cost: 25
+script: adam.star
+state:
+  taken: 0
