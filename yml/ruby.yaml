@@ -5,10 +5,33 @@ team: RWBY
 categories: [Team RWBY]
 base_stats:
   health: 175
+  aura: 80
   armor: 15
   damage: 52
   healing: 0
   speed: 5
+attacks:
+  - id: scythe_sweep
+    name: Scythe Sweep
+    power: 85
+    speed: 10
+  - id: petal_dash
+    name: Petal Dash
+    power: 45
+    speed: 25
+    stun: 25
+  - id: take_cover
+    name: Take Cover
+    power: 0
+    speed: 30
+    aura_gain: 15
+    effects:
+      - { status: guard, target: self, strength: 40, turns: 1 }
+  - id: sniper_shot
+    name: Sniper Shot
+    power: 95
+    speed: 5
+    aura_cost: 20
 variants:
 - id: ruby/summer
   name: Ruby Rose Summer Edition
