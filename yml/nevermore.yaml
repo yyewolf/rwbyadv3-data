@@ -1,0 +1,41 @@
+id: nevermore
+name: Nevermore
+type: grimm
+team: Grimm
+categories: [Grimm, Classic]
+base_stats:
+  health: 160
+  aura: 80
+  armor: 15
+  damage: 48
+  healing: 0
+  speed: 5
+attacks:
+  - id: spearlike_feather_quills
+    name: Spearlike Feather Quills
+    power: 62
+    speed: 18
+    stun: 12
+    cooldown: 2
+  - id: gotcha
+    name: Gotcha
+    power: 54
+    speed: 21
+    stun: 28
+  - id: beak_attack
+    name: Beak Attack
+    power: 58
+    speed: 14
+    stun: 26
+    cooldown: 2
+  - id: headbutt_charge
+    name: Headbutt Charge
+    power: 59
+    speed: 22
+    stun: 28
+    cooldown: 2
+semblance:
+  name: Nevermore's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  power: 85

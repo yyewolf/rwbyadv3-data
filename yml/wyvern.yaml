@@ -1,0 +1,43 @@
+id: wyvern
+name: Wyvern
+type: grimm
+team: Grimm
+categories: [Grimm, Classic]
+base_stats:
+  health: 170
+  aura: 85
+  armor: 10
+  damage: 52
+  healing: 0
+  speed: 5
+attacks:
+  - id: flight
+    name: Flight,
+    power: 54
+    speed: 21
+    stun: 28
+  - id: spawning_grimm
+    name: Spawning Grimm
+    power: 62
+    speed: 23
+    stun: 12
+    cooldown: 2
+  - id: ramming
+    name: Ramming
+    power: 58
+    speed: 26
+    stun: 24
+    cooldown: 2
+  - id: bite
+    name: Bite
+    power: 59
+    speed: 12
+    stun: 31
+    cooldown: 2
+# TODO(script): v2 deals the damage taken since the last semblance use
+semblance:
+  name: Wyvern's Semblance
+  desc: Deals the damage you've received during the last time you used this semblance (or since the beginning).
+  aura_cost: 60
+  speed: 60
+  power: 50

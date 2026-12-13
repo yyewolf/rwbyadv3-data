@@ -1,0 +1,41 @@
+id: queen-lancer
+name: Queen Lancer
+type: grimm
+team: Grimm
+categories: [Grimm, Classic]
+base_stats:
+  health: 150
+  aura: 75
+  armor: 12
+  damage: 50
+  healing: 0
+  speed: 5
+attacks:
+  - id: firing_stinger
+    name: Firing Stinger
+    power: 77
+    speed: 18
+    stun: 16
+    cooldown: 3
+  - id: projectiles
+    name: Projectiles
+    power: 43
+    speed: 21
+    stun: 31
+  - id: ramming
+    name: Ramming
+    power: 58
+    speed: 32
+    stun: 12
+    cooldown: 2
+  - id: toxik_venom
+    name: Toxik Venom
+    power: 62
+    speed: 19
+    stun: 25
+    cooldown: 2
+semblance:
+  name: Queen's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  power: 85

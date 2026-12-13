@@ -1,0 +1,42 @@
+id: beowolf
+name: Beowolf
+type: grimm
+team: Grimm
+categories: [Grimm, Classic]
+base_stats:
+  health: 180
+  aura: 90
+  armor: 20
+  damage: 48
+  healing: 0
+  speed: 5
+attacks:
+  - id: lunge
+    name: Lunge
+    power: 61
+    speed: 26
+    stun: 23
+    cooldown: 2
+  - id: claws_strike
+    name: Claws Strike
+    power: 40
+    speed: 21
+    stun: 31
+  - id: bite
+    name: Bite
+    power: 64
+    speed: 14
+    stun: 24
+    cooldown: 2
+  - id: leap
+    name: Leap
+    power: 72
+    speed: 19
+    stun: 28
+    cooldown: 3
+semblance:
+  name: Beowolf's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 85

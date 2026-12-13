@@ -1,0 +1,41 @@
+id: teryx
+name: Teryx
+type: grimm
+team: Grimm
+categories: [Grimm, Classic]
+base_stats:
+  health: 160
+  aura: 80
+  armor: 10
+  damage: 52
+  healing: 0
+  speed: 5
+attacks:
+  - id: lunges
+    name: Lunges
+    power: 64
+    speed: 13
+    stun: 24
+    cooldown: 2
+  - id: claw_strikes
+    name: Claw Strikes
+    power: 58
+    speed: 24
+    stun: 26
+    cooldown: 2
+  - id: bites
+    name: Bites
+    power: 61
+    speed: 27
+    stun: 19
+    cooldown: 2
+  - id: flight
+    name: Flight
+    power: 54
+    speed: 28
+    stun: 16
+semblance:
+  name: Teryx's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  power: 85

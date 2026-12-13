@@ -1,0 +1,43 @@
+id: cenitaur
+name: Cenitaur
+type: grimm
+team: Grimm
+categories: [Grimm, Limited]
+base_stats:
+  health: 170
+  aura: 85
+  armor: 15
+  damage: 45
+  healing: 0
+  speed: 3
+attacks:
+  - id: smash
+    name: Smash
+    power: 62
+    speed: 29
+    stun: 21
+    cooldown: 2
+  - id: chant
+    name: Chant
+    power: 54
+    speed: 24
+    stun: 12
+  - id: intimidate
+    name: Intimidate
+    power: 59
+    speed: 14
+    stun: 31
+    cooldown: 2
+  - id: rupture
+    name: Rupture
+    power: 58
+    speed: 17
+    stun: 23
+    cooldown: 2
+# TODO(script): v2 deals the damage taken since the last semblance use
+semblance:
+  name: Cenitaur's Semblance
+  desc: Deals the damage you've received during the last time you used this semblance (or since the beginning).
+  aura_cost: 60
+  speed: 60
+  power: 50

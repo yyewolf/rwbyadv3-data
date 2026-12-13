@@ -1,0 +1,43 @@
+id: petra-geist
+name: Petra Geist
+type: grimm
+team: Grimm
+categories: [Grimm, Classic]
+base_stats:
+  health: 190
+  aura: 95
+  armor: 35
+  damage: 38
+  healing: 0
+  speed: 5
+attacks:
+  - id: rock_ball
+    name: Rock Ball
+    power: 61
+    speed: 16
+    stun: 26
+    cooldown: 2
+  - id: earthquake
+    name: Earthquake
+    power: 74
+    speed: 21
+    stun: 25
+    cooldown: 3
+  - id: destruction
+    name: Destruction
+    power: 58
+    speed: 26
+    stun: 14
+    cooldown: 2
+  - id: charge
+    name: Charge
+    power: 42
+    speed: 23
+    stun: 31
+# TODO(script): v2 deals the damage taken since the last semblance use
+semblance:
+  name: Petra's Semblance
+  desc: Deals the damage you've received during the last time you used this semblance (or since the beginning).
+  aura_cost: 60
+  speed: 60
+  power: 50

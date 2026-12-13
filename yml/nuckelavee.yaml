@@ -1,0 +1,43 @@
+id: nuckelavee
+name: Nuckelavee
+type: grimm
+team: Grimm
+categories: [Grimm, Classic]
+base_stats:
+  health: 175
+  aura: 88
+  armor: 20
+  damage: 46
+  healing: 0
+  speed: 5
+attacks:
+  - id: extendable_arms
+    name: Extendable Arms
+    power: 58
+    speed: 28
+    stun: 14
+    cooldown: 2
+  - id: horns_attack
+    name: Horns Attack
+    power: 40
+    speed: 24
+    stun: 32
+  - id: sonic_roar
+    name: Sonic Roar
+    power: 75
+    speed: 12
+    stun: 21
+    cooldown: 3
+  - id: trample
+    name: Trample
+    power: 61
+    speed: 23
+    stun: 21
+    cooldown: 2
+# TODO(script): v2 deals the damage taken since the last semblance use
+semblance:
+  name: Nuckelavee's Semblance
+  desc: Deals the damage you've received during the last time you used this semblance (or since the beginning).
+  aura_cost: 60
+  speed: 60
+  power: 50

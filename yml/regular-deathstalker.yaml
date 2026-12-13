@@ -1,0 +1,41 @@
+id: regular-deathstalker
+name: Regular Deathstalker
+type: grimm
+team: Grimm
+categories: [Grimm, Classic]
+base_stats:
+  health: 170
+  aura: 85
+  armor: 25
+  damage: 45
+  healing: 0
+  speed: 5
+attacks:
+  - id: sting
+    name: Sting
+    power: 61
+    speed: 18
+    stun: 31
+    cooldown: 2
+  - id: pinches
+    name: Pinches
+    power: 43
+    speed: 24
+    stun: 24
+  - id: deadly_bite
+    name: Deadly Bite
+    power: 58
+    speed: 14
+    stun: 24
+    cooldown: 2
+  - id: venom
+    name: Venom
+    power: 66
+    speed: 19
+    stun: 28
+    cooldown: 3
+semblance:
+  name: Regular's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  power: 85
