@@ -34,13 +34,13 @@ attacks:
     speed: 21
     stun: 28
     cooldown: 2
-# TODO(script): v2 multiplies the damage stat by 1.25 for 3 turn(s)
 semblance:
   name: Janina's Semblance
   desc: Buffs your damages for a few turns.
   aura_cost: 60
   speed: 50
-  power: 50
+  effects:
+    - { status: buff, target: self, stat: damage, strength: 25, turns: 4 }
 variants:
 - id: janina-wolf/cny
   name: Janina Wolf Chinese New Year Edition

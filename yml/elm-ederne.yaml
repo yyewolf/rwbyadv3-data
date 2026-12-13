@@ -34,10 +34,10 @@ attacks:
     power: 40
     speed: 12
     stun: 54
-# TODO(script): v2 doubles the armor stat for 1 turn(s)
 semblance:
   name: Elm's Semblance
   desc: Double your armor for the next turn.
   aura_cost: 60
   speed: 50
-  power: 50
+  effects:
+    - { status: buff, target: self, stat: armor, strength: 100, turns: 2 }

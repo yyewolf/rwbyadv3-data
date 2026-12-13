@@ -34,13 +34,14 @@ attacks:
     speed: 21
     stun: 29
     cooldown: 2
-# TODO(script): v2 deals the damage taken since the last semblance use
 semblance:
   name: Velvet's Semblance
   desc: Deals the same amount of damage than the last attack you took.
   aura_cost: 60
   speed: 10
-  power: 50
+script: velvet-scarlatina.star
+state:
+  taken: 0
 variants:
 - id: velvet-scarlatina/cny
   name: Velvet Scarlatina Chinese New Year Edition

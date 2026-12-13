@@ -33,13 +33,13 @@ attacks:
     power: 54
     speed: 45
     stun: 10
-# TODO(script): v2 multiplies the damage stat by 1.2 for 2 turn(s)
 semblance:
   name: Coco's Semblance
   desc: Gets a damage buff for the next turn.
   aura_cost: 60
   speed: 10
-  power: 50
+  effects:
+    - { status: buff, target: self, stat: damage, strength: 20, turns: 3 }
 variants:
 - id: coco-adel/easter
   name: Coco Adel Easter Edition

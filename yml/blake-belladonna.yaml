@@ -34,13 +34,14 @@ attacks:
     speed: 12
     stun: 33
     cooldown: 2
-# TODO(script): v2 also sets the dodge chance to 72 for 1 turn(s)
 semblance:
   name: Blake's Semblance
   desc: Gives you dodge chance for the next turns and heals you during this turn.
   aura_cost: 60
   speed: 50
   heal: 10
+  effects:
+    - { status: guard, target: self, strength: 72, turns: 1 }
 variants:
 - id: blake-belladonna/cny
   name: Blake Belladonna Chinese New Year Edition

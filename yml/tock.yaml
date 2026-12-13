@@ -34,10 +34,10 @@ attacks:
     speed: 29
     stun: 12
     cooldown: 2
-# TODO(script): v2 sets the dodge chance to 72 for 1 turn(s)
 semblance:
   name: Tock's Semblance
   desc: Get dodge chance for this and the next turn.
   aura_cost: 60
   speed: 50
-  power: 50
+  effects:
+    - { status: guard, target: self, strength: 72, turns: 1 }

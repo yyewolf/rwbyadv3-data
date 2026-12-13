@@ -34,10 +34,10 @@ attacks:
     speed: 25
     stun: 17
     cooldown: 3
-# TODO(script): v2 multiplies the damage stat by 2.5 for 1 turn(s)
 semblance:
   name: Bolva's Semblance
   desc: Summons a clone and double your next attack's damage.
   aura_cost: 60
   speed: 50
-  power: 50
+  effects:
+    - { status: buff, target: self, stat: damage, strength: 150, turns: 2 }

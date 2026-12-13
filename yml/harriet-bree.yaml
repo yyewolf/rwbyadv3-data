@@ -34,10 +34,10 @@ attacks:
     power: 58
     speed: 34
     stun: 32
-# TODO(script): v2 sets the dodge chance to 62 for 1 turn(s)
 semblance:
   name: Harriet's Semblance
   desc: Earn more dodge chance for the next turn.
   aura_cost: 60
   speed: 50
-  power: 50
+  effects:
+    - { status: guard, target: self, strength: 62, turns: 1 }

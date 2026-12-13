@@ -34,13 +34,14 @@ attacks:
     speed: 29
     stun: 23
     cooldown: 2
-# TODO(script): v2 deals a quarter of the damage taken since the last semblance use
 semblance:
   name: Pyrrha's Semblance
   desc: Deals a fourth (1/4) of the damage you've received during the last time you used this semblance (or since the beginning).
   aura_cost: 60
   speed: 10
-  power: 50
+script: pyrrha-nikos.star
+state:
+  taken: 0
 variants:
 - id: pyrrha-nikos/cny
   name: Pyrrha Nikos Chinese New Year Edition
