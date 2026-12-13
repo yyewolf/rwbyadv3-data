@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: chronobreak
     name: Chronobreak
+    kind: melee
     power: 90
     speed: 12
     stun: 27
     cooldown: 3
   - id: timewinder
     name: Timewinder
+    kind: melee
     power: 46
     speed: 38
     stun: 32
   - id: whirling_death
     name: Whirling Death
+    kind: melee
     power: 64
     speed: 21
     stun: 24
     cooldown: 2
   - id: rewind
     name: Rewind
+    kind: melee
     power: 77
     speed: 29
     stun: 12
@@ -40,4 +44,11 @@ semblance:
   aura_cost: 60
   speed: 50
   effects:
-    - { status: guard, target: self, strength: 72, turns: 1 }
+    - {status: guard, target: self, strength: 72, turns: 1}
+look:
+  body: heavy
+  palette:
+    - '#576d2f'
+    - '#6e8344'
+    - '#ddd472'
+    - '#f0d2bd'

@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: hope
     name: Hope
+    kind: melee
     power: 85
     speed: 26
     stun: 22
     cooldown: 3
   - id: aphrodite
     name: Aphrodite
+    kind: melee
     power: 78
     speed: 24
     stun: 18
     cooldown: 2
   - id: goodbye
     name: Goodbye.
+    kind: melee
     power: 75
     speed: 21
     stun: 24
     cooldown: 2
   - id: staff_smash
     name: Staff Smash
+    kind: melee
     power: 64
     speed: 28
     stun: 35
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: heavy
+  palette:
+    - '#b37858'
+    - '#a2435b'
+    - '#225b51'
+    - '#f0d2bd'

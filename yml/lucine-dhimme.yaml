@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: slash
     name: Slash
+    kind: melee
     power: 74
     speed: 18
     stun: 16
     cooldown: 2
   - id: dash
     name: Dash
+    kind: dash
     power: 66
     speed: 21
     stun: 29
   - id: don_t_crash
     name: Don't crash
+    kind: melee
     power: 77
     speed: 23
     stun: 12
     cooldown: 2
   - id: lash
     name: Lash
+    kind: melee
     power: 70
     speed: 14
     stun: 18
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#3a3040'
+    - '#5a4a7a'
+    - '#d0c8e0'
+    - '#f0d2bd'

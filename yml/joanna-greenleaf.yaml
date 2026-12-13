@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: last_rites
     name: Last Rites
+    kind: melee
     power: 90
     speed: 45
     stun: 20
     cooldown: 3
   - id: harrier
     name: Harrier
+    kind: melee
     power: 61
     speed: 11
     stun: 20
     cooldown: 2
   - id: whispering_blow
     name: Whispering Blow
+    kind: melee
     power: 45
     speed: 13
     stun: 12
   - id: lacerating_shot
     name: Lacerating Shot
+    kind: ranged
     power: 53
     speed: 15
     stun: 20
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 99
+look:
+  body: heavy
+  palette:
+    - '#5c3327'
+    - '#85634f'
+    - '#38150d'
+    - '#f0d2bd'

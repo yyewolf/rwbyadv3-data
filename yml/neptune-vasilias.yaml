@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: trident_mode
     name: Trident Mode
+    kind: melee
     power: 83
     speed: 20
     stun: 25
     cooldown: 3
   - id: guandao_mode
     name: Guandao Mode
+    kind: melee
     power: 54
     speed: 15
     stun: 20
     cooldown: 2
   - id: rifle_mode
     name: Rifle Mode
+    kind: melee
     power: 48
     speed: 25
     stun: 25
     cooldown: 2
   - id: compact_mode
     name: Compact Mode
+    kind: melee
     power: 42
     speed: 10
     stun: 10
@@ -40,7 +44,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: light
+  palette:
+    - '#730f19'
+    - '#84131f'
+    - '#d5a293'
+    - '#f0d2bd'
 variants:
-- id: neptune-vasilias/halloween
-  name: Neptune Vasilias Halloween Edition
-  categories: [Team SSSN, Halloween]
+  - id: neptune-vasilias/halloween
+    name: Neptune Vasilias Halloween Edition
+    categories: [Team SSSN, Halloween]

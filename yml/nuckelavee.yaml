@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: extendable_arms
     name: Extendable Arms
+    kind: melee
     power: 58
     speed: 28
     stun: 14
     cooldown: 2
   - id: horns_attack
     name: Horns Attack
+    kind: melee
     power: 40
     speed: 24
     stun: 32
   - id: sonic_roar
     name: Sonic Roar
+    kind: melee
     power: 75
     speed: 12
     stun: 21
     cooldown: 3
   - id: trample
     name: Trample
+    kind: melee
     power: 61
     speed: 23
     stun: 21
@@ -41,3 +45,10 @@ semblance:
   aura_cost: 60
   speed: 60
   power: 50
+look:
+  body: giant
+  palette:
+    - '#dc8263'
+    - '#a05d4d'
+    - '#5b251c'
+    - '#f0d2bd'

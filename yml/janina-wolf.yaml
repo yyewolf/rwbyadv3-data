@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: scythe_trip
     name: Scythe Trip
+    kind: melee
     power: 66
     speed: 26
     stun: 21
     cooldown: 2
   - id: rip_and_tear
     name: Rip and Tear
+    kind: melee
     power: 59
     speed: 14
     stun: 32
   - id: run_n_gun
     name: Run n' Gun
+    kind: ranged
     power: 72
     speed: 28
     stun: 18
     cooldown: 2
   - id: die_hard
     name: Die hard
+    kind: melee
     power: 64
     speed: 21
     stun: 28
@@ -40,20 +44,27 @@ semblance:
   aura_cost: 60
   speed: 50
   effects:
-    - { status: buff, target: self, stat: damage, strength: 25, turns: 4 }
+    - {status: buff, target: self, stat: damage, strength: 25, turns: 4}
+look:
+  body: light
+  palette:
+    - '#3a3040'
+    - '#5a4a7a'
+    - '#d0c8e0'
+    - '#f0d2bd'
 variants:
-- id: janina-wolf/cny
-  name: Janina Wolf Chinese New Year Edition
-  categories: [OC Contest (Team WWZA), Chinese New Year]
-- id: janina-wolf/easter
-  name: Janina Wolf Easter Edition
-  categories: [OC Contest (Team WWZA), Easter]
-- id: janina-wolf/halloween
-  name: Janina Wolf Halloween Edition
-  categories: [OC Contest (Team WWZA), Halloween]
-- id: janina-wolf/summer
-  name: Janina Wolf Summer Edition
-  categories: [OC Contest (Team WWZA), Summer]
-- id: janina-wolf/xmas
-  name: Janina Wolf Christmas Edition
-  categories: [OC Contest (Team WWZA), Christmas]
+  - id: janina-wolf/cny
+    name: Janina Wolf Chinese New Year Edition
+    categories: [OC Contest (Team WWZA), Chinese New Year]
+  - id: janina-wolf/easter
+    name: Janina Wolf Easter Edition
+    categories: [OC Contest (Team WWZA), Easter]
+  - id: janina-wolf/halloween
+    name: Janina Wolf Halloween Edition
+    categories: [OC Contest (Team WWZA), Halloween]
+  - id: janina-wolf/summer
+    name: Janina Wolf Summer Edition
+    categories: [OC Contest (Team WWZA), Summer]
+  - id: janina-wolf/xmas
+    name: Janina Wolf Christmas Edition
+    categories: [OC Contest (Team WWZA), Christmas]

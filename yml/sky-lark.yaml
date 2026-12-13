@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: gun_shot
     name: Gun shot
+    kind: ranged
     power: 59
     speed: 32
     stun: 11
     cooldown: 2
   - id: slow_slash
     name: Slow slash
+    kind: melee
     power: 70
     speed: 12
     stun: 31
     cooldown: 2
   - id: crippling_strike
     name: Crippling Strike
+    kind: melee
     power: 54
     speed: 21
     stun: 22
     cooldown: 2
   - id: guillotine
     name: Guillotine
+    kind: melee
     power: 45
     speed: 24
     stun: 41
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 77
+look:
+  body: heavy
+  palette:
+    - '#f6d1bd'
+    - '#2d6953'
+    - '#53957c'
+    - '#f0d2bd'

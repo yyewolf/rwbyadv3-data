@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: rifle_shot
     name: Rifle Shot
+    kind: ranged
     power: 72
     speed: 32
     stun: 30
     cooldown: 2
   - id: quick_throw
     name: Quick Throw
+    kind: ranged
     power: 56
     speed: 28
     stun: 44
   - id: come_back
     name: Come back
+    kind: melee
     power: 58
     speed: 21
     stun: 32
     cooldown: 2
   - id: pierce
     name: Pierce
+    kind: melee
     power: 62
     speed: 26
     stun: 34
@@ -41,3 +45,10 @@ semblance:
   speed: 50
   power: 90
   stun: 75
+look:
+  body: ranged
+  palette:
+    - '#644539'
+    - '#700108'
+    - '#380100'
+    - '#f0d2bd'

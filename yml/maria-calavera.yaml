@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: silver_eyes
     name: Silver Eyes
+    kind: melee
     power: 86
     speed: 11
     stun: 31
     cooldown: 3
   - id: purple_bullet
     name: Purple Bullet
+    kind: ranged
     power: 50
     speed: 24
     stun: 21
   - id: your_death
     name: Your Death
+    kind: melee
     power: 74
     speed: 21
     stun: 18
     cooldown: 2
   - id: life_staff
     name: Life Staff
+    kind: melee
     power: 69
     speed: 23
     stun: 12
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: heavy
+  palette:
+    - '#334166'
+    - '#b0bee0'
+    - '#7083a7'
+    - '#f0d2bd'

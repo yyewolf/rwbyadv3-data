@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: rockets
     name: Rockets
+    kind: ranged
     power: 64
     speed: 20
     stun: 30
     cooldown: 2
   - id: hammer_knock
     name: Hammer Knock
+    kind: melee
     power: 85
     speed: 10
     stun: 35
     cooldown: 3
   - id: hard_pound
     name: Hard Pound
+    kind: melee
     power: 67
     speed: 4
     stun: 33
     cooldown: 2
   - id: chop_chop
     name: Chop chop
+    kind: melee
     power: 40
     speed: 12
     stun: 54
@@ -40,4 +44,11 @@ semblance:
   aura_cost: 60
   speed: 50
   effects:
-    - { status: buff, target: self, stat: armor, strength: 100, turns: 2 }
+    - {status: buff, target: self, stat: armor, strength: 100, turns: 2}
+look:
+  body: heavy
+  palette:
+    - '#572d29'
+    - '#572c2e'
+    - '#465172'
+    - '#f0d2bd'

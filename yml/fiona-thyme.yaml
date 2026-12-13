@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: staff_hit
     name: Staff Hit
+    kind: melee
     power: 93
     speed: 42
     stun: 20
     cooldown: 2
   - id: bayonet
     name: Bayonet
+    kind: melee
     power: 64
     speed: 23
     stun: 20
     cooldown: 2
   - id: swift_strike
     name: Swift Strike
+    kind: melee
     power: 56
     speed: 30
     stun: 13
     cooldown: 2
   - id: frenzy
     name: Frenzy
+    kind: melee
     power: 35
     speed: 12
     stun: 24
@@ -40,7 +44,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 82
+look:
+  body: light
+  palette:
+    - '#393460'
+    - '#7fc7ea'
+    - '#552818'
+    - '#f0d2bd'
 variants:
-- id: fiona-thyme/summer
-  name: Fiona Thyme Summer Edition
-  categories: [Happy Huntresses, Summer]
+  - id: fiona-thyme/summer
+    name: Fiona Thyme Summer Edition
+    categories: [Happy Huntresses, Summer]

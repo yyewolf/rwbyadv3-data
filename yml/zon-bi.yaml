@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: jump_rope_rampage
     name: Jump Rope Rampage
+    kind: melee
     power: 83
     speed: 14
     stun: 15
     cooldown: 3
   - id: kiss_of_death
     name: Kiss Of Death
+    kind: melee
     power: 78
     speed: 21
     stun: 19
     cooldown: 2
   - id: whirlwind
     name: Whirlwind !
+    kind: melee
     power: 56
     speed: 28
     stun: 31
   - id: zombie_style_hug
     name: Zombie Style Hug
+    kind: melee
     power: 75
     speed: 17
     stun: 28
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#3a3040'
+    - '#5a4a7a'
+    - '#d0c8e0'
+    - '#f0d2bd'

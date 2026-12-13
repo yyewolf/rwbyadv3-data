@@ -13,21 +13,25 @@ base_stats:
 attacks:
   - id: moonlight
     name: Moonlight
+    kind: melee
     power: 77
     speed: 21
     stun: 19
   - id: lunar_rush
     name: Lunar Rush
+    kind: dash
     power: 64
     speed: 28
     stun: 22
   - id: moonfall
     name: Moonfall
+    kind: melee
     power: 67
     speed: 26
     stun: 24
   - id: eclipse
     name: Eclipse
+    kind: melee
     power: 72
     speed: 28
     stun: 23
@@ -37,3 +41,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#5f7c8f'
+    - '#aa8071'
+    - '#4a1722'
+    - '#f0d2bd'

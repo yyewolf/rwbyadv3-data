@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: knock_out
     name: Knock out
+    kind: melee
     power: 61
     speed: 21
     stun: 48
     cooldown: 2
   - id: sword_slash
     name: Sword Slash
+    kind: melee
     power: 86
     speed: 12
     cooldown: 3
   - id: savage_slash
     name: Savage Slash
+    kind: melee
     power: 51
     speed: 14
     stun: 11
     cooldown: 2
   - id: silverwing_slash
     name: Silverwing Slash
+    kind: melee
     power: 45
     speed: 52
     stun: 11
@@ -39,3 +43,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: heavy
+  palette:
+    - '#a0b471'
+    - '#b6895f'
+    - '#587133'
+    - '#f0d2bd'

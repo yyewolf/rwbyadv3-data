@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: crushing_blow
     name: Crushing Blow
+    kind: dash
     power: 82
     speed: 23
     stun: 32
     cooldown: 3
   - id: sun_shot
     name: Sun Shot
+    kind: ranged
     power: 51
     speed: 27
     stun: 28
     cooldown: 2
   - id: jumping_tail
     name: Jumping Tail
+    kind: melee
     power: 42
     speed: 35
     stun: 35
   - id: sunny_staff
     name: Sunny Staff
+    kind: melee
     power: 59
     speed: 18
     stun: 21
@@ -40,10 +44,17 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 99
+look:
+  body: light
+  palette:
+    - '#e6af86'
+    - '#a67060'
+    - '#eac67d'
+    - '#f0d2bd'
 variants:
-- id: sun-wukong/halloween
-  name: Sun Wukong Halloween Edition
-  categories: [Team SSSN, Halloween]
-- id: sun-wukong/xmas
-  name: Sun Wukong Christmas Edition
-  categories: [Team SSSN, Christmas]
+  - id: sun-wukong/halloween
+    name: Sun Wukong Halloween Edition
+    categories: [Team SSSN, Halloween]
+  - id: sun-wukong/xmas
+    name: Sun Wukong Christmas Edition
+    categories: [Team SSSN, Christmas]

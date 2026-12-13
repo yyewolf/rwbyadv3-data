@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: lilac_slash
     name: Lilac Slash
+    kind: melee
     power: 83
     speed: 10
     stun: 30
     cooldown: 3
   - id: galactic_arrow
     name: Galactic Arrow
+    kind: ranged
     power: 56
     speed: 18
     stun: 52
     cooldown: 2
   - id: pluton
     name: Pluton
+    kind: melee
     power: 43
     speed: 5
     stun: 20
   - id: stars_shots
     name: Stars shots
+    kind: ranged
     power: 53
     speed: 20
     stun: 32
@@ -40,7 +44,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: ranged
+  palette:
+    - '#3e0c57'
+    - '#f3e6ad'
+    - '#8b81ac'
+    - '#f0d2bd'
 variants:
-- id: nebula-violette/summer
-  name: Nebula Violette Summer Edition
-  categories: [Team NDGO, Summer]
+  - id: nebula-violette/summer
+    name: Nebula Violette Summer Edition
+    categories: [Team NDGO, Summer]

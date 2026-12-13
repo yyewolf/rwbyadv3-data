@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: dolon_cane
     name: Dolon Cane
+    kind: melee
     power: 85
     speed: 23
     stun: 26
     cooldown: 3
   - id: extended_hush
     name: Extended Hush
+    kind: melee
     power: 43
     speed: 32
     stun: 24
   - id: guess_who
     name: Guess who?
+    kind: melee
     power: 59
     speed: 21
     stun: 21
     cooldown: 2
   - id: heavy_kick
     name: Heavy Kick
+    kind: melee
     power: 69
     speed: 19
     stun: 38
@@ -40,19 +44,26 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: heavy
+  palette:
+    - '#d4ace6'
+    - '#edb9b3'
+    - '#e298a7'
+    - '#f0d2bd'
 variants:
-- id: neopolitan/cny
-  name: Neopolitan Chinese New Year Edition
-  categories: [Cinder's Faction, Chinese New Year]
-- id: neopolitan/easter
-  name: Neopolitan Easter Edition
-  categories: [Cinder's Faction, Easter]
-- id: neopolitan/halloween-v2
-  name: Neopolitan Halloween V2 Edition
-  categories: [Cinder's Faction, Halloween V2]
-- id: neopolitan/summer
-  name: Neopolitan Summer Edition
-  categories: [Cinder's Faction, Summer]
-- id: neopolitan/xmas
-  name: Neopolitan Christmas Edition
-  categories: [Cinder's Faction, Christmas]
+  - id: neopolitan/cny
+    name: Neopolitan Chinese New Year Edition
+    categories: [Cinder's Faction, Chinese New Year]
+  - id: neopolitan/easter
+    name: Neopolitan Easter Edition
+    categories: [Cinder's Faction, Easter]
+  - id: neopolitan/halloween-v2
+    name: Neopolitan Halloween V2 Edition
+    categories: [Cinder's Faction, Halloween V2]
+  - id: neopolitan/summer
+    name: Neopolitan Summer Edition
+    categories: [Cinder's Faction, Summer]
+  - id: neopolitan/xmas
+    name: Neopolitan Christmas Edition
+    categories: [Cinder's Faction, Christmas]

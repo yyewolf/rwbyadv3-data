@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: strike
     name: Strike
+    kind: melee
     power: 83
     speed: 15
     stun: 18
     cooldown: 3
   - id: roguish_guile
     name: Roguish Guile
+    kind: melee
     power: 58
     speed: 19
     stun: 29
   - id: dust_blast
     name: Dust Blast
+    kind: ranged
     power: 70
     speed: 21
     stun: 16
     cooldown: 2
   - id: party_starter
     name: Party Starter
+    kind: melee
     power: 74
     speed: 14
     stun: 18
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: heavy
+  palette:
+    - '#3a3040'
+    - '#5a4a7a'
+    - '#d0c8e0'
+    - '#f0d2bd'

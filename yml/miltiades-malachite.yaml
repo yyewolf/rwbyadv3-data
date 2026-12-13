@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: quick_slash
     name: Quick Slash
+    kind: melee
     power: 83
     speed: 50
     stun: 11
     cooldown: 3
   - id: claw_dash
     name: Claw Dash
+    kind: dash
     power: 61
     speed: 0
     stun: 32
   - id: claw_trap
     name: Claw Trap
+    kind: melee
     power: 34
     speed: 0
     stun: 54
     cooldown: 2
   - id: feral_nova
     name: Feral Nova
+    kind: melee
     power: 56
     speed: 0
     stun: 44
@@ -40,10 +44,17 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#3a3040'
+    - '#5a4a7a'
+    - '#d0c8e0'
+    - '#f0d2bd'
 variants:
-- id: miltiades-malachite/summer
-  name: Miltiades Malachite Summer Edition
-  categories: [Junior's Club, Summer]
-- id: miltiades-malachite/xmas
-  name: Miltiades Malachite Christmas Edition
-  categories: [Junior's Club, Christmas]
+  - id: miltiades-malachite/summer
+    name: Miltiades Malachite Summer Edition
+    categories: [Junior's Club, Summer]
+  - id: miltiades-malachite/xmas
+    name: Miltiades Malachite Christmas Edition
+    categories: [Junior's Club, Christmas]

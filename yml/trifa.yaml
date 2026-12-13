@@ -13,22 +13,26 @@ base_stats:
 attacks:
   - id: cobweb
     name: Cobweb
+    kind: melee
     power: 70
     speed: 21
     stun: 25
   - id: venomous_bite
     name: Venomous Bite
+    kind: melee
     power: 83
     speed: 18
     stun: 17
     cooldown: 3
   - id: cocoon
     name: Cocoon
+    kind: melee
     power: 74
     speed: 20
     stun: 31
   - id: it_s_a_trap
     name: It's a trap!
+    kind: melee
     power: 58
     speed: 29
     stun: 28
@@ -38,7 +42,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#d7b082'
+    - '#a18360'
+    - '#103106'
+    - '#f0d2bd'
 variants:
-- id: trifa/summer
-  name: Trifa Summer Edition
-  categories: [White Fang, Summer]
+  - id: trifa/summer
+    name: Trifa Summer Edition
+    categories: [White Fang, Summer]

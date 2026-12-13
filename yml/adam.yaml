@@ -13,22 +13,26 @@ base_stats:
 attacks:
   - id: slash
     name: Wilt
+    kind: melee
     power: 80
     speed: 10
   - id: draw
     name: Quick Draw
+    kind: melee
     power: 55
     speed: 25
     stun: 20
   - id: sheathe
     name: Sheathe
+    kind: melee
     power: 0
     speed: 30
     aura_gain: 15
     effects:
-      - { status: guard, target: self, strength: 40, turns: 1 }
+      - {status: guard, target: self, strength: 40, turns: 1}
   - id: rend
     name: Rend
+    kind: melee
     power: 70
     speed: 10
     aura_cost: 20
@@ -37,6 +41,13 @@ semblance:
   name: Moonslice
   desc: Releases part of the damage taken since the last use.
   aura_cost: 25
+look:
+  body: light
+  palette:
+    - '#9c241e'
+    - '#611511'
+    - '#dd7b70'
+    - '#f0d2bd'
 script: adam.star
 state:
   taken: 0

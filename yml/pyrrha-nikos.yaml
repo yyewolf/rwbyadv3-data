@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: magnetic_slash
     name: Magnetic Slash
+    kind: melee
     power: 82
     speed: 23
     stun: 38
     cooldown: 3
   - id: snipe_hit
     name: Snipe hit
+    kind: ranged
     power: 58
     speed: 34
     stun: 32
     cooldown: 2
   - id: xiphos
     name: Xiphos
+    kind: melee
     power: 40
     speed: 23
     stun: 14
   - id: gloden_javelin
     name: Gloden Javelin
+    kind: melee
     power: 58
     speed: 29
     stun: 23
@@ -39,31 +43,38 @@ semblance:
   desc: Deals a fourth (1/4) of the damage you've received during the last time you used this semblance (or since the beginning).
   aura_cost: 60
   speed: 10
+look:
+  body: heavy
+  palette:
+    - '#c8401e'
+    - '#d7a53a'
+    - '#3a3a3a'
+    - '#f0c8a8'
 script: pyrrha-nikos.star
 state:
   taken: 0
 variants:
-- id: pyrrha-nikos/cny
-  name: Pyrrha Nikos Chinese New Year Edition
-  categories: [Team JNPR, Chinese New Year]
-- id: pyrrha-nikos/easter
-  name: Pyrrha Nikos Easter Edition
-  categories: [Team JNPR, Easter]
-- id: pyrrha-nikos/halloween
-  name: Pyrrha Nikos Halloween Edition
-  categories: [Team JNPR, Halloween]
-- id: pyrrha-nikos/halloween-v2
-  name: Pyrrha Nikos Halloween V2 Edition
-  categories: [Team JNPR, Halloween V2]
-- id: pyrrha-nikos/summer
-  name: Pyrrha Nikos Summer Edition
-  categories: [Team JNPR, Summer]
-- id: pyrrha-nikos/summer-v2
-  name: Pyrrha Nikos Summer V2 Edition
-  categories: [Team JNPR, Summer V2]
-- id: pyrrha-nikos/valentines-day
-  name: Pyrrha Nikos Valentine's Day Edition
-  categories: [Team JNPR, Valentine's Day]
-- id: pyrrha-nikos/xmas
-  name: Pyrrha Nikos Christmas Edition
-  categories: [Team JNPR, Christmas]
+  - id: pyrrha-nikos/cny
+    name: Pyrrha Nikos Chinese New Year Edition
+    categories: [Team JNPR, Chinese New Year]
+  - id: pyrrha-nikos/easter
+    name: Pyrrha Nikos Easter Edition
+    categories: [Team JNPR, Easter]
+  - id: pyrrha-nikos/halloween
+    name: Pyrrha Nikos Halloween Edition
+    categories: [Team JNPR, Halloween]
+  - id: pyrrha-nikos/halloween-v2
+    name: Pyrrha Nikos Halloween V2 Edition
+    categories: [Team JNPR, Halloween V2]
+  - id: pyrrha-nikos/summer
+    name: Pyrrha Nikos Summer Edition
+    categories: [Team JNPR, Summer]
+  - id: pyrrha-nikos/summer-v2
+    name: Pyrrha Nikos Summer V2 Edition
+    categories: [Team JNPR, Summer V2]
+  - id: pyrrha-nikos/valentines-day
+    name: Pyrrha Nikos Valentine's Day Edition
+    categories: [Team JNPR, Valentine's Day]
+  - id: pyrrha-nikos/xmas
+    name: Pyrrha Nikos Christmas Edition
+    categories: [Team JNPR, Christmas]

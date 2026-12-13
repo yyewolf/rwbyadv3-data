@@ -13,21 +13,25 @@ base_stats:
 attacks:
   - id: nom
     name: Nom
+    kind: melee
     power: 77
     speed: 22
     stun: 19
   - id: yum
     name: Yum
+    kind: melee
     power: 74
     speed: 22
     stun: 18
   - id: bah
     name: Bah
+    kind: melee
     power: 67
     speed: 21
     stun: 25
   - id: boohoo
     name: Boohoo
+    kind: melee
     power: 61
     speed: 21
     stun: 26
@@ -37,3 +41,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#b08a79'
+    - '#c6b193'
+    - '#7fa1b1'
+    - '#f0d2bd'

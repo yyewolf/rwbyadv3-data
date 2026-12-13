@@ -13,22 +13,26 @@ base_stats:
 attacks:
   - id: scythe_sweep
     name: Scythe Sweep
+    kind: melee
     power: 85
     speed: 10
   - id: petal_dash
     name: Petal Dash
+    kind: dash
     power: 45
     speed: 25
     stun: 25
   - id: take_cover
     name: Take Cover
+    kind: melee
     power: 0
     speed: 30
     aura_gain: 15
     effects:
-      - { status: guard, target: self, strength: 40, turns: 1 }
+      - {status: guard, target: self, strength: 40, turns: 1}
   - id: sniper_shot
     name: Sniper Shot
+    kind: ranged
     power: 95
     speed: 5
     aura_cost: 20
@@ -37,8 +41,15 @@ semblance:
   desc: Blurs into rose petals, striking fast before her foe can react.
   aura_cost: 30
   speed: 15
+look:
+  body: light
+  palette:
+    - '#2b1d24'
+    - '#b3122e'
+    - '#1c1c22'
+    - '#f2d3c0'
 script: ruby.star
 variants:
-- id: ruby/summer
-  name: Ruby Rose Summer Edition
-  categories: [Team RWBY, Summer]
+  - id: ruby/summer
+    name: Ruby Rose Summer Edition
+    categories: [Team RWBY, Summer]

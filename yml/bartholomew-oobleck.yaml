@@ -13,22 +13,26 @@ base_stats:
 attacks:
   - id: flamethrower
     name: Flamethrower
+    kind: ranged
     power: 82
     speed: 12
     stun: 18
     cooldown: 3
   - id: fire_blast
     name: Fire Blast
+    kind: ranged
     power: 67
     speed: 28
     stun: 25
   - id: spear_throw
     name: Spear Throw
+    kind: ranged
     power: 61
     speed: 14
     stun: 31
   - id: go_zwei_go
     name: Go Zwei Go!
+    kind: melee
     power: 74
     speed: 25
     stun: 24
@@ -38,3 +42,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: ranged
+  palette:
+    - '#1e484d'
+    - '#0f3a32'
+    - '#18463f'
+    - '#f0d2bd'

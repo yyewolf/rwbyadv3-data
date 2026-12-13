@@ -13,22 +13,26 @@ base_stats:
 attacks:
   - id: lotus_attack
     name: Lotus Attack
+    kind: melee
     power: 54
     speed: 54
     cooldown: 2
   - id: blossom_spirit
     name: Blossom Spirit
+    kind: melee
     power: 85
     speed: 13
     stun: 40
     cooldown: 3
   - id: bamboo_hit
     name: Bamboo hit
+    kind: melee
     power: 66
     speed: 32
     cooldown: 2
   - id: retaliate
     name: Retaliate
+    kind: melee
     power: 54
     speed: 18
     stun: 12
@@ -38,7 +42,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: heavy
+  palette:
+    - '#6e3e51'
+    - '#356f55'
+    - '#ddbab3'
+    - '#f0d2bd'
 variants:
-- id: an-ren/summer
-  name: An Ren Summer Edition
-  categories: [Parenting Team, Summer]
+  - id: an-ren/summer
+    name: An Ren Summer Edition
+    categories: [Parenting Team, Summer]

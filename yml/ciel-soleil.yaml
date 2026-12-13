@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: persistent_look
     name: Persistent Look
+    kind: melee
     power: 61
     speed: 28
     stun: 28
   - id: vault_breaker
     name: Vault Breaker
+    kind: melee
     power: 70
     speed: 16
     stun: 34
     cooldown: 2
   - id: smash
     name: Smash
+    kind: melee
     power: 64
     speed: 22
     stun: 42
     cooldown: 2
   - id: chic_kick
     name: Chic Kick
+    kind: melee
     power: 69
     speed: 21
     stun: 16
@@ -40,10 +44,17 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 85
+look:
+  body: heavy
+  palette:
+    - '#007793'
+    - '#975937'
+    - '#683b25'
+    - '#f0d2bd'
 variants:
-- id: ciel-soleil/easter
-  name: Ciel Soleil Easter Edition
-  categories: [Team Penny, Easter]
-- id: ciel-soleil/summer
-  name: Ciel Soleil Summer Edition
-  categories: [Team Penny, Summer]
+  - id: ciel-soleil/easter
+    name: Ciel Soleil Easter Edition
+    categories: [Team Penny, Easter]
+  - id: ciel-soleil/summer
+    name: Ciel Soleil Summer Edition
+    categories: [Team Penny, Summer]

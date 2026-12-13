@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: dust_whirlwind
     name: Dust Whirlwind
+    kind: melee
     power: 77
     speed: 0
     stun: 44
     cooldown: 2
   - id: spear_hit
     name: Spear-Hit
+    kind: ranged
     power: 51
     speed: 45
     stun: 38
     cooldown: 2
   - id: bane_release
     name: Bane Release
+    kind: melee
     power: 83
     speed: 12
     stun: 8
     cooldown: 3
   - id: angry_jolt
     name: Angry Jolt
+    kind: melee
     power: 40
     speed: 15
     stun: 8
@@ -40,7 +44,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: light
+  palette:
+    - '#f3d280'
+    - '#623015'
+    - '#9e7a31'
+    - '#f0d2bd'
 variants:
-- id: dew-gayl/summer
-  name: Dew Gayl Summer Edition
-  categories: [Team NDGO, Summer]
+  - id: dew-gayl/summer
+    name: Dew Gayl Summer Edition
+    categories: [Team NDGO, Summer]

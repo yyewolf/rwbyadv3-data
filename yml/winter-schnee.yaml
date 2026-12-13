@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: frosted_sword
     name: Frosted Sword
+    kind: melee
     power: 61
     speed: 26
     stun: 24
   - id: duelist_s_dance
     name: Duelist's Dance
+    kind: melee
     power: 66
     speed: 14
     stun: 44
     cooldown: 2
   - id: frozen_sword_slash
     name: Frozen Sword Slash
+    kind: melee
     power: 72
     speed: 24
     stun: 26
     cooldown: 2
   - id: ice_monster
     name: Ice Monster
+    kind: ranged
     power: 67
     speed: 25
     stun: 14
@@ -40,13 +44,20 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 82
+look:
+  body: caster
+  palette:
+    - '#7286a4'
+    - '#2e4b60'
+    - '#b9c9e3'
+    - '#f0d2bd'
 variants:
-- id: winter-schnee/easter
-  name: Winter Schnee Easter Edition
-  categories: [Schnee Family, Easter]
-- id: winter-schnee/summer
-  name: Winter Schnee Summer Edition
-  categories: [Schnee Family, Summer]
-- id: winter-schnee/summer-v2
-  name: Winter Schnee Summer V2 Edition
-  categories: [Schnee Family, Summer V2]
+  - id: winter-schnee/easter
+    name: Winter Schnee Easter Edition
+    categories: [Schnee Family, Easter]
+  - id: winter-schnee/summer
+    name: Winter Schnee Summer Edition
+    categories: [Schnee Family, Summer]
+  - id: winter-schnee/summer-v2
+    name: Winter Schnee Summer V2 Edition
+    categories: [Schnee Family, Summer V2]

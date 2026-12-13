@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: patch_up
     name: Patch up
+    kind: melee
     power: 0
     speed: 80
     heal: 42
   - id: crippling_slash
     name: Crippling Slash
+    kind: melee
     power: 77
     speed: 0
     stun: 23
     cooldown: 2
   - id: rive
     name: Rive
+    kind: melee
     power: 51
     speed: 0
     stun: 12
     cooldown: 2
   - id: riposte
     name: Riposte
+    kind: melee
     power: 56
     speed: 0
     stun: 23
@@ -41,10 +45,17 @@ semblance:
   speed: 10
   power: 80
   heal: 14
+look:
+  body: heavy
+  palette:
+    - '#f0d66a'
+    - '#e9e4d8'
+    - '#4a5a8a'
+    - '#f2d0b8'
 variants:
-- id: jaune-arc/halloween
-  name: Jaune Arc Halloween Edition
-  categories: [Team JNPR, Halloween]
-- id: jaune-arc/summer
-  name: Jaune Arc Summer Edition
-  categories: [Team JNPR, Summer]
+  - id: jaune-arc/halloween
+    name: Jaune Arc Halloween Edition
+    categories: [Team JNPR, Halloween]
+  - id: jaune-arc/summer
+    name: Jaune Arc Summer Edition
+    categories: [Team JNPR, Summer]

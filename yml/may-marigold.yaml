@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: leap_strike
     name: Leap Strike
+    kind: dash
     power: 78
     speed: 42
     stun: 33
     cooldown: 2
   - id: counter_strike
     name: Counter Strike
+    kind: melee
     power: 58
     speed: 12
     stun: 20
     cooldown: 2
   - id: lacerating_shot
     name: Lacerating Shot
+    kind: ranged
     power: 58
     speed: 11
     stun: 20
     cooldown: 2
   - id: darkness_strike
     name: Darkness Strike
+    kind: melee
     power: 45
     speed: 13
     stun: 23
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 82
+look:
+  body: light
+  palette:
+    - '#a5785b'
+    - '#663e28'
+    - '#c19779'
+    - '#f0d2bd'

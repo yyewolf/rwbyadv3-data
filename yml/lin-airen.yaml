@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: dancing_breeze
     name: Dancing breeze
+    kind: melee
     power: 61
     speed: 29
     stun: 25
     cooldown: 2
   - id: swirling_webs
     name: Swirling webs
+    kind: melee
     power: 67
     speed: 24
     stun: 18
     cooldown: 2
   - id: fiery_revenge
     name: Fiery revenge
+    kind: melee
     power: 80
     speed: 18
     stun: 19
     cooldown: 3
   - id: show_time
     name: Show time
+    kind: melee
     power: 43
     speed: 28
     stun: 31
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#3a3040'
+    - '#5a4a7a'
+    - '#d0c8e0'
+    - '#f0d2bd'

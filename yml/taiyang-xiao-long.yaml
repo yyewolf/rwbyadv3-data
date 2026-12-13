@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: knuckle_down
     name: Knuckle Down
+    kind: melee
     power: 83
     speed: 18
     stun: 28
     cooldown: 3
   - id: charge
     name: Charge
+    kind: dash
     power: 54
     speed: 28
     stun: 29
   - id: smash
     name: Smash !
+    kind: melee
     power: 67
     speed: 0
     stun: 17
     cooldown: 2
   - id: high_kick
     name: High Kick
+    kind: melee
     power: 77
     speed: 21
     stun: 17
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: heavy
+  palette:
+    - '#a57d5d'
+    - '#9d8360'
+    - '#eac295'
+    - '#f0d2bd'

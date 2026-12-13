@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: fast_knuckles
     name: Fast Knuckles
+    kind: melee
     power: 83
     speed: 11
     stun: 23
     cooldown: 3
   - id: electric_speed
     name: Electric Speed
+    kind: melee
     power: 58
     speed: 34
     stun: 32
     cooldown: 2
   - id: wombo_combo
     name: Wombo Combo
+    kind: melee
     power: 66
     speed: 56
     stun: 21
     cooldown: 2
   - id: crab_fists
     name: Crab Fists
+    kind: melee
     power: 58
     speed: 34
     stun: 32
@@ -40,4 +44,11 @@ semblance:
   aura_cost: 60
   speed: 50
   effects:
-    - { status: guard, target: self, strength: 62, turns: 1 }
+    - {status: guard, target: self, strength: 62, turns: 1}
+look:
+  body: heavy
+  palette:
+    - '#9f7075'
+    - '#d0abdc'
+    - '#8a4742'
+    - '#f0d2bd'

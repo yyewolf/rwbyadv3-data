@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: sound_waves
     name: Sound Waves
+    kind: melee
     power: 58
     speed: 63
     stun: 45
     cooldown: 2
   - id: clones
     name: Clones
+    kind: melee
     power: 83
     speed: 0
     stun: 30
     cooldown: 3
   - id: sound_blast
     name: Sound Blast
+    kind: ranged
     power: 66
     speed: 12
     stun: 22
     cooldown: 2
   - id: fire_wave
     name: Fire wave
+    kind: ranged
     power: 45
     speed: 14
     stun: 34
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 99
+look:
+  body: ranged
+  palette:
+    - '#7cf2ec'
+    - '#29625e'
+    - '#50d9e1'
+    - '#f0d2bd'

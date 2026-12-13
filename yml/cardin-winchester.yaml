@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: explosive_strike
     name: Explosive Strike
+    kind: melee
     power: 54
     speed: 4
     stun: 45
   - id: low_slash
     name: Low slash
+    kind: melee
     power: 62
     speed: 20
     stun: 12
     cooldown: 2
   - id: brutal_crane_flush
     name: Brutal Crane Flush
+    kind: melee
     power: 86
     speed: 5
     stun: 23
     cooldown: 3
   - id: rage_binding
     name: Rage Binding
+    kind: melee
     power: 86
     speed: 5
     stun: 23
@@ -41,3 +45,10 @@ semblance:
   speed: 10
   power: 88
   stun: 51
+look:
+  body: heavy
+  palette:
+    - '#ac965e'
+    - '#deaea7'
+    - '#001d2f'
+    - '#f0d2bd'

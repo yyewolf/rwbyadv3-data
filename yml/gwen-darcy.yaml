@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: ballet_knives
     name: Ballet Knives
+    kind: melee
     power: 82
     speed: 42
     stun: 23
     cooldown: 3
   - id: oops
     name: Oops
+    kind: melee
     power: 51
     speed: 12
     stun: 34
     cooldown: 2
   - id: knife_burst
     name: Knife Burst
+    kind: melee
     power: 66
     speed: 10
     stun: 34
     cooldown: 2
   - id: assault
     name: Assault
+    kind: melee
     power: 56
     speed: 18
     stun: 21
@@ -40,7 +44,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: light
+  palette:
+    - '#ecba9e'
+    - '#0ecce1'
+    - '#a17d6c'
+    - '#f0d2bd'
 variants:
-- id: gwen-darcy/summer
-  name: Gwen Darcy Summer Edition
-  categories: [Team NDGO, Summer]
+  - id: gwen-darcy/summer
+    name: Gwen Darcy Summer Edition
+    categories: [Team NDGO, Summer]

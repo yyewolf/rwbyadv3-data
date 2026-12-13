@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: gravity_boost
     name: Gravity Boost
+    kind: melee
     power: 78
     speed: 12
     stun: 28
     cooldown: 42
   - id: fire_flames
     name: Fire Flames
+    kind: ranged
     power: 46
     speed: 18
     stun: 22
   - id: ew_frozen
     name: "Ew~ Frozen !"
+    kind: melee
     power: 75
     speed: 21
     stun: 31
     cooldown: 2
   - id: iron_scratch
     name: Iron Scratch
+    kind: melee
     power: 83
     speed: 25
     stun: 17
@@ -40,4 +44,11 @@ semblance:
   aura_cost: 60
   speed: 50
   effects:
-    - { status: buff, target: self, stat: damage, strength: 150, turns: 2 }
+    - {status: buff, target: self, stat: damage, strength: 150, turns: 2}
+look:
+  body: light
+  palette:
+    - '#3a3040'
+    - '#5a4a7a'
+    - '#d0c8e0'
+    - '#f0d2bd'

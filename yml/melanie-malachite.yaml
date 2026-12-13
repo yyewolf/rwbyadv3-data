@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: high_kick
     name: High Kick
+    kind: melee
     power: 83
     speed: 50
     stun: 11
     cooldown: 3
   - id: backflip_slash
     name: Backflip Slash
+    kind: melee
     power: 61
     speed: 0
     stun: 32
   - id: back_kick
     name: Back Kick
+    kind: melee
     power: 34
     speed: 0
     stun: 54
     cooldown: 2
   - id: low_kick
     name: Low Kick
+    kind: melee
     power: 56
     speed: 0
     stun: 44
@@ -40,10 +44,17 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#e94a45'
+    - '#e8090c'
+    - '#a13532'
+    - '#f0d2bd'
 variants:
-- id: melanie-malachite/summer
-  name: Melanie Malachite Summer Edition
-  categories: [Junior's Club, Summer]
-- id: melanie-malachite/xmas
-  name: Melanie Malachite Christmas Edition
-  categories: [Junior's Club, Christmas]
+  - id: melanie-malachite/summer
+    name: Melanie Malachite Summer Edition
+    categories: [Junior's Club, Summer]
+  - id: melanie-malachite/xmas
+    name: Melanie Malachite Christmas Edition
+    categories: [Junior's Club, Christmas]

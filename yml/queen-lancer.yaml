@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: firing_stinger
     name: Firing Stinger
+    kind: melee
     power: 77
     speed: 18
     stun: 16
     cooldown: 3
   - id: projectiles
     name: Projectiles
+    kind: melee
     power: 43
     speed: 21
     stun: 31
   - id: ramming
     name: Ramming
+    kind: melee
     power: 58
     speed: 32
     stun: 12
     cooldown: 2
   - id: toxik_venom
     name: Toxik Venom
+    kind: melee
     power: 62
     speed: 19
     stun: 25
@@ -39,3 +43,10 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   power: 85
+look:
+  body: giant
+  palette:
+    - '#d25654'
+    - '#ce4e50'
+    - '#a43538'
+    - '#f0d2bd'

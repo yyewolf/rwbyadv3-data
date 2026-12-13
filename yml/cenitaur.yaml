@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: smash
     name: Smash
+    kind: melee
     power: 62
     speed: 29
     stun: 21
     cooldown: 2
   - id: chant
     name: Chant
+    kind: melee
     power: 54
     speed: 24
     stun: 12
   - id: intimidate
     name: Intimidate
+    kind: melee
     power: 59
     speed: 14
     stun: 31
     cooldown: 2
   - id: rupture
     name: Rupture
+    kind: melee
     power: 58
     speed: 17
     stun: 23
@@ -41,3 +45,10 @@ semblance:
   aura_cost: 60
   speed: 60
   power: 50
+look:
+  body: giant
+  palette:
+    - '#779500'
+    - '#3c5f00'
+    - '#273300'
+    - '#f0d2bd'

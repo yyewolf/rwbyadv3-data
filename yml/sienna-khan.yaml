@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: throwning_blades
     name: Throwning Blades
+    kind: ranged
     power: 62
     speed: 27
     stun: 21
     cooldown: 2
   - id: grab
     name: Grab
+    kind: melee
     power: 56
     speed: 14
     stun: 34
   - id: fire_whip
     name: Fire Whip
+    kind: ranged
     power: 64
     speed: 14
     stun: 24
     cooldown: 2
   - id: cerberus_s_bark
     name: Cerberus's Bark
+    kind: melee
     power: 67
     speed: 19
     stun: 28
@@ -40,7 +44,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 82
+look:
+  body: ranged
+  palette:
+    - '#651f13'
+    - '#580208'
+    - '#390002'
+    - '#f0d2bd'
 variants:
-- id: sienna-khan/summer
-  name: Sienna Khan Summer Edition
-  categories: [White Fang, Summer]
+  - id: sienna-khan/summer
+    name: Sienna Khan Summer Edition
+    categories: [White Fang, Summer]

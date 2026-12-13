@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: biting
     name: Biting
+    kind: melee
     power: 62
     speed: 29
     stun: 21
     cooldown: 2
   - id: clawing
     name: Clawing
+    kind: melee
     power: 54
     speed: 24
     stun: 12
   - id: charging
     name: Charging
+    kind: melee
     power: 59
     speed: 14
     stun: 31
     cooldown: 2
   - id: howl
     name: Howl
+    kind: melee
     power: 58
     speed: 17
     stun: 23
@@ -41,3 +45,10 @@ semblance:
   aura_cost: 60
   speed: 60
   power: 50
+look:
+  body: beast
+  palette:
+    - '#a52c32'
+    - '#a62724'
+    - '#d58389'
+    - '#f0d2bd'

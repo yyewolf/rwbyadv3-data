@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: dachi
     name: "Ōdachi"
+    kind: melee
     power: 82
     speed: 18
     stun: 19
     cooldown: 3
   - id: icy_sword
     name: Icy Sword !
+    kind: melee
     power: 74
     speed: 22
     stun: 28
     cooldown: 2
   - id: fire_eyes
     name: Fire Eyes
+    kind: ranged
     power: 56
     speed: 29
     stun: 31
   - id: slash_of_death
     name: Slash of Death
+    kind: melee
     power: 77
     speed: 15
     stun: 21
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: caster
+  palette:
+    - '#5a2c16'
+    - '#360b01'
+    - '#8a6143'
+    - '#f0d2bd'

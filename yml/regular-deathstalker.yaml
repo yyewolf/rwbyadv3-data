@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: sting
     name: Sting
+    kind: melee
     power: 61
     speed: 18
     stun: 31
     cooldown: 2
   - id: pinches
     name: Pinches
+    kind: melee
     power: 43
     speed: 24
     stun: 24
   - id: deadly_bite
     name: Deadly Bite
+    kind: melee
     power: 58
     speed: 14
     stun: 24
     cooldown: 2
   - id: venom
     name: Venom
+    kind: melee
     power: 66
     speed: 19
     stun: 28
@@ -39,3 +43,10 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   power: 85
+look:
+  body: giant
+  palette:
+    - '#9f3c26'
+    - '#f7bc3c'
+    - '#67331f'
+    - '#f0d2bd'

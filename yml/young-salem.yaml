@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: revenge
     name: Revenge
+    kind: melee
     power: 75
     speed: 25
     stun: 32
     cooldown: 2
   - id: hatred
     name: Hatred
+    kind: melee
     power: 85
     speed: 21
     stun: 15
     cooldown: 3
   - id: salem_s_tears
     name: Salem's tears
+    kind: melee
     power: 61
     speed: 29
     stun: 40
   - id: heartache
     name: Heartache
+    kind: melee
     power: 78
     speed: 18
     stun: 27
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#3a3040'
+    - '#5a4a7a'
+    - '#d0c8e0'
+    - '#f0d2bd'

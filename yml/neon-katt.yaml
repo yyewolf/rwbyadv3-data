@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: rainbow_dash
     name: Rainbow Dash
+    kind: dash
     power: 67
     speed: 30
     stun: 15
     cooldown: 2
   - id: nunchaku
     name: Nunchaku!
+    kind: melee
     power: 82
     speed: 20
     stun: 30
     cooldown: 3
   - id: wink_wink
     name: Wink Wink
+    kind: melee
     power: 45
     speed: 10
     stun: 20
   - id: never_miss_a_beat
     name: Never Miss a Beat
+    kind: melee
     power: 56
     speed: 15
     stun: 32
@@ -40,7 +44,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: light
+  palette:
+    - '#b1605e'
+    - '#a2f3e4'
+    - '#3296a6'
+    - '#f0d2bd'
 variants:
-- id: neon-katt/summer
-  name: Neon Katt Summer Edition
-  categories: [Team FNKI, Summer]
+  - id: neon-katt/summer
+    name: Neon Katt Summer Edition
+    categories: [Team FNKI, Summer]

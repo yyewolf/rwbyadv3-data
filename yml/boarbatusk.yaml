@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: tusks
     name: Tusks
+    kind: melee
     power: 62
     speed: 22
     stun: 26
     cooldown: 2
   - id: charges
     name: Charges
+    kind: dash
     power: 37
     speed: 24
     stun: 31
   - id: hoof
     name: Hoof
+    kind: melee
     power: 75
     speed: 18
     stun: 15
     cooldown: 3
   - id: body_rolls
     name: Body Rolls
+    kind: melee
     power: 56
     speed: 23
     stun: 21
@@ -41,3 +45,10 @@ semblance:
   aura_cost: 60
   speed: 60
   power: 50
+look:
+  body: beast
+  palette:
+    - '#a03528'
+    - '#db917e'
+    - '#642415'
+    - '#f0d2bd'

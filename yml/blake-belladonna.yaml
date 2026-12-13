@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: dash_attack
     name: Dash attack
+    kind: dash
     power: 40
     speed: 55
     stun: 20
   - id: from_behind
     name: From behind
+    kind: melee
     power: 77
     speed: 12
     stun: 22
     cooldown: 2
   - id: leap_dive
     name: Leap Dive
+    kind: dash
     power: 69
     speed: 35
     stun: 28
     cooldown: 2
   - id: nova_burst
     name: Nova Burst
+    kind: melee
     power: 51
     speed: 12
     stun: 33
@@ -41,26 +45,33 @@ semblance:
   speed: 50
   heal: 10
   effects:
-    - { status: guard, target: self, strength: 72, turns: 1 }
+    - {status: guard, target: self, strength: 72, turns: 1}
+look:
+  body: light
+  palette:
+    - '#1d1a24'
+    - '#3a3046'
+    - '#e6e1ea'
+    - '#f1d4c4'
 variants:
-- id: blake-belladonna/cny
-  name: Blake Belladonna Chinese New Year Edition
-  categories: [Team RWBY, Chinese New Year]
-- id: blake-belladonna/easter
-  name: Blake Belladonna Easter Edition
-  categories: [Team RWBY, Easter]
-- id: blake-belladonna/halloween
-  name: Blake Belladonna Halloween Edition
-  categories: [Team RWBY, Halloween]
-- id: blake-belladonna/halloween-v2
-  name: Blake Belladonna Halloween V2 Edition
-  categories: [Team RWBY, Halloween V2]
-- id: blake-belladonna/summer
-  name: Blake Belladonna Summer Edition
-  categories: [Team RWBY, Summer]
-- id: blake-belladonna/summer-v2
-  name: Blake Belladonna Summer V2 Edition
-  categories: [Team RWBY, Summer V2]
-- id: blake-belladonna/xmas
-  name: Blake Belladonna Christmas Edition
-  categories: [Team RWBY, Christmas]
+  - id: blake-belladonna/cny
+    name: Blake Belladonna Chinese New Year Edition
+    categories: [Team RWBY, Chinese New Year]
+  - id: blake-belladonna/easter
+    name: Blake Belladonna Easter Edition
+    categories: [Team RWBY, Easter]
+  - id: blake-belladonna/halloween
+    name: Blake Belladonna Halloween Edition
+    categories: [Team RWBY, Halloween]
+  - id: blake-belladonna/halloween-v2
+    name: Blake Belladonna Halloween V2 Edition
+    categories: [Team RWBY, Halloween V2]
+  - id: blake-belladonna/summer
+    name: Blake Belladonna Summer Edition
+    categories: [Team RWBY, Summer]
+  - id: blake-belladonna/summer-v2
+    name: Blake Belladonna Summer V2 Edition
+    categories: [Team RWBY, Summer V2]
+  - id: blake-belladonna/xmas
+    name: Blake Belladonna Christmas Edition
+    categories: [Team RWBY, Christmas]

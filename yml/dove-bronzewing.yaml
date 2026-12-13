@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: headshot
     name: Headshot !
+    kind: ranged
     power: 77
     speed: 52
     stun: 12
     cooldown: 3
   - id: quick_slash
     name: Quick Slash
+    kind: melee
     power: 56
     speed: 0
     stun: 32
     cooldown: 2
   - id: crescent_slam
     name: Crescent Slam
+    kind: melee
     power: 66
     speed: 0
     stun: 15
     cooldown: 2
   - id: outburst
     name: Outburst
+    kind: melee
     power: 51
     speed: 12
     stun: 24
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 69
+look:
+  body: light
+  palette:
+    - '#69583f'
+    - '#eec5b2'
+    - '#a88a5c'
+    - '#f0d2bd'

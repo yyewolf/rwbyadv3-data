@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: rose_petal
     name: Rose Petal
+    kind: melee
     power: 77
     speed: 27
     stun: 14
     cooldown: 2
   - id: silver_eyes
     name: Silver Eyes
+    kind: melee
     power: 74
     speed: 18
     stun: 24
     cooldown: 2
   - id: good_bye
     name: Good Bye
+    kind: melee
     power: 78
     speed: 28
     stun: 15
     cooldown: 2
   - id: ruby_s_tears
     name: Ruby's Tears
+    kind: melee
     power: 70
     speed: 16
     stun: 30
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#d19872'
+    - '#660a07'
+    - '#b5805d'
+    - '#f0d2bd'

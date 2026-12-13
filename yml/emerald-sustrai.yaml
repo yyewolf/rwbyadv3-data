@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: kusarigama
     name: Kusarigama
+    kind: melee
     power: 86
     speed: 21
     stun: 28
     cooldown: 3
   - id: large_sickles
     name: Large Sickles
+    kind: melee
     power: 58
     speed: 29
     stun: 18
     cooldown: 2
   - id: punch
     name: Punch!
+    kind: melee
     power: 38
     speed: 32
     stun: 31
   - id: bullet_time
     name: Bullet Time
+    kind: ranged
     power: 70
     speed: 26
     stun: 24
@@ -40,7 +44,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: ranged
+  palette:
+    - '#ac7f75'
+    - '#deb4b9'
+    - '#d19e99'
+    - '#f0d2bd'
 variants:
-- id: emerald-sustrai/summer
-  name: Emerald Sustrai Summer Edition
-  categories: [Cinder's Faction, Summer]
+  - id: emerald-sustrai/summer
+    name: Emerald Sustrai Summer Edition
+    categories: [Cinder's Faction, Summer]

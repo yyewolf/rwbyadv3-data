@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: arrogant_look
     name: Arrogant Look
+    kind: melee
     power: 62
     speed: 26
     stun: 24
     cooldown: 2
   - id: cold_greeting
     name: Cold Greeting
+    kind: melee
     power: 66
     speed: 29
     stun: 28
     cooldown: 2
   - id: what_a_pity
     name: What a pity
+    kind: melee
     power: 67
     speed: 24
     stun: 26
     cooldown: 2
   - id: mischievous_smile
     name: Mischievous Smile
+    kind: melee
     power: 61
     speed: 25
     stun: 14
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 82
+look:
+  body: light
+  palette:
+    - '#6689a1'
+    - '#5a719a'
+    - '#283c60'
+    - '#f0d2bd'

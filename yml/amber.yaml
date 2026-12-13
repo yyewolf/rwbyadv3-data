@@ -13,22 +13,26 @@ base_stats:
 attacks:
   - id: falling_leaves
     name: Falling Leaves
+    kind: melee
     power: 86
     speed: 15
     stun: 18
     cooldown: 3
   - id: reverse_shield
-    name: Reverse shield 
+    name: Reverse shield
+    kind: melee
     power: 61
     speed: 28
     stun: 27
   - id: brown_fire
     name: Brown Fire
+    kind: ranged
     power: 77
     speed: 14
     stun: 21
   - id: blasts_of_wind
     name: Blasts of Wind
+    kind: ranged
     power: 70
     speed: 17
     stun: 35
@@ -38,7 +42,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: ranged
+  palette:
+    - '#9d7565'
+    - '#603c32'
+    - '#c3945e'
+    - '#f0d2bd'
 variants:
-- id: amber/summer
-  name: Amber Summer Edition
-  categories: [Maiden, Summer]
+  - id: amber/summer
+    name: Amber Summer Edition
+    categories: [Maiden, Summer]

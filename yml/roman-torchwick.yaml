@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: flare_gun
     name: Flare Gun
+    kind: ranged
     power: 85
     speed: 29
     stun: 24
     cooldown: 3
   - id: sword_cane
     name: Sword Cane
+    kind: melee
     power: 54
     speed: 18
     stun: 23
     cooldown: 2
   - id: come_here
     name: Come here!
+    kind: melee
     power: 34
     speed: 22
     stun: 42
   - id: guess_who
     name: Guess who?
+    kind: melee
     power: 70
     speed: 31
     stun: 12
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: ranged
+  palette:
+    - '#d8bc99'
+    - '#e2a173'
+    - '#a88a68'
+    - '#f0d2bd'

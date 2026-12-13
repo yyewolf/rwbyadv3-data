@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: flight
     name: Flight,
+    kind: melee
     power: 54
     speed: 21
     stun: 28
   - id: spawning_grimm
     name: Spawning Grimm
+    kind: melee
     power: 62
     speed: 23
     stun: 12
     cooldown: 2
   - id: ramming
     name: Ramming
+    kind: melee
     power: 58
     speed: 26
     stun: 24
     cooldown: 2
   - id: bite
     name: Bite
+    kind: melee
     power: 59
     speed: 12
     stun: 31
@@ -41,3 +45,10 @@ semblance:
   aura_cost: 60
   speed: 60
   power: 50
+look:
+  body: flyer
+  palette:
+    - '#6b141b'
+    - '#883540'
+    - '#561817'
+    - '#f0d2bd'

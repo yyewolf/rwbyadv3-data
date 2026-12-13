@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: fast_throw
     name: Fast Throw
+    kind: ranged
     power: 74
     speed: 31
     stun: 22
     cooldown: 2
   - id: aura_slicer
     name: Aura Slicer
+    kind: ranged
     power: 61
     speed: 22
     stun: 12
     cooldown: 2
   - id: quick_slash
     name: Quick Slash
+    kind: melee
     power: 66
     speed: 31
     stun: 18
     cooldown: 2
   - id: blade_of_dust
     name: Blade of Dust
+    kind: melee
     power: 50
     speed: 18
     stun: 31
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 78
+look:
+  body: ranged
+  palette:
+    - '#f4d9c8'
+    - '#e0c2a2'
+    - '#e6f2c8'
+    - '#f0d2bd'

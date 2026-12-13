@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: lunges
     name: Lunges
+    kind: dash
     power: 64
     speed: 13
     stun: 24
     cooldown: 2
   - id: claw_strikes
     name: Claw Strikes
+    kind: melee
     power: 58
     speed: 24
     stun: 26
     cooldown: 2
   - id: bites
     name: Bites
+    kind: melee
     power: 61
     speed: 27
     stun: 19
     cooldown: 2
   - id: flight
     name: Flight
+    kind: melee
     power: 54
     speed: 28
     stun: 16
@@ -39,3 +43,10 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   power: 85
+look:
+  body: flyer
+  palette:
+    - '#690012'
+    - '#88011e'
+    - '#2c345f'
+    - '#f0d2bd'

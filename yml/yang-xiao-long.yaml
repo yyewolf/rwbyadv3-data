@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: skull_cracker
     name: Skull cracker
+    kind: melee
     power: 56
     speed: 12
     stun: 42
     cooldown: 2
   - id: upper_cut
     name: Upper cut
+    kind: melee
     power: 70
     speed: 38
     stun: 12
     cooldown: 2
   - id: i_m_on_fire
-    name: "I'm on fire ! 🔥"
+    name: "I'm on fire ! \U0001F525"
+    kind: ranged
     power: 51
     speed: 33
     stun: 24
   - id: low_punch
     name: Low punch
+    kind: melee
     power: 62
     speed: 54
     stun: 12
@@ -39,38 +43,45 @@ semblance:
   desc: Deals the damage you've received during the last time you used this semblance (or since the beginning).
   aura_cost: 60
   speed: 60
+look:
+  body: heavy
+  palette:
+    - '#f2c230'
+    - '#8a5a2b'
+    - '#f5e8c8'
+    - '#f2cfb5'
 script: yang-xiao-long.star
 state:
   taken: 0
 variants:
-- id: yang-xiao-long/birthday
-  name: Yang Xiao Long Birthday Edition
-  categories: [Team RWBY, Birthday]
-  base_stats:
-    health: 173
-    aura: 87
-    armor: 30
-    damage: 40
-    healing: 0
-    speed: 5
-- id: yang-xiao-long/cny
-  name: Yang Xiao Long Chinese New Year Edition
-  categories: [Team RWBY, Chinese New Year]
-- id: yang-xiao-long/easter
-  name: Yang Xiao Long Easter Edition
-  categories: [Team RWBY, Easter]
-- id: yang-xiao-long/halloween
-  name: Yang Xiao Long Halloween Edition
-  categories: [Team RWBY, Halloween]
-- id: yang-xiao-long/halloween-v2
-  name: Yang Xiao Long Halloween V2 Edition
-  categories: [Team RWBY, Halloween V2]
-- id: yang-xiao-long/summer
-  name: Yang Xiao Long Summer Edition
-  categories: [Team RWBY, Summer]
-- id: yang-xiao-long/summer-v2
-  name: Yang Xiao Long Summer V2 Edition
-  categories: [Team RWBY, Summer V2]
-- id: yang-xiao-long/xmas
-  name: Yang Xiao Long Christmas Edition
-  categories: [Team RWBY, Christmas]
+  - id: yang-xiao-long/birthday
+    name: Yang Xiao Long Birthday Edition
+    categories: [Team RWBY, Birthday]
+    base_stats:
+      health: 173
+      aura: 87
+      armor: 30
+      damage: 40
+      healing: 0
+      speed: 5
+  - id: yang-xiao-long/cny
+    name: Yang Xiao Long Chinese New Year Edition
+    categories: [Team RWBY, Chinese New Year]
+  - id: yang-xiao-long/easter
+    name: Yang Xiao Long Easter Edition
+    categories: [Team RWBY, Easter]
+  - id: yang-xiao-long/halloween
+    name: Yang Xiao Long Halloween Edition
+    categories: [Team RWBY, Halloween]
+  - id: yang-xiao-long/halloween-v2
+    name: Yang Xiao Long Halloween V2 Edition
+    categories: [Team RWBY, Halloween V2]
+  - id: yang-xiao-long/summer
+    name: Yang Xiao Long Summer Edition
+    categories: [Team RWBY, Summer]
+  - id: yang-xiao-long/summer-v2
+    name: Yang Xiao Long Summer V2 Edition
+    categories: [Team RWBY, Summer V2]
+  - id: yang-xiao-long/xmas
+    name: Yang Xiao Long Christmas Edition
+    categories: [Team RWBY, Christmas]

@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: vine_slap
     name: Vine Slap
+    kind: melee
     power: 74
     speed: 12
     stun: 50
     cooldown: 2
   - id: boomerang
     name: Boomerang
+    kind: melee
     power: 56
     speed: 31
     stun: 28
     cooldown: 2
   - id: lance
     name: Lance
+    kind: melee
     power: 43
     speed: 27
     stun: 35
   - id: genesis
     name: Genesis
+    kind: melee
     power: 61
     speed: 52
     stun: 12
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: light
+  palette:
+    - '#5c0005'
+    - '#9f8973'
+    - '#a18974'
+    - '#f0d2bd'

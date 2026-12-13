@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: shock_burst
     name: Shock burst
+    kind: melee
     power: 67
     speed: 21
     stun: 32
     cooldown: 2
   - id: heal_up
     name: Heal up!
+    kind: melee
     power: 0
     speed: 54
     heal: 40
   - id: spinning_slash
     name: Spinning Slash
+    kind: melee
     power: 50
     speed: 19
     stun: 26
     cooldown: 2
   - id: dash_in
     name: Dash in
+    kind: dash
     power: 61
     speed: 32
     stun: 31
@@ -41,3 +45,10 @@ semblance:
   speed: 10
   power: 88
   heal: 12
+look:
+  body: light
+  palette:
+    - '#63432d'
+    - '#8f695f'
+    - '#715638'
+    - '#f0d2bd'

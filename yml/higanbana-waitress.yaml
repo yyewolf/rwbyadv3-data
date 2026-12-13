@@ -13,21 +13,25 @@ base_stats:
 attacks:
   - id: slap
     name: Slap!
+    kind: melee
     power: 77
     speed: 19
     stun: 18
   - id: want_a_drink
     name: Want a drink?
+    kind: melee
     power: 67
     speed: 21
     stun: 26
   - id: kick
     name: Kick
+    kind: melee
     power: 72
     speed: 25
     stun: 24
   - id: owo
     name: OwO
+    kind: melee
     power: 62
     speed: 29
     stun: 31
@@ -37,3 +41,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#572b1d'
+    - '#c98b62'
+    - '#966951'
+    - '#f0d2bd'

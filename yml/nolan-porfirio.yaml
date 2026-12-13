@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: quick_slash
     name: Quick Slash
+    kind: melee
     power: 72
     speed: 12
     stun: 11
     cooldown: 2
   - id: slice_him_up
     name: Slice him up !
+    kind: ranged
     power: 70
     speed: 20
     stun: 35
     cooldown: 2
   - id: electric_shock
     name: Electric Shock
+    kind: melee
     power: 56
     speed: 30
     stun: 20
     cooldown: 2
   - id: u_can_t_run_out
     name: U can't run out
+    kind: melee
     power: 40
     speed: 10
     stun: 40
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#5f9c97'
+    - '#490817'
+    - '#f9d29d'
+    - '#f0d2bd'

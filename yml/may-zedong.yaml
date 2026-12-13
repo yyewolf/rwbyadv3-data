@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: snipe_shot
     name: Snipe SHot
+    kind: ranged
     power: 51
     speed: 35
     stun: 11
     cooldown: 2
   - id: slow_aim
     name: Slow Aim
+    kind: melee
     power: 85
     speed: 5
     stun: 44
     cooldown: 3
   - id: hilt_slap
     name: Hilt slap
+    kind: melee
     power: 61
     speed: 18
     stun: 23
     cooldown: 2
   - id: slow_aim_2
     name: Slow Aim
+    kind: melee
     power: 51
     speed: 14
     stun: 11
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#cf273d'
+    - '#5d5024'
+    - '#a1293d'
+    - '#f0d2bd'

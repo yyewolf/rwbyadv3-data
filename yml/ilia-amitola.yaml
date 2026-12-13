@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: spinning_blade
     name: Spinning Blade
+    kind: melee
     power: 58
     speed: 26
     stun: 23
   - id: lightning_whip
     name: Lightning Whip
+    kind: melee
     power: 67
     speed: 14
     stun: 44
     cooldown: 2
   - id: strike
     name: Strike!
+    kind: melee
     power: 61
     speed: 22
     stun: 28
     cooldown: 2
   - id: thunder_bullets
     name: Thunder Bullets
+    kind: ranged
     power: 69
     speed: 21
     stun: 16
@@ -40,10 +44,17 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 82
+look:
+  body: light
+  palette:
+    - '#cda08e'
+    - '#532520'
+    - '#9fd2ca'
+    - '#f0d2bd'
 variants:
-- id: ilia-amitola/cny
-  name: Ilia Amitola Chinese New Year Edition
-  categories: [White Fang, Chinese New Year]
-- id: ilia-amitola/summer
-  name: Ilia Amitola Summer Edition
-  categories: [White Fang, Summer]
+  - id: ilia-amitola/cny
+    name: Ilia Amitola Chinese New Year Edition
+    categories: [White Fang, Chinese New Year]
+  - id: ilia-amitola/summer
+    name: Ilia Amitola Summer Edition
+    categories: [White Fang, Summer]

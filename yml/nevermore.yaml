@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: spearlike_feather_quills
     name: Spearlike Feather Quills
+    kind: ranged
     power: 62
     speed: 18
     stun: 12
     cooldown: 2
   - id: gotcha
     name: Gotcha
+    kind: melee
     power: 54
     speed: 21
     stun: 28
   - id: beak_attack
     name: Beak Attack
+    kind: melee
     power: 58
     speed: 14
     stun: 26
     cooldown: 2
   - id: headbutt_charge
     name: Headbutt Charge
+    kind: dash
     power: 59
     speed: 22
     stun: 28
@@ -39,3 +43,10 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   power: 85
+look:
+  body: flyer
+  palette:
+    - '#b1515a'
+    - '#cc8b88'
+    - '#c87b7e'
+    - '#f0d2bd'

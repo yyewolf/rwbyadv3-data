@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: gravity_propel
     name: Gravity Propel
+    kind: melee
     power: 54
     speed: 9
     stun: 31
     heal: 30
   - id: fire_punch
     name: Fire Punch
+    kind: ranged
     power: 75
     speed: 16
     stun: 22
     cooldown: 2
   - id: lily_smash
     name: Lily Smash
+    kind: melee
     power: 83
     speed: 11
     stun: 21
     cooldown: 3
   - id: healing_fire
     name: Healing Fire
+    kind: ranged
     power: 72
     speed: 25
     stun: 27
@@ -42,3 +46,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: ranged
+  palette:
+    - '#3a3040'
+    - '#5a4a7a'
+    - '#d0c8e0'
+    - '#f0d2bd'

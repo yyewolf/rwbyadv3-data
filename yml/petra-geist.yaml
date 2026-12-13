@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: rock_ball
     name: Rock Ball
+    kind: melee
     power: 61
     speed: 16
     stun: 26
     cooldown: 2
   - id: earthquake
     name: Earthquake
+    kind: melee
     power: 74
     speed: 21
     stun: 25
     cooldown: 3
   - id: destruction
     name: Destruction
+    kind: melee
     power: 58
     speed: 26
     stun: 14
     cooldown: 2
   - id: charge
     name: Charge
+    kind: dash
     power: 42
     speed: 23
     stun: 31
@@ -41,3 +45,10 @@ semblance:
   aura_cost: 60
   speed: 60
   power: 50
+look:
+  body: flyer
+  palette:
+    - '#a54a44'
+    - '#d6584f'
+    - '#672b26'
+    - '#f0d2bd'

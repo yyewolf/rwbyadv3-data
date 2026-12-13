@@ -13,22 +13,26 @@ base_stats:
 attacks:
   - id: hammer_smash
     name: Hammer Smash
+    kind: melee
     power: 86
     speed: 5
   - id: shock_strike
     name: Shock Strike
+    kind: melee
     power: 40
     speed: 25
     stun: 25
   - id: brace
     name: Brace
+    kind: melee
     power: 0
     speed: 30
     aura_gain: 15
     effects:
-      - { status: guard, target: self, strength: 40, turns: 1 }
+      - {status: guard, target: self, strength: 40, turns: 1}
   - id: overcharge
     name: Overcharge
+    kind: dash
     power: 90
     speed: 5
     aura_cost: 25
@@ -36,6 +40,13 @@ semblance:
   name: Lightning Charge
   desc: Struck by an attack, Nora stores the charge and releases it later.
   aura_cost: 30
+look:
+  body: heavy
+  palette:
+    - '#e2763a'
+    - '#f0eee6'
+    - '#e87aa8'
+    - '#f3d2bc'
 script: nora.star
 state:
   charged: false

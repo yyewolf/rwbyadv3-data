@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: rope_dart
     name: Rope Dart
+    kind: melee
     power: 46
     speed: 0
     stun: 44
   - id: dagger_attack
     name: Dagger Attack
+    kind: melee
     power: 78
     speed: 0
     stun: 32
     cooldown: 2
   - id: backstab
     name: Backstab
+    kind: melee
     power: 83
     speed: 0
     stun: 10
     cooldown: 3
   - id: launching_stab
     name: Launching Stab
+    kind: melee
     power: 66
     speed: 0
     stun: 19
@@ -40,7 +44,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 77
+look:
+  body: heavy
+  palette:
+    - '#044054'
+    - '#a49051'
+    - '#77260f'
+    - '#f0d2bd'
 variants:
-- id: arslan-altan/summer
-  name: Arslan Altan Summer Edition
-  categories: [Team ABRN, Summer]
+  - id: arslan-altan/summer
+    name: Arslan Altan Summer Edition
+    categories: [Team ABRN, Summer]

@@ -12,24 +12,28 @@ base_stats:
   speed: 5
 attacks:
   - id: fire_sword_slash
-    name: "Fire Sword Slash 🔥"
+    name: "Fire Sword Slash \U0001F525"
+    kind: ranged
     power: 85
     speed: 12
     stun: 24
     cooldown: 3
   - id: fire_ball
-    name: "Fire Ball 🔥"
+    name: "Fire Ball \U0001F525"
+    kind: ranged
     power: 43
     speed: 38
     stun: 20
   - id: spear_throw
     name: Spear Throw
+    kind: ranged
     power: 61
     speed: 21
     stun: 24
     cooldown: 2
   - id: knife_stab
     name: Knife stab
+    kind: melee
     power: 67
     speed: 24
     stun: 12
@@ -40,10 +44,17 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: caster
+  palette:
+    - '#032531'
+    - '#f8c6b2'
+    - '#653921'
+    - '#f0d2bd'
 variants:
-- id: cinder-fall/cny
-  name: Cinder Fall Chinese New Year Edition
-  categories: [Cinder's Faction, Chinese New Year]
-- id: cinder-fall/summer
-  name: Cinder Fall Summer Edition
-  categories: [Cinder's Faction, Summer]
+  - id: cinder-fall/cny
+    name: Cinder Fall Chinese New Year Edition
+    categories: [Cinder's Faction, Chinese New Year]
+  - id: cinder-fall/summer
+    name: Cinder Fall Summer Edition
+    categories: [Cinder's Faction, Summer]

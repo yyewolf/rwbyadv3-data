@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: war_scythe
     name: War Scythe
+    kind: melee
     power: 83
     speed: 18
     stun: 24
     cooldown: 3
   - id: croak
     name: Croak
+    kind: melee
     power: 48
     speed: 24
     stun: 31
   - id: retract_sword
     name: Retract Sword
+    kind: melee
     power: 77
     speed: 22
     stun: 29
     cooldown: 2
   - id: unlucky_bullets
     name: Unlucky Bullets
+    kind: ranged
     power: 74
     speed: 29
     stun: 21
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: heavy
+  palette:
+    - '#3a3a40'
+    - '#8a2a2a'
+    - '#cfcfcf'
+    - '#e8c8b0'

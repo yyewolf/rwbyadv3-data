@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: roundhouse_kick
     name: Roundhouse Kick
+    kind: melee
     power: 88
     speed: 17
     stun: 29
     cooldown: 3
   - id: flurry
     name: Flurry
+    kind: melee
     power: 59
     speed: 31
     stun: 19
     cooldown: 2
   - id: parrrley
     name: Parrrley
+    kind: melee
     power: 42
     speed: 22
     stun: 41
   - id: cripple
     name: Cripple
+    kind: melee
     power: 70
     speed: 25
     stun: 24
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#c0927d'
+    - '#a87563'
+    - '#643023'
+    - '#f0d2bd'

@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: lunge
     name: Lunge
+    kind: dash
     power: 61
     speed: 26
     stun: 23
     cooldown: 2
   - id: claws_strike
     name: Claws Strike
+    kind: melee
     power: 40
     speed: 21
     stun: 31
   - id: bite
     name: Bite
+    kind: melee
     power: 64
     speed: 14
     stun: 24
     cooldown: 2
   - id: leap
     name: Leap
+    kind: dash
     power: 72
     speed: 19
     stun: 28
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 85
+look:
+  body: beast
+  palette:
+    - '#a04c46'
+    - '#5d1815'
+    - '#dd7f78'
+    - '#f0d2bd'

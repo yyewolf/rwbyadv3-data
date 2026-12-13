@@ -13,6 +13,7 @@ base_stats:
 attacks:
   - id: pat_pat
     name: Pat pat
+    kind: melee
     power: 56
     speed: 32
     stun: 20
@@ -20,18 +21,21 @@ attacks:
     cooldown: 2
   - id: cute_pose
     name: Cute pose
+    kind: melee
     power: 50
     speed: 54
     stun: 65
     cooldown: 2
   - id: distant_woofing
     name: Distant woofing
+    kind: melee
     power: 67
     speed: 31
     stun: 5
     cooldown: 3
   - id: munch_munch
     name: Munch munch
+    kind: melee
     power: 50
     speed: 16
     stun: 12
@@ -41,4 +45,11 @@ semblance:
   aura_cost: 60
   speed: 50
   effects:
-    - { status: guard, target: self, strength: 81, turns: 1 }
+    - {status: guard, target: self, strength: 81, turns: 1}
+look:
+  body: light
+  palette:
+    - '#b4da5b'
+    - '#4c5e29'
+    - '#85a24a'
+    - '#f0d2bd'

@@ -13,22 +13,26 @@ base_stats:
 attacks:
   - id: double_shot
     name: Double Shot
+    kind: ranged
     power: 75
     speed: 19
     stun: 26
   - id: shadow_bullet
     name: Shadow Bullet
+    kind: ranged
     power: 64
     speed: 24
     stun: 28
   - id: iron_arm_hit
     name: Iron Arm Hit
+    kind: melee
     power: 82
     speed: 21
     stun: 18
     cooldown: 3
   - id: light_bullet
     name: Light Bullet
+    kind: ranged
     power: 64
     speed: 24
     stun: 28
@@ -38,3 +42,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: ranged
+  palette:
+    - '#839cb7'
+    - '#255265'
+    - '#447b96'
+    - '#f0d2bd'

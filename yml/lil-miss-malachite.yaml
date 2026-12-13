@@ -13,21 +13,25 @@ base_stats:
 attacks:
   - id: a_beer_plz
     name: A beer plz!
+    kind: melee
     power: 77
     speed: 19
     stun: 24
   - id: pipe
     name: Pipe
+    kind: melee
     power: 59
     speed: 23
     stun: 28
   - id: bodyguards
     name: Bodyguards!
+    kind: melee
     power: 72
     speed: 19
     stun: 22
   - id: miss_muffet
     name: Miss Muffet
+    kind: melee
     power: 67
     speed: 22
     stun: 24
@@ -37,3 +41,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: heavy
+  palette:
+    - '#3a3040'
+    - '#5a4a7a'
+    - '#d0c8e0'
+    - '#f0d2bd'

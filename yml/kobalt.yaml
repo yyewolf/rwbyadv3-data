@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: blue_kick
     name: Blue Kick
+    kind: melee
     power: 61
     speed: 22
     stun: 44
     cooldown: 2
   - id: punch
     name: Punch!
+    kind: melee
     power: 83
     speed: 12
     stun: 26
     cooldown: 3
   - id: blitz
     name: Blitz
+    kind: dash
     power: 69
     speed: 15
     stun: 12
     cooldown: 2
   - id: reap
     name: Reap
+    kind: melee
     power: 43
     speed: 12
     stun: 33
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: light
+  palette:
+    - '#142c66'
+    - '#a3cdd6'
+    - '#26615c'
+    - '#f0d2bd'

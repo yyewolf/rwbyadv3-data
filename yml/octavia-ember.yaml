@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: fire_dust
     name: Fire Dust
+    kind: ranged
     power: 83
     speed: 15
     stun: 20
     cooldown: 3
   - id: sand_arch
     name: Sand Arch
+    kind: melee
     power: 50
     speed: 28
     stun: 12
     cooldown: 2
   - id: fire_sweep
     name: Fire Sweep
+    kind: ranged
     power: 53
     speed: 20
     stun: 15
     cooldown: 2
   - id: blinding_dust
     name: Blinding Dust
+    kind: melee
     power: 45
     speed: 38
     stun: 35
@@ -40,7 +44,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: ranged
+  palette:
+    - '#dd8d5c'
+    - '#945a44'
+    - '#f3d3a1'
+    - '#f0d2bd'
 variants:
-- id: octavia-ember/summer
-  name: Octavia Ember Summer Edition
-  categories: [Team NDGO, Summer]
+  - id: octavia-ember/summer
+    name: Octavia Ember Summer Edition
+    categories: [Team NDGO, Summer]

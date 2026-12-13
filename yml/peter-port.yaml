@@ -13,21 +13,25 @@ base_stats:
 attacks:
   - id: blunderbuss_shot
     name: Blunderbuss Shot
+    kind: ranged
     power: 77
     speed: 15
     stun: 24
   - id: furious_axe
     name: Furious Axe
+    kind: melee
     power: 69
     speed: 24
     stun: 18
   - id: nice_shot
     name: Nice Shot!
+    kind: ranged
     power: 74
     speed: 18
     stun: 15
   - id: undertow
     name: Undertow
+    kind: melee
     power: 64
     speed: 26
     stun: 28
@@ -37,3 +41,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: ranged
+  palette:
+    - '#470518'
+    - '#a1724e'
+    - '#380114'
+    - '#f0d2bd'

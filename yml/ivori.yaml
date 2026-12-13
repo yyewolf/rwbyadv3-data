@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: kick
     name: Kick
+    kind: melee
     power: 66
     speed: 11
     stun: 62
     cooldown: 3
   - id: double_whip
     name: Double whip
+    kind: melee
     power: 85
     speed: 21
     stun: 20
     cooldown: 2
   - id: replica_slash
     name: Replica Slash
+    kind: melee
     power: 51
     speed: 31
     stun: 20
     cooldown: 2
   - id: fierce_slap
     name: Fierce Slap
+    kind: melee
     power: 45
     speed: 42
     stun: 11
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: light
+  palette:
+    - '#b7ebe8'
+    - '#628e88'
+    - '#817351'
+    - '#f0d2bd'

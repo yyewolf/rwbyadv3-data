@@ -13,22 +13,26 @@ base_stats:
 attacks:
   - id: sidekick
     name: Sidekick
+    kind: melee
     power: 54
     speed: 54
     cooldown: 2
   - id: piercing_eyes
     name: Piercing Eyes
+    kind: melee
     power: 85
     speed: 13
     stun: 40
     cooldown: 3
   - id: classic_hit
     name: Classic Hit
+    kind: melee
     power: 66
     speed: 32
     cooldown: 2
   - id: come_here
     name: Come Here
+    kind: melee
     power: 54
     speed: 18
     stun: 12
@@ -38,7 +42,14 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: caster
+  palette:
+    - '#2c6409'
+    - '#d1a289'
+    - '#428d0d'
+    - '#f0d2bd'
 variants:
-- id: kali-belladonna/summer
-  name: Kali Belladonna Summer Edition
-  categories: [Parenting Team, Summer]
+  - id: kali-belladonna/summer
+    name: Kali Belladonna Summer Edition
+    categories: [Parenting Team, Summer]

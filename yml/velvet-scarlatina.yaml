@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: mini_gun
     name: Mini-Gun
+    kind: ranged
     power: 83
     speed: 32
     stun: 17
     cooldown: 3
   - id: scythe_slash
     name: Scythe Slash
+    kind: melee
     power: 67
     speed: 21
     stun: 23
     cooldown: 2
   - id: wink_wink
     name: Wink Wink
+    kind: melee
     power: 42
     speed: 19
     stun: 35
   - id: stomp
     name: Stomp!
+    kind: melee
     power: 58
     speed: 21
     stun: 29
@@ -39,25 +43,32 @@ semblance:
   desc: Deals the same amount of damage than the last attack you took.
   aura_cost: 60
   speed: 10
+look:
+  body: ranged
+  palette:
+    - '#9dd3ed'
+    - '#714139'
+    - '#854c44'
+    - '#f0d2bd'
 script: velvet-scarlatina.star
 state:
   taken: 0
 variants:
-- id: velvet-scarlatina/cny
-  name: Velvet Scarlatina Chinese New Year Edition
-  categories: [Team CFVY, Chinese New Year]
-- id: velvet-scarlatina/easter
-  name: Velvet Scarlatina Easter Edition
-  categories: [Team CFVY, Easter]
-- id: velvet-scarlatina/halloween-v2
-  name: Velvet Scarlatina Halloween V2 Edition
-  categories: [Team CFVY, Halloween V2]
-- id: velvet-scarlatina/summer
-  name: Velvet Scarlatina Summer Edition
-  categories: [Team CFVY, Summer]
-- id: velvet-scarlatina/summer-v2
-  name: Velvet Scarlatina Summer V2 Edition
-  categories: [Team CFVY, Summer V2]
-- id: velvet-scarlatina/xmas
-  name: Velvet Scarlatina Christmas Edition
-  categories: [Team CFVY, Christmas]
+  - id: velvet-scarlatina/cny
+    name: Velvet Scarlatina Chinese New Year Edition
+    categories: [Team CFVY, Chinese New Year]
+  - id: velvet-scarlatina/easter
+    name: Velvet Scarlatina Easter Edition
+    categories: [Team CFVY, Easter]
+  - id: velvet-scarlatina/halloween-v2
+    name: Velvet Scarlatina Halloween V2 Edition
+    categories: [Team CFVY, Halloween V2]
+  - id: velvet-scarlatina/summer
+    name: Velvet Scarlatina Summer Edition
+    categories: [Team CFVY, Summer]
+  - id: velvet-scarlatina/summer-v2
+    name: Velvet Scarlatina Summer V2 Edition
+    categories: [Team CFVY, Summer V2]
+  - id: velvet-scarlatina/xmas
+    name: Velvet Scarlatina Christmas Edition
+    categories: [Team CFVY, Christmas]

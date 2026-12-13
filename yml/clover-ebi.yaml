@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: grappling_hook
     name: Grappling hook
+    kind: melee
     power: 72
     speed: 3
     stun: 40
     cooldown: 2
   - id: fishing_pole
     name: Fishing Pole
+    kind: melee
     power: 45
     speed: 0
     stun: 35
   - id: overflowing_wave
     name: Overflowing Wave
+    kind: melee
     power: 53
     speed: 5
     stun: 23
     cooldown: 3
   - id: harpooned
     name: Harpooned
+    kind: melee
     power: 53
     speed: 12
     stun: 23
@@ -41,3 +45,10 @@ semblance:
   speed: 10
   power: 83
   stun: 44
+look:
+  body: heavy
+  palette:
+    - '#b17b82'
+    - '#c48c92'
+    - '#a687b2'
+    - '#f0d2bd'

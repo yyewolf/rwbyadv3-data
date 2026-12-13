@@ -13,21 +13,25 @@ base_stats:
 attacks:
   - id: sunlight
     name: Sunlight
+    kind: melee
     power: 70
     speed: 21
     stun: 28
   - id: sunrise
     name: Sunrise
+    kind: melee
     power: 67
     speed: 24
     stun: 22
   - id: solar_flare
     name: Solar Flare
+    kind: ranged
     power: 62
     speed: 28
     stun: 31
   - id: eclipse
     name: Eclipse
+    kind: melee
     power: 75
     speed: 19
     stun: 12
@@ -37,3 +41,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: light
+  palette:
+    - '#a58152'
+    - '#e0c2ae'
+    - '#c69f5e'
+    - '#f0d2bd'

@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: mini_gun
     name: Mini-Gun
+    kind: ranged
     power: 77
     speed: 22
     cooldown: 2
   - id: suitcase_slap
     name: Suitcase slap
+    kind: melee
     power: 56
     speed: 45
     stun: 54
     cooldown: 2
   - id: aura_crush
     name: Aura crush
+    kind: dash
     power: 67
     speed: 34
     stun: 18
     cooldown: 3
   - id: jaw_slash
     name: Jaw Slash
+    kind: melee
     power: 54
     speed: 45
     stun: 10
@@ -39,11 +43,18 @@ semblance:
   aura_cost: 60
   speed: 10
   effects:
-    - { status: buff, target: self, stat: damage, strength: 20, turns: 3 }
+    - {status: buff, target: self, stat: damage, strength: 20, turns: 3}
+look:
+  body: ranged
+  palette:
+    - '#6b5234'
+    - '#98754b'
+    - '#9a6947'
+    - '#f0d2bd'
 variants:
-- id: coco-adel/easter
-  name: Coco Adel Easter Edition
-  categories: [Team CFVY, Easter]
-- id: coco-adel/summer
-  name: Coco Adel Summer Edition
-  categories: [Team CFVY, Summer]
+  - id: coco-adel/easter
+    name: Coco Adel Easter Edition
+    categories: [Team CFVY, Easter]
+  - id: coco-adel/summer
+    name: Coco Adel Summer Edition
+    categories: [Team CFVY, Summer]

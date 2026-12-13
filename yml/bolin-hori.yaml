@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: staff_hit
     name: Staff Hit
+    kind: melee
     power: 77
     speed: 20
     stun: 42
     cooldown: 2
   - id: curved_blades
     name: Curved Blades
+    kind: melee
     power: 48
     speed: 0
     stun: 30
     cooldown: 2
   - id: rock_spear
     name: Rock Spear
+    kind: ranged
     power: 56
     speed: 30
     stun: 13
     cooldown: 2
   - id: fang_wave
     name: Fang Wave
+    kind: melee
     power: 35
     speed: 0
     stun: 24
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 78
+look:
+  body: heavy
+  palette:
+    - '#f2a26a'
+    - '#5b1207'
+    - '#d98f14'
+    - '#f0d2bd'

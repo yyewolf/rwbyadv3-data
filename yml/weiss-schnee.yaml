@@ -13,24 +13,28 @@ base_stats:
 attacks:
   - id: rush_in
     name: Rush-in
+    kind: dash
     power: 77
     speed: 32
     stun: 20
     cooldown: 2
   - id: parade
     name: Parade
+    kind: melee
     power: 59
     speed: 54
     stun: 48
     cooldown: 2
   - id: pure_strike
     name: Pure Strike
+    kind: melee
     power: 83
     speed: 28
     stun: 31
     cooldown: 3
   - id: steelfang_slash
     name: Steelfang Slash
+    kind: melee
     power: 50
     speed: 12
     stun: 28
@@ -40,25 +44,32 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 98
+look:
+  body: caster
+  palette:
+    - '#f2f4f8'
+    - '#9cc4e8'
+    - '#e8e8f0'
+    - '#f7e0d6'
 variants:
-- id: weiss-schnee/cny
-  name: Weiss Schnee Chinese New Year Edition
-  categories: [Team RWBY, Chinese New Year]
-- id: weiss-schnee/easter
-  name: Weiss Schnee Easter Edition
-  categories: [Team RWBY, Easter]
-- id: weiss-schnee/halloween
-  name: Weiss Schnee Halloween Edition
-  categories: [Team RWBY, Halloween]
-- id: weiss-schnee/halloween-v2
-  name: Weiss Schnee Halloween V2 Edition
-  categories: [Team RWBY, Halloween V2]
-- id: weiss-schnee/summer
-  name: Weiss Schnee Summer Edition
-  categories: [Team RWBY, Summer]
-- id: weiss-schnee/summer-v2
-  name: Weiss Schnee Summer V2 Edition
-  categories: [Team RWBY, Summer V2]
-- id: weiss-schnee/xmas
-  name: Weiss Schnee Christmas Edition
-  categories: [Team RWBY, Christmas]
+  - id: weiss-schnee/cny
+    name: Weiss Schnee Chinese New Year Edition
+    categories: [Team RWBY, Chinese New Year]
+  - id: weiss-schnee/easter
+    name: Weiss Schnee Easter Edition
+    categories: [Team RWBY, Easter]
+  - id: weiss-schnee/halloween
+    name: Weiss Schnee Halloween Edition
+    categories: [Team RWBY, Halloween]
+  - id: weiss-schnee/halloween-v2
+    name: Weiss Schnee Halloween V2 Edition
+    categories: [Team RWBY, Halloween V2]
+  - id: weiss-schnee/summer
+    name: Weiss Schnee Summer Edition
+    categories: [Team RWBY, Summer]
+  - id: weiss-schnee/summer-v2
+    name: Weiss Schnee Summer V2 Edition
+    categories: [Team RWBY, Summer V2]
+  - id: weiss-schnee/xmas
+    name: Weiss Schnee Christmas Edition
+    categories: [Team RWBY, Christmas]

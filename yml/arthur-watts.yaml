@@ -13,23 +13,27 @@ base_stats:
 attacks:
   - id: frenzy_strikes
     name: Frenzy Strikes
+    kind: melee
     power: 69
     speed: 54
     stun: 8
     cooldown: 2
   - id: whirling_shot
     name: Whirling Shot
+    kind: ranged
     power: 67
     speed: 35
     stun: 12
   - id: blocking_force
     name: Blocking Force
+    kind: melee
     power: 72
     speed: 22
     stun: 42
     cooldown: 2
   - id: headshot
     name: Headshot
+    kind: ranged
     power: 78
     speed: 31
     stun: 12
@@ -40,3 +44,10 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 93
+look:
+  body: ranged
+  palette:
+    - '#b37f55'
+    - '#031d33'
+    - '#8f7133'
+    - '#f0d2bd'

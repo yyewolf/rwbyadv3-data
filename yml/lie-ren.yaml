@@ -13,22 +13,26 @@ base_stats:
 attacks:
   - id: head_shot
     name: Head Shot
+    kind: ranged
     power: 54
     speed: 54
     cooldown: 2
   - id: backstab
     name: Backstab
+    kind: melee
     power: 85
     speed: 13
     stun: 40
     cooldown: 3
   - id: crush
     name: Crush
+    kind: dash
     power: 66
     speed: 32
     cooldown: 2
   - id: retaliate
     name: Retaliate
+    kind: melee
     power: 54
     speed: 18
     stun: 12
@@ -38,10 +42,17 @@ semblance:
   aura_cost: 60
   speed: 10
   power: 88
+look:
+  body: heavy
+  palette:
+    - '#d79e8a'
+    - '#a5084b'
+    - '#906961'
+    - '#f0d2bd'
 variants:
-- id: lie-ren/halloween
-  name: Lie Ren Halloween Edition
-  categories: [Team JNPR, Halloween]
-- id: lie-ren/xmas
-  name: Lie Ren Christmas Edition
-  categories: [Team JNPR, Christmas]
+  - id: lie-ren/halloween
+    name: Lie Ren Halloween Edition
+    categories: [Team JNPR, Halloween]
+  - id: lie-ren/xmas
+    name: Lie Ren Christmas Edition
+    categories: [Team JNPR, Christmas]
