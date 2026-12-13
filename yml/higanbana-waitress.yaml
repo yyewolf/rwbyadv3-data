@@ -5,7 +5,35 @@ team: ""
 categories: [Random]
 base_stats:
   health: 150
+  aura: 75
   armor: 12
   damage: 52
   healing: 0
   speed: 5
+attacks:
+  - id: slap
+    name: Slap!
+    power: 92
+    speed: 19
+    stun: 18
+  - id: want_a_drink
+    name: Want a drink?
+    power: 81
+    speed: 21
+    stun: 26
+  - id: kick
+    name: Kick
+    power: 87
+    speed: 25
+    stun: 24
+  - id: owo
+    name: OwO
+    power: 75
+    speed: 29
+    stun: 31
+semblance:
+  name: Higanbana's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 112

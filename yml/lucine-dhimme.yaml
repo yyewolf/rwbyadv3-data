@@ -5,7 +5,38 @@ team: ""
 categories: [OC Contest 2]
 base_stats:
   health: 160
+  aura: 80
   armor: 15
   damage: 48
   healing: 0
   speed: 5
+attacks:
+  - id: slash
+    name: Slash
+    power: 96
+    speed: 18
+    stun: 16
+    cooldown: 2
+  - id: dash
+    name: Dash
+    power: 85
+    speed: 21
+    stun: 29
+  - id: don_t_crash
+    name: Don't crash
+    power: 100
+    speed: 23
+    stun: 12
+    cooldown: 2
+  - id: lash
+    name: Lash
+    power: 92
+    speed: 14
+    stun: 18
+    cooldown: 2
+semblance:
+  name: Lucine's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 121

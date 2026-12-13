@@ -5,10 +5,41 @@ team: ""
 categories: [Happy Huntresses]
 base_stats:
   health: 165
+  aura: 83
   armor: 10
   damage: 52
   healing: 0
   speed: 5
+attacks:
+  - id: staff_hit
+    name: Staff Hit
+    power: 112
+    speed: 42
+    stun: 20
+    cooldown: 2
+  - id: bayonet
+    name: Bayonet
+    power: 77
+    speed: 23
+    stun: 20
+    cooldown: 2
+  - id: swift_strike
+    name: Swift Strike
+    power: 67
+    speed: 30
+    stun: 13
+    cooldown: 2
+  - id: frenzy
+    name: Frenzy
+    power: 42
+    speed: 12
+    stun: 24
+semblance:
+  name: Fiona's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 98
 variants:
 - id: fiona-thyme/summer
   name: Fiona Thyme Summer Edition

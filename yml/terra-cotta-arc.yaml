@@ -5,7 +5,35 @@ team: ""
 categories: [Arc]
 base_stats:
   health: 160
+  aura: 80
   armor: 10
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: moonlight
+    name: Moonlight
+    power: 96
+    speed: 21
+    stun: 19
+  - id: lunar_rush
+    name: Lunar Rush
+    power: 80
+    speed: 28
+    stun: 22
+  - id: moonfall
+    name: Moonfall
+    power: 84
+    speed: 26
+    stun: 24
+  - id: eclipse
+    name: Eclipse
+    power: 90
+    speed: 28
+    stun: 23
+semblance:
+  name: Terra's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 116

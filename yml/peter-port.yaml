@@ -5,7 +5,35 @@ team: ""
 categories: [Teachers]
 base_stats:
   health: 200
+  aura: 100
   armor: 20
   damage: 41
   healing: 0
   speed: 5
+attacks:
+  - id: blunderbuss_shot
+    name: Blunderbuss Shot
+    power: 117
+    speed: 15
+    stun: 24
+  - id: furious_axe
+    name: Furious Axe
+    power: 105
+    speed: 24
+    stun: 18
+  - id: nice_shot
+    name: Nice Shot!
+    power: 112
+    speed: 18
+    stun: 15
+  - id: undertow
+    name: Undertow
+    power: 98
+    speed: 26
+    stun: 28
+semblance:
+  name: Peter's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 141

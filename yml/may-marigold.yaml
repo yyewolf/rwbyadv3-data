@@ -5,7 +5,38 @@ team: ""
 categories: [Happy Huntresses]
 base_stats:
   health: 170
+  aura: 85
   armor: 20
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: leap_strike
+    name: Leap Strike
+    power: 98
+    speed: 42
+    stun: 33
+    cooldown: 2
+  - id: counter_strike
+    name: Counter Strike
+    power: 72
+    speed: 12
+    stun: 20
+    cooldown: 2
+  - id: lacerating_shot
+    name: Lacerating Shot
+    power: 72
+    speed: 11
+    stun: 20
+    cooldown: 2
+  - id: darkness_strike
+    name: Darkness Strike
+    power: 56
+    speed: 13
+    stun: 23
+semblance:
+  name: May's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 102

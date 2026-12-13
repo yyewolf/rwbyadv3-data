@@ -5,7 +5,36 @@ team: ""
 categories: [Headmasters]
 base_stats:
   health: 190
+  aura: 95
   armor: 15
   damage: 45
   healing: 0
   speed: 5
+attacks:
+  - id: double_shot
+    name: Double Shot
+    power: 104
+    speed: 19
+    stun: 26
+  - id: shadow_bullet
+    name: Shadow Bullet
+    power: 89
+    speed: 24
+    stun: 28
+  - id: iron_arm_hit
+    name: Iron Arm Hit
+    power: 113
+    speed: 21
+    stun: 18
+    cooldown: 3
+  - id: light_bullet
+    name: Light Bullet
+    power: 89
+    speed: 24
+    stun: 28
+semblance:
+  name: James's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 129

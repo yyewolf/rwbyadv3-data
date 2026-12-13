@@ -5,10 +5,42 @@ team: RWBY
 categories: [Team RWBY]
 base_stats:
   health: 150
+  aura: 75
   armor: 25
   damage: 50
   healing: 10
   speed: 7
+attacks:
+  - id: dash_attack
+    name: Dash attack
+    power: 50
+    speed: 55
+    stun: 20
+  - id: from_behind
+    name: From behind
+    power: 96
+    speed: 12
+    stun: 22
+    cooldown: 2
+  - id: leap_dive
+    name: Leap Dive
+    power: 86
+    speed: 35
+    stun: 28
+    cooldown: 2
+  - id: nova_burst
+    name: Nova Burst
+    power: 64
+    speed: 12
+    stun: 33
+    cooldown: 2
+# TODO(script): v2 also sets the dodge chance to 72 for 1 turn(s)
+semblance:
+  name: Blake's Semblance
+  desc: Gives you dodge chance for the next turns and heals you during this turn.
+  aura_cost: 60
+  speed: 50
+  heal: 100
 variants:
 - id: blake-belladonna/cny
   name: Blake Belladonna Chinese New Year Edition

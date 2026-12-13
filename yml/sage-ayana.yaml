@@ -5,7 +5,39 @@ team: SSSN
 categories: [Team SSSN]
 base_stats:
   health: 143
+  aura: 72
   armor: 12
   damage: 30
   healing: 20
   speed: 5
+attacks:
+  - id: shock_burst
+    name: Shock burst
+    power: 140
+    speed: 21
+    stun: 32
+    cooldown: 2
+  - id: heal_up
+    name: Heal up!
+    power: 0
+    speed: 54
+    heal: 200
+  - id: spinning_slash
+    name: Spinning Slash
+    power: 103
+    speed: 19
+    stun: 26
+    cooldown: 2
+  - id: dash_in
+    name: Dash in
+    power: 127
+    speed: 32
+    stun: 31
+    cooldown: 2
+semblance:
+  name: Sage's Semblance
+  desc: Deals more damage than a normal ability and heals you a little.
+  aura_cost: 60
+  speed: 10
+  power: 150
+  heal: 60

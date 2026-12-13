@@ -5,7 +5,38 @@ team: ""
 categories: [Salem's Inner Circle]
 base_stats:
   health: 160
+  aura: 80
   armor: 15
   damage: 53
   healing: 0
   speed: 5
+attacks:
+  - id: revenge
+    name: Revenge
+    power: 89
+    speed: 25
+    stun: 32
+    cooldown: 2
+  - id: hatred
+    name: Hatred
+    power: 100
+    speed: 21
+    stun: 15
+    cooldown: 3
+  - id: salem_s_tears
+    name: Salem's tears
+    power: 72
+    speed: 29
+    stun: 40
+  - id: heartache
+    name: Heartache
+    power: 92
+    speed: 18
+    stun: 27
+    cooldown: 2
+semblance:
+  name: Young's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 109

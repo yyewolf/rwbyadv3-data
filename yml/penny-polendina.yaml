@@ -5,10 +5,41 @@ team: Penny
 categories: [Team Penny]
 base_stats:
   health: 180
+  aura: 90
   armor: 30
   damage: 52
   healing: 0
   speed: 5
+attacks:
+  - id: 10_floating_blades
+    name: 10 Floating Blades
+    power: 98
+    speed: 37
+    stun: 21
+    cooldown: 3
+  - id: gotcha
+    name: Gotcha!
+    power: 81
+    speed: 28
+    stun: 18
+    cooldown: 2
+  - id: puppet_strings
+    name: Puppet Strings
+    power: 48
+    speed: 22
+    stun: 36
+  - id: laser_beams
+    name: Laser Beams
+    power: 71
+    speed: 31
+    stun: 24
+    cooldown: 2
+semblance:
+  name: Penny's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 106
 variants:
 - id: penny-polendina/cny
   name: Penny Polendina Chinese New Year Edition

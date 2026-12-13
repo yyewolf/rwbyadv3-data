@@ -5,7 +5,39 @@ team: ""
 categories: [Ace Operatives]
 base_stats:
   health: 175
+  aura: 88
   armor: 15
   damage: 48
   healing: 0
   speed: 5
+attacks:
+  - id: rifle_shot
+    name: Rifle Shot
+    power: 94
+    speed: 32
+    stun: 30
+    cooldown: 2
+  - id: quick_throw
+    name: Quick Throw
+    power: 73
+    speed: 28
+    stun: 44
+  - id: come_back
+    name: Come back
+    power: 75
+    speed: 21
+    stun: 32
+    cooldown: 2
+  - id: pierce
+    name: Pierce
+    power: 81
+    speed: 26
+    stun: 34
+    cooldown: 2
+semblance:
+  name: Marrow's Semblance
+  desc: Deals more damage than a normal ability and can stun.
+  aura_cost: 60
+  speed: 50
+  power: 117
+  stun: 75

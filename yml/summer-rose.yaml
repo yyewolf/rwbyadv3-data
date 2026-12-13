@@ -5,7 +5,38 @@ team: STRQ
 categories: [Team STRQ]
 base_stats:
   health: 150
+  aura: 75
   armor: 12
   damage: 54
   healing: 0
   speed: 5
+attacks:
+  - id: rose_petal
+    name: Rose Petal
+    power: 89
+    speed: 27
+    stun: 14
+    cooldown: 2
+  - id: silver_eyes
+    name: Silver Eyes
+    power: 85
+    speed: 18
+    stun: 24
+    cooldown: 2
+  - id: good_bye
+    name: Good Bye
+    power: 91
+    speed: 28
+    stun: 15
+    cooldown: 2
+  - id: ruby_s_tears
+    name: Ruby's Tears
+    power: 81
+    speed: 16
+    stun: 30
+semblance:
+  name: Summer's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 107

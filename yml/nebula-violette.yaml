@@ -5,10 +5,41 @@ team: NDGO
 categories: [Team NDGO]
 base_stats:
   health: 140
+  aura: 70
   armor: 5
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: lilac_slash
+    name: Lilac Slash
+    power: 104
+    speed: 10
+    stun: 30
+    cooldown: 3
+  - id: galactic_arrow
+    name: Galactic Arrow
+    power: 70
+    speed: 18
+    stun: 52
+    cooldown: 2
+  - id: pluton
+    name: Pluton
+    power: 54
+    speed: 5
+    stun: 20
+  - id: stars_shots
+    name: Stars shots
+    power: 66
+    speed: 20
+    stun: 32
+    cooldown: 2
+semblance:
+  name: Nebula's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 110
 variants:
 - id: nebula-violette/summer
   name: Nebula Violette Summer Edition

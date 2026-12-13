@@ -5,7 +5,38 @@ team: CFVY
 categories: [Team CFVY]
 base_stats:
   health: 144
+  aura: 72
   armor: 10
   damage: 60
   healing: 0
   speed: 5
+attacks:
+  - id: flash_slash
+    name: Flash Slash
+    power: 57
+    speed: 42
+    stun: 12
+    cooldown: 2
+  - id: axe_kick
+    name: Axe Kick
+    power: 90
+    speed: 13
+    stun: 34
+    cooldown: 3
+  - id: cross
+    name: Cross
+    power: 63
+    speed: 21
+    stun: 21
+    cooldown: 2
+  - id: jab
+    name: Jab
+    power: 42
+    speed: 23
+    stun: 12
+semblance:
+  name: Fox's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 92

@@ -5,7 +5,39 @@ team: ""
 categories: [Ace Operatives]
 base_stats:
   health: 175
+  aura: 88
   armor: 15
   damage: 48
   healing: 0
   speed: 5
+attacks:
+  - id: grappling_hook
+    name: Grappling hook
+    power: 94
+    speed: 3
+    stun: 40
+    cooldown: 2
+  - id: fishing_pole
+    name: Fishing Pole
+    power: 58
+    speed: 0
+    stun: 35
+  - id: overflowing_wave
+    name: Overflowing Wave
+    power: 69
+    speed: 5
+    stun: 23
+    cooldown: 3
+  - id: harpooned
+    name: Harpooned
+    power: 69
+    speed: 12
+    stun: 23
+    cooldown: 2
+semblance:
+  name: Clover's Semblance
+  desc: Deals more damage than a normal ability and has stun chance.
+  aura_cost: 60
+  speed: 10
+  power: 108
+  stun: 44

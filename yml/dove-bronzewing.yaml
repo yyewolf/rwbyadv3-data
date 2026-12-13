@@ -5,7 +5,38 @@ team: CRDL
 categories: [Team CRDL]
 base_stats:
   health: 172
+  aura: 86
   armor: 13
   damage: 48
   healing: 0
   speed: 5
+attacks:
+  - id: headshot
+    name: Headshot !
+    power: 100
+    speed: 52
+    stun: 12
+    cooldown: 3
+  - id: quick_slash
+    name: Quick Slash
+    power: 73
+    speed: 0
+    stun: 32
+    cooldown: 2
+  - id: crescent_slam
+    name: Crescent Slam
+    power: 85
+    speed: 0
+    stun: 15
+    cooldown: 2
+  - id: outburst
+    name: Outburst
+    power: 67
+    speed: 12
+    stun: 24
+semblance:
+  name: Dove's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 90

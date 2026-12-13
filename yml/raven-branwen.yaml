@@ -5,7 +5,38 @@ team: STRQ
 categories: [Team STRQ]
 base_stats:
   health: 160
+  aura: 80
   armor: 15
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: dachi
+    name: "Ōdachi"
+    power: 102
+    speed: 18
+    stun: 19
+    cooldown: 3
+  - id: icy_sword
+    name: Icy Sword !
+    power: 92
+    speed: 22
+    stun: 28
+    cooldown: 2
+  - id: fire_eyes
+    name: Fire Eyes
+    power: 70
+    speed: 29
+    stun: 31
+  - id: slash_of_death
+    name: Slash of Death
+    power: 96
+    speed: 15
+    stun: 21
+    cooldown: 2
+semblance:
+  name: Raven's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 116

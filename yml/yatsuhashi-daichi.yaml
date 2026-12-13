@@ -5,7 +5,37 @@ team: CFVY
 categories: [Team CFVY]
 base_stats:
   health: 220
+  aura: 110
   armor: 60
   damage: 30
   healing: 0
   speed: 5
+attacks:
+  - id: knock_out
+    name: Knock out
+    power: 127
+    speed: 21
+    stun: 48
+    cooldown: 2
+  - id: sword_slash
+    name: Sword Slash
+    power: 150
+    speed: 12
+    cooldown: 3
+  - id: savage_slash
+    name: Savage Slash
+    power: 107
+    speed: 14
+    stun: 11
+    cooldown: 2
+  - id: silverwing_slash
+    name: Silverwing Slash
+    power: 93
+    speed: 52
+    stun: 11
+semblance:
+  name: Yatsuhashi's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 150

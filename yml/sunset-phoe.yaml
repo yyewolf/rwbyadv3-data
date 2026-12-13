@@ -5,7 +5,40 @@ team: ""
 categories: [OC Contest 2]
 base_stats:
   health: 150
+  aura: 75
   armor: 12
   damage: 51
   healing: 20
   speed: 5
+attacks:
+  - id: gravity_propel
+    name: Gravity Propel
+    power: 67
+    speed: 9
+    stun: 31
+    heal: 150
+  - id: fire_punch
+    name: Fire Punch
+    power: 92
+    speed: 16
+    stun: 22
+    cooldown: 2
+  - id: lily_smash
+    name: Lily Smash
+    power: 102
+    speed: 11
+    stun: 21
+    cooldown: 3
+  - id: healing_fire
+    name: Healing Fire
+    power: 88
+    speed: 25
+    stun: 27
+    heal: 300
+    cooldown: 2
+semblance:
+  name: Sunset's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 114

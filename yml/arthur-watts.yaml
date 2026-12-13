@@ -5,7 +5,38 @@ team: ""
 categories: [Salem's Inner Circle]
 base_stats:
   health: 165
+  aura: 83
   armor: 22
   damage: 58
   healing: 0
   speed: 5
+attacks:
+  - id: frenzy_strikes
+    name: Frenzy Strikes
+    power: 74
+    speed: 54
+    stun: 8
+    cooldown: 2
+  - id: whirling_shot
+    name: Whirling Shot
+    power: 72
+    speed: 35
+    stun: 12
+  - id: blocking_force
+    name: Blocking Force
+    power: 78
+    speed: 22
+    stun: 42
+    cooldown: 2
+  - id: headshot
+    name: Headshot
+    power: 84
+    speed: 31
+    stun: 12
+    cooldown: 2
+semblance:
+  name: Arthur's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 100

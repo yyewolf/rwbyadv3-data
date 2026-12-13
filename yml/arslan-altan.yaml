@@ -5,10 +5,41 @@ team: ABRN
 categories: [Team ABRN]
 base_stats:
   health: 175
+  aura: 88
   armor: 15
   damage: 47
   healing: 0
   speed: 5
+attacks:
+  - id: rope_dart
+    name: Rope Dart
+    power: 62
+    speed: 0
+    stun: 44
+  - id: dagger_attack
+    name: Dagger Attack
+    power: 104
+    speed: 0
+    stun: 32
+    cooldown: 2
+  - id: backstab
+    name: Backstab
+    power: 111
+    speed: 0
+    stun: 10
+    cooldown: 3
+  - id: launching_stab
+    name: Launching Stab
+    power: 87
+    speed: 0
+    stun: 19
+    cooldown: 2
+semblance:
+  name: Arslan's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 102
 variants:
 - id: arslan-altan/summer
   name: Arslan Altan Summer Edition

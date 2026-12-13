@@ -5,10 +5,39 @@ team: JNPR
 categories: [Team JNPR]
 base_stats:
   health: 175
+  aura: 88
   armor: 25
   damage: 40
   healing: 10
   speed: 5
+attacks:
+  - id: head_shot
+    name: Head Shot
+    power: 85
+    speed: 54
+    cooldown: 2
+  - id: backstab
+    name: Backstab
+    power: 133
+    speed: 13
+    stun: 40
+    cooldown: 3
+  - id: crush
+    name: Crush
+    power: 103
+    speed: 32
+    cooldown: 2
+  - id: retaliate
+    name: Retaliate
+    power: 85
+    speed: 18
+    stun: 12
+semblance:
+  name: Lie's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 138
 variants:
 - id: lie-ren/halloween
   name: Lie Ren Halloween Edition

@@ -5,10 +5,42 @@ team: ""
 categories: [OC Contest (Team WWZA)]
 base_stats:
   health: 170
+  aura: 85
   armor: 15
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: scythe_trip
+    name: Scythe Trip
+    power: 82
+    speed: 26
+    stun: 21
+    cooldown: 2
+  - id: rip_and_tear
+    name: Rip and Tear
+    power: 74
+    speed: 14
+    stun: 32
+  - id: run_n_gun
+    name: Run n' Gun
+    power: 90
+    speed: 28
+    stun: 18
+    cooldown: 2
+  - id: die_hard
+    name: Die hard
+    power: 80
+    speed: 21
+    stun: 28
+    cooldown: 2
+# TODO(script): v2 multiplies the damage stat by 1.25 for 3 turn(s)
+semblance:
+  name: Janina's Semblance
+  desc: Buffs your damages for a few turns.
+  aura_cost: 60
+  speed: 50
+  power: 50
 variants:
 - id: janina-wolf/cny
   name: Janina Wolf Chinese New Year Edition

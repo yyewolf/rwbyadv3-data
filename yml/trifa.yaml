@@ -5,10 +5,39 @@ team: ""
 categories: [White Fang]
 base_stats:
   health: 160
+  aura: 80
   armor: 15
   damage: 48
   healing: 0
   speed: 5
+attacks:
+  - id: cobweb
+    name: Cobweb
+    power: 92
+    speed: 21
+    stun: 25
+  - id: venomous_bite
+    name: Venomous Bite
+    power: 108
+    speed: 18
+    stun: 17
+    cooldown: 3
+  - id: cocoon
+    name: Cocoon
+    power: 96
+    speed: 20
+    stun: 31
+  - id: it_s_a_trap
+    name: It's a trap!
+    power: 75
+    speed: 29
+    stun: 28
+semblance:
+  name: Trifa's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 121
 variants:
 - id: trifa/summer
   name: Trifa Summer Edition

@@ -5,7 +5,38 @@ team: FNKI
 categories: [Team FNKI]
 base_stats:
   health: 160
+  aura: 80
   armor: 12
   damage: 42
   healing: 0
   speed: 5
+attacks:
+  - id: sound_waves
+    name: Sound Waves
+    power: 86
+    speed: 63
+    stun: 45
+    cooldown: 2
+  - id: clones
+    name: Clones
+    power: 124
+    speed: 0
+    stun: 30
+    cooldown: 3
+  - id: sound_blast
+    name: Sound Blast
+    power: 98
+    speed: 12
+    stun: 22
+    cooldown: 2
+  - id: fire_wave
+    name: Fire wave
+    power: 67
+    speed: 14
+    stun: 34
+semblance:
+  name: Flynt's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 148

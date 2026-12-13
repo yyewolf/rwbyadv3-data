@@ -5,10 +5,39 @@ team: ""
 categories: [Parenting Team]
 base_stats:
   health: 175
+  aura: 88
   armor: 25
   damage: 40
   healing: 10
   speed: 5
+attacks:
+  - id: lotus_attack
+    name: Lotus Attack
+    power: 85
+    speed: 54
+    cooldown: 2
+  - id: blossom_spirit
+    name: Blossom Spirit
+    power: 133
+    speed: 13
+    stun: 40
+    cooldown: 3
+  - id: bamboo_hit
+    name: Bamboo hit
+    power: 103
+    speed: 32
+    cooldown: 2
+  - id: retaliate
+    name: Retaliate
+    power: 85
+    speed: 18
+    stun: 12
+semblance:
+  name: An's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 138
 variants:
 - id: an-ren/summer
   name: An Ren Summer Edition

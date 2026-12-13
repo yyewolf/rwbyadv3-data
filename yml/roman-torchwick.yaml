@@ -5,7 +5,38 @@ team: ""
 categories: [Cinder's Faction]
 base_stats:
   health: 190
+  aura: 95
   armor: 18
   damage: 49
   healing: 0
   speed: 5
+attacks:
+  - id: flare_gun
+    name: Flare Gun
+    power: 108
+    speed: 29
+    stun: 24
+    cooldown: 3
+  - id: sword_cane
+    name: Sword Cane
+    power: 69
+    speed: 18
+    stun: 23
+    cooldown: 2
+  - id: come_here
+    name: Come here!
+    power: 43
+    speed: 22
+    stun: 42
+  - id: guess_who
+    name: Guess who?
+    power: 90
+    speed: 31
+    stun: 12
+    cooldown: 2
+semblance:
+  name: Roman's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 118

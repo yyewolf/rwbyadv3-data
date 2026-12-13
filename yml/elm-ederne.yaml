@@ -5,7 +5,39 @@ team: ""
 categories: [Ace Operatives]
 base_stats:
   health: 180
+  aura: 90
   armor: 40
   damage: 38
   healing: 0
   speed: 5
+attacks:
+  - id: rockets
+    name: Rockets
+    power: 105
+    speed: 20
+    stun: 30
+    cooldown: 2
+  - id: hammer_knock
+    name: Hammer Knock
+    power: 139
+    speed: 10
+    stun: 35
+    cooldown: 3
+  - id: hard_pound
+    name: Hard Pound
+    power: 111
+    speed: 4
+    stun: 33
+    cooldown: 2
+  - id: chop_chop
+    name: Chop chop
+    power: 66
+    speed: 12
+    stun: 54
+# TODO(script): v2 doubles the armor stat for 1 turn(s)
+semblance:
+  name: Elm's Semblance
+  desc: Double your armor for the next turn.
+  aura_cost: 60
+  speed: 50
+  power: 50

@@ -5,7 +5,38 @@ team: BRNZ
 categories: [Team BRNZ]
 base_stats:
   health: 157
+  aura: 79
   armor: 9
   damage: 42
   healing: 0
   speed: 5
+attacks:
+  - id: snipe_shot
+    name: Snipe SHot
+    power: 76
+    speed: 35
+    stun: 11
+    cooldown: 2
+  - id: slow_aim
+    name: Slow Aim
+    power: 126
+    speed: 5
+    stun: 44
+    cooldown: 3
+  - id: hilt_slap
+    name: Hilt slap
+    power: 90
+    speed: 18
+    stun: 23
+    cooldown: 2
+  - id: slow_aim_2
+    name: Slow Aim
+    power: 76
+    speed: 14
+    stun: 11
+semblance:
+  name: May's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 138

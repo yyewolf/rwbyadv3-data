@@ -5,7 +5,35 @@ team: ""
 categories: [Arc]
 base_stats:
   health: 150
+  aura: 75
   armor: 12
   damage: 52
   healing: 0
   speed: 5
+attacks:
+  - id: sunlight
+    name: Sunlight
+    power: 85
+    speed: 21
+    stun: 28
+  - id: sunrise
+    name: Sunrise
+    power: 81
+    speed: 24
+    stun: 22
+  - id: solar_flare
+    name: Solar Flare
+    power: 75
+    speed: 28
+    stun: 31
+  - id: eclipse
+    name: Eclipse
+    power: 90
+    speed: 19
+    stun: 12
+semblance:
+  name: Saphron's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 112

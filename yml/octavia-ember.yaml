@@ -5,10 +5,41 @@ team: NDGO
 categories: [Team NDGO]
 base_stats:
   health: 140
+  aura: 70
   armor: 5
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: fire_dust
+    name: Fire Dust
+    power: 104
+    speed: 15
+    stun: 20
+    cooldown: 3
+  - id: sand_arch
+    name: Sand Arch
+    power: 62
+    speed: 28
+    stun: 12
+    cooldown: 2
+  - id: fire_sweep
+    name: Fire Sweep
+    power: 66
+    speed: 20
+    stun: 15
+    cooldown: 2
+  - id: blinding_dust
+    name: Blinding Dust
+    power: 56
+    speed: 38
+    stun: 35
+semblance:
+  name: Octavia's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 110
 variants:
 - id: octavia-ember/summer
   name: Octavia Ember Summer Edition

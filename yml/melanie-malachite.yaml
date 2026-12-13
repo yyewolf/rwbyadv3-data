@@ -5,10 +5,41 @@ team: ""
 categories: [Junior's Club]
 base_stats:
   health: 148
+  aura: 74
   armor: 16
   damage: 45
   healing: 0
   speed: 5
+attacks:
+  - id: high_kick
+    name: High Kick
+    power: 116
+    speed: 50
+    stun: 11
+    cooldown: 3
+  - id: backflip_slash
+    name: Backflip Slash
+    power: 84
+    speed: 0
+    stun: 32
+  - id: back_kick
+    name: Back Kick
+    power: 47
+    speed: 0
+    stun: 54
+    cooldown: 2
+  - id: low_kick
+    name: Low Kick
+    power: 78
+    speed: 0
+    stun: 44
+    cooldown: 2
+semblance:
+  name: Melanie's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 129
 variants:
 - id: melanie-malachite/summer
   name: Melanie Malachite Summer Edition

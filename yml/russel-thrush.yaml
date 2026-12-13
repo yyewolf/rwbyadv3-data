@@ -5,7 +5,38 @@ team: CRDL
 categories: [Team CRDL]
 base_stats:
   health: 185
+  aura: 93
   armor: 18
   damage: 52
   healing: 0
   speed: 5
+attacks:
+  - id: fast_throw
+    name: Fast Throw
+    power: 88
+    speed: 31
+    stun: 22
+    cooldown: 2
+  - id: aura_slicer
+    name: Aura Slicer
+    power: 73
+    speed: 22
+    stun: 12
+    cooldown: 2
+  - id: quick_slash
+    name: Quick Slash
+    power: 79
+    speed: 31
+    stun: 18
+    cooldown: 2
+  - id: blade_of_dust
+    name: Blade of Dust
+    power: 60
+    speed: 18
+    stun: 31
+semblance:
+  name: Russel's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 94

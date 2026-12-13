@@ -5,10 +5,41 @@ team: ""
 categories: [White Fang]
 base_stats:
   health: 175
+  aura: 88
   armor: 15
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: throwning_blades
+    name: Throwning Blades
+    power: 78
+    speed: 27
+    stun: 21
+    cooldown: 2
+  - id: grab
+    name: Grab
+    power: 70
+    speed: 14
+    stun: 34
+  - id: fire_whip
+    name: Fire Whip
+    power: 80
+    speed: 14
+    stun: 24
+    cooldown: 2
+  - id: cerberus_s_bark
+    name: Cerberus's Bark
+    power: 84
+    speed: 19
+    stun: 28
+    cooldown: 2
+semblance:
+  name: Sienna's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 102
 variants:
 - id: sienna-khan/summer
   name: Sienna Khan Summer Edition

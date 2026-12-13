@@ -5,10 +5,42 @@ team: JNPR
 categories: [Team JNPR]
 base_stats:
   health: 200
+  aura: 100
   armor: 28
   damage: 48
   healing: 0
   speed: 5
+attacks:
+  - id: magnetic_slash
+    name: Magnetic Slash
+    power: 106
+    speed: 23
+    stun: 38
+    cooldown: 3
+  - id: snipe_hit
+    name: Snipe hit
+    power: 75
+    speed: 34
+    stun: 32
+    cooldown: 2
+  - id: xiphos
+    name: Xiphos
+    power: 52
+    speed: 23
+    stun: 14
+  - id: gloden_javelin
+    name: Gloden Javelin
+    power: 75
+    speed: 29
+    stun: 23
+    cooldown: 2
+# TODO(script): v2 deals a quarter of the damage taken since the last semblance use
+semblance:
+  name: Pyrrha's Semblance
+  desc: Deals a fourth (1/4) of the damage you've received during the last time you used this semblance (or since the beginning).
+  aura_cost: 60
+  speed: 10
+  power: 50
 variants:
 - id: pyrrha-nikos/cny
   name: Pyrrha Nikos Chinese New Year Edition

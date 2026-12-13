@@ -5,7 +5,35 @@ team: ""
 categories: ["/"]
 base_stats:
   health: 180
+  aura: 90
   armor: 15
   damage: 45
   healing: 0
   speed: 5
+attacks:
+  - id: a_beer_plz
+    name: A beer plz!
+    power: 107
+    speed: 19
+    stun: 24
+  - id: pipe
+    name: Pipe
+    power: 82
+    speed: 23
+    stun: 28
+  - id: bodyguards
+    name: Bodyguards!
+    power: 100
+    speed: 19
+    stun: 22
+  - id: miss_muffet
+    name: Miss Muffet
+    power: 93
+    speed: 22
+    stun: 24
+semblance:
+  name: Lil's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 129

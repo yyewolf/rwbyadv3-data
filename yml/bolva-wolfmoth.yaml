@@ -5,7 +5,39 @@ team: ""
 categories: [OC Contest (Team WWZA)]
 base_stats:
   health: 160
+  aura: 80
   armor: 15
   damage: 52
   healing: 0
   speed: 5
+attacks:
+  - id: gravity_boost
+    name: Gravity Boost
+    power: 94
+    speed: 12
+    stun: 28
+    cooldown: 42
+  - id: fire_flames
+    name: Fire Flames
+    power: 56
+    speed: 18
+    stun: 22
+  - id: ew_frozen
+    name: "Ew~ Frozen !"
+    power: 90
+    speed: 21
+    stun: 31
+    cooldown: 2
+  - id: iron_scratch
+    name: Iron Scratch
+    power: 100
+    speed: 25
+    stun: 17
+    cooldown: 3
+# TODO(script): v2 multiplies the damage stat by 2.5 for 1 turn(s)
+semblance:
+  name: Bolva's Semblance
+  desc: Summons a clone and double your next attack's damage.
+  aura_cost: 60
+  speed: 50
+  power: 50

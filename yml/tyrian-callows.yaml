@@ -5,7 +5,38 @@ team: ""
 categories: [Salem's Inner Circle]
 base_stats:
   health: 185
+  aura: 93
   armor: 21
   damage: 54
   healing: 0
   speed: 5
+attacks:
+  - id: quick_dash
+    name: Quick Dash
+    power: 78
+    speed: 48
+    stun: 10
+    cooldown: 2
+  - id: sting
+    name: Sting
+    power: 70
+    speed: 32
+    stun: 23
+  - id: surprise
+    name: Surprise !
+    power: 83
+    speed: 22
+    stun: 42
+    cooldown: 2
+  - id: side_strike
+    name: Side Strike
+    power: 81
+    speed: 31
+    stun: 12
+    cooldown: 2
+semblance:
+  name: Tyrian's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 107

@@ -5,10 +5,41 @@ team: ""
 categories: [Cinder's Faction]
 base_stats:
   health: 182
+  aura: 91
   armor: 15
   damage: 55
   healing: 0
   speed: 5
+attacks:
+  - id: fire_sword_slash
+    name: "Fire Sword Slash 🔥"
+    power: 96
+    speed: 12
+    stun: 24
+    cooldown: 3
+  - id: fire_ball
+    name: "Fire Ball 🔥"
+    power: 49
+    speed: 38
+    stun: 20
+  - id: spear_throw
+    name: Spear Throw
+    power: 69
+    speed: 21
+    stun: 24
+    cooldown: 2
+  - id: knife_stab
+    name: Knife stab
+    power: 76
+    speed: 24
+    stun: 12
+    cooldown: 2
+semblance:
+  name: Cinder's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 105
 variants:
 - id: cinder-fall/cny
   name: Cinder Fall Chinese New Year Edition

@@ -5,10 +5,41 @@ team: NDGO
 categories: [Team NDGO]
 base_stats:
   health: 140
+  aura: 70
   armor: 5
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: dust_whirlwind
+    name: Dust Whirlwind
+    power: 96
+    speed: 0
+    stun: 44
+    cooldown: 2
+  - id: spear_hit
+    name: Spear-Hit
+    power: 64
+    speed: 45
+    stun: 38
+    cooldown: 2
+  - id: bane_release
+    name: Bane Release
+    power: 104
+    speed: 12
+    stun: 8
+    cooldown: 3
+  - id: angry_jolt
+    name: Angry Jolt
+    power: 50
+    speed: 15
+    stun: 8
+semblance:
+  name: Dew's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 110
 variants:
 - id: dew-gayl/summer
   name: Dew Gayl Summer Edition

@@ -5,10 +5,39 @@ team: ""
 categories: [Parenting Team]
 base_stats:
   health: 175
+  aura: 88
   armor: 28
   damage: 42
   healing: 10
   speed: 5
+attacks:
+  - id: sidekick
+    name: Sidekick
+    power: 81
+    speed: 54
+    cooldown: 2
+  - id: piercing_eyes
+    name: Piercing Eyes
+    power: 126
+    speed: 13
+    stun: 40
+    cooldown: 3
+  - id: classic_hit
+    name: Classic Hit
+    power: 98
+    speed: 32
+    cooldown: 2
+  - id: come_here
+    name: Come Here
+    power: 81
+    speed: 18
+    stun: 12
+semblance:
+  name: Kali's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 131
 variants:
 - id: kali-belladonna/summer
   name: Kali Belladonna Summer Edition

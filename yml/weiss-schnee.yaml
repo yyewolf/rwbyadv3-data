@@ -5,10 +5,41 @@ team: RWBY
 categories: [Team RWBY]
 base_stats:
   health: 150
+  aura: 75
   armor: 13
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: rush_in
+    name: Rush-in
+    power: 96
+    speed: 32
+    stun: 20
+    cooldown: 2
+  - id: parade
+    name: Parade
+    power: 74
+    speed: 54
+    stun: 48
+    cooldown: 2
+  - id: pure_strike
+    name: Pure Strike
+    power: 104
+    speed: 28
+    stun: 31
+    cooldown: 3
+  - id: steelfang_slash
+    name: Steelfang Slash
+    power: 62
+    speed: 12
+    stun: 28
+semblance:
+  name: Weiss's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 122
 variants:
 - id: weiss-schnee/cny
   name: Weiss Schnee Chinese New Year Edition

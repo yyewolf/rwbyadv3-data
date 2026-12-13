@@ -5,7 +5,38 @@ team: ""
 categories: [OC Contest 2]
 base_stats:
   health: 175
+  aura: 88
   armor: 25
   damage: 45
   healing: 0
   speed: 5
+attacks:
+  - id: strike
+    name: Strike
+    power: 116
+    speed: 15
+    stun: 18
+    cooldown: 3
+  - id: roguish_guile
+    name: Roguish Guile
+    power: 80
+    speed: 19
+    stun: 29
+  - id: dust_blast
+    name: Dust Blast
+    power: 98
+    speed: 21
+    stun: 16
+    cooldown: 2
+  - id: party_starter
+    name: Party Starter
+    power: 102
+    speed: 14
+    stun: 18
+    cooldown: 2
+semblance:
+  name: Mardi's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 129

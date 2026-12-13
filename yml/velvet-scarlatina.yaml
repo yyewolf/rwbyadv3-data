@@ -5,10 +5,42 @@ team: CFVY
 categories: [Team CFVY]
 base_stats:
   health: 160
+  aura: 80
   armor: 12
   damage: 51
   healing: 0
   speed: 5
+attacks:
+  - id: mini_gun
+    name: Mini-Gun
+    power: 102
+    speed: 32
+    stun: 17
+    cooldown: 3
+  - id: scythe_slash
+    name: Scythe Slash
+    power: 82
+    speed: 21
+    stun: 23
+    cooldown: 2
+  - id: wink_wink
+    name: Wink Wink
+    power: 51
+    speed: 19
+    stun: 35
+  - id: stomp
+    name: Stomp!
+    power: 71
+    speed: 21
+    stun: 29
+    cooldown: 2
+# TODO(script): v2 deals the damage taken since the last semblance use
+semblance:
+  name: Velvet's Semblance
+  desc: Deals the same amount of damage than the last attack you took.
+  aura_cost: 60
+  speed: 10
+  power: 50
 variants:
 - id: velvet-scarlatina/cny
   name: Velvet Scarlatina Chinese New Year Edition

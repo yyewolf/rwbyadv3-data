@@ -5,7 +5,38 @@ team: FNKI
 categories: [Team FNKI]
 base_stats:
   health: 160
+  aura: 80
   armor: 15
   damage: 53
   healing: 0
   speed: 5
+attacks:
+  - id: blue_kick
+    name: Blue Kick
+    power: 72
+    speed: 22
+    stun: 44
+    cooldown: 2
+  - id: punch
+    name: Punch!
+    power: 98
+    speed: 12
+    stun: 26
+    cooldown: 3
+  - id: blitz
+    name: Blitz
+    power: 81
+    speed: 15
+    stun: 12
+    cooldown: 2
+  - id: reap
+    name: Reap
+    power: 51
+    speed: 12
+    stun: 33
+semblance:
+  name: Kobalt's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 104

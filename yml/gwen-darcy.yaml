@@ -5,10 +5,41 @@ team: NDGO
 categories: [Team NDGO]
 base_stats:
   health: 140
+  aura: 70
   armor: 5
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: ballet_knives
+    name: Ballet Knives
+    power: 102
+    speed: 42
+    stun: 23
+    cooldown: 3
+  - id: oops
+    name: Oops
+    power: 64
+    speed: 12
+    stun: 34
+    cooldown: 2
+  - id: knife_burst
+    name: Knife Burst
+    power: 82
+    speed: 10
+    stun: 34
+    cooldown: 2
+  - id: assault
+    name: Assault
+    power: 70
+    speed: 18
+    stun: 21
+semblance:
+  name: Gwen's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 110
 variants:
 - id: gwen-darcy/summer
   name: Gwen Darcy Summer Edition

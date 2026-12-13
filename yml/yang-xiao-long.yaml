@@ -5,16 +5,49 @@ team: RWBY
 categories: [Team RWBY]
 base_stats:
   health: 170
+  aura: 85
   armor: 30
   damage: 40
   healing: 0
   speed: 5
+attacks:
+  - id: skull_cracker
+    name: Skull cracker
+    power: 88
+    speed: 12
+    stun: 42
+    cooldown: 2
+  - id: upper_cut
+    name: Upper cut
+    power: 110
+    speed: 38
+    stun: 12
+    cooldown: 2
+  - id: i_m_on_fire
+    name: "I'm on fire ! 🔥"
+    power: 80
+    speed: 33
+    stun: 24
+  - id: low_punch
+    name: Low punch
+    power: 98
+    speed: 54
+    stun: 12
+    cooldown: 2
+# TODO(script): v2 deals the damage taken since the last semblance use
+semblance:
+  name: Yang's Semblance
+  desc: Deals the damage you've received during the last time you used this semblance (or since the beginning).
+  aura_cost: 60
+  speed: 60
+  power: 50
 variants:
 - id: yang-xiao-long/birthday
   name: Yang Xiao Long Birthday Edition
   categories: [Team RWBY, Birthday]
   base_stats:
     health: 173
+    aura: 87
     armor: 30
     damage: 40
     healing: 0

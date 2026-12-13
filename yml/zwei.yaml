@@ -5,7 +5,40 @@ team: ""
 categories: [Zwei]
 base_stats:
   health: 165
+  aura: 83
   armor: 16
   damage: 58
   healing: 11
   speed: 5
+attacks:
+  - id: pat_pat
+    name: Pat pat
+    power: 60
+    speed: 32
+    stun: 20
+    heal: 45
+    cooldown: 2
+  - id: cute_pose
+    name: Cute pose
+    power: 53
+    speed: 54
+    stun: 65
+    cooldown: 2
+  - id: distant_woofing
+    name: Distant woofing
+    power: 72
+    speed: 31
+    stun: 5
+    cooldown: 3
+  - id: munch_munch
+    name: Munch munch
+    power: 53
+    speed: 16
+    stun: 12
+# TODO(script): v2 sets the dodge chance to 81 for 1 turn(s)
+semblance:
+  name: Zwei's Semblance
+  desc: Run around a dodge everything.
+  aura_cost: 60
+  speed: 50
+  power: 50

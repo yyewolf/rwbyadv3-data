@@ -5,7 +5,38 @@ team: FNKI
 categories: [Team FNKI]
 base_stats:
   health: 150
+  aura: 75
   armor: 15
   damage: 43
   healing: 0
   speed: 5
+attacks:
+  - id: kick
+    name: Kick
+    power: 95
+    speed: 11
+    stun: 62
+    cooldown: 3
+  - id: double_whip
+    name: Double whip
+    power: 123
+    speed: 21
+    stun: 20
+    cooldown: 2
+  - id: replica_slash
+    name: Replica Slash
+    power: 74
+    speed: 31
+    stun: 20
+    cooldown: 2
+  - id: fierce_slap
+    name: Fierce Slap
+    power: 65
+    speed: 42
+    stun: 11
+semblance:
+  name: Ivori's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 128

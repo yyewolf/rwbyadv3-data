@@ -5,7 +5,38 @@ team: ""
 categories: [OC Contest (Team WWZA)]
 base_stats:
   health: 150
+  aura: 75
   armor: 12
   damage: 54
   healing: 0
   speed: 5
+attacks:
+  - id: jump_rope_rampage
+    name: Jump Rope Rampage
+    power: 96
+    speed: 14
+    stun: 15
+    cooldown: 3
+  - id: kiss_of_death
+    name: Kiss Of Death
+    power: 91
+    speed: 21
+    stun: 19
+    cooldown: 2
+  - id: whirlwind
+    name: Whirlwind !
+    power: 65
+    speed: 28
+    stun: 31
+  - id: zombie_style_hug
+    name: Zombie Style Hug
+    power: 87
+    speed: 17
+    stun: 28
+    cooldown: 2
+semblance:
+  name: Zon's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 107

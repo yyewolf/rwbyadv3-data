@@ -5,7 +5,35 @@ team: ""
 categories: [Arc]
 base_stats:
   health: 150
+  aura: 75
   armor: 10
   damage: 54
   healing: 0
   speed: 5
+attacks:
+  - id: nom
+    name: Nom
+    power: 89
+    speed: 22
+    stun: 19
+  - id: yum
+    name: Yum
+    power: 85
+    speed: 22
+    stun: 18
+  - id: bah
+    name: Bah
+    power: 78
+    speed: 21
+    stun: 25
+  - id: boohoo
+    name: Boohoo
+    power: 70
+    speed: 21
+    stun: 26
+semblance:
+  name: Adrian's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 107

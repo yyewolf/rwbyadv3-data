@@ -5,10 +5,41 @@ team: ""
 categories: [Cinder's Faction]
 base_stats:
   health: 180
+  aura: 90
   armor: 20
   damage: 54
   healing: 0
   speed: 5
+attacks:
+  - id: kusarigama
+    name: Kusarigama
+    power: 100
+    speed: 21
+    stun: 28
+    cooldown: 3
+  - id: large_sickles
+    name: Large Sickles
+    power: 67
+    speed: 29
+    stun: 18
+    cooldown: 2
+  - id: punch
+    name: Punch!
+    power: 44
+    speed: 32
+    stun: 31
+  - id: bullet_time
+    name: Bullet Time
+    power: 81
+    speed: 26
+    stun: 24
+    cooldown: 2
+semblance:
+  name: Emerald's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 107
 variants:
 - id: emerald-sustrai/summer
   name: Emerald Sustrai Summer Edition

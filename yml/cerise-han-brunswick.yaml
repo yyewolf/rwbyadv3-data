@@ -5,7 +5,38 @@ team: ""
 categories: [OC Contest 2]
 base_stats:
   health: 150
+  aura: 75
   armor: 10
   damage: 53
   healing: 0
   speed: 5
+attacks:
+  - id: repeaters
+    name: Repeaters
+    power: 83
+    speed: 25
+    stun: 21
+  - id: dancing_whips
+    name: Dancing Whips
+    power: 91
+    speed: 18
+    stun: 12
+    cooldown: 2
+  - id: summer_assaults
+    name: Summer-Assaults
+    power: 89
+    speed: 19
+    stun: 22
+    cooldown: 2
+  - id: elemental_attacks
+    name: Elemental Attacks
+    power: 87
+    speed: 16
+    stun: 14
+    cooldown: 2
+semblance:
+  name: Cerise's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 109

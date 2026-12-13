@@ -5,7 +5,38 @@ team: ""
 categories: [Schnee Family]
 base_stats:
   health: 150
+  aura: 75
   armor: 10
   damage: 56
   healing: 0
   speed: 5
+attacks:
+  - id: arrogant_look
+    name: Arrogant Look
+    power: 70
+    speed: 26
+    stun: 24
+    cooldown: 2
+  - id: cold_greeting
+    name: Cold Greeting
+    power: 73
+    speed: 29
+    stun: 28
+    cooldown: 2
+  - id: what_a_pity
+    name: What a pity
+    power: 75
+    speed: 24
+    stun: 26
+    cooldown: 2
+  - id: mischievous_smile
+    name: Mischievous Smile
+    power: 68
+    speed: 25
+    stun: 14
+semblance:
+  name: Whitley's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 91

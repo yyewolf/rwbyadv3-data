@@ -5,10 +5,41 @@ team: ""
 categories: [Junior's Club]
 base_stats:
   health: 148
+  aura: 74
   armor: 16
   damage: 45
   healing: 0
   speed: 5
+attacks:
+  - id: quick_slash
+    name: Quick Slash
+    power: 116
+    speed: 50
+    stun: 11
+    cooldown: 3
+  - id: claw_dash
+    name: Claw Dash
+    power: 84
+    speed: 0
+    stun: 32
+  - id: claw_trap
+    name: Claw Trap
+    power: 47
+    speed: 0
+    stun: 54
+    cooldown: 2
+  - id: feral_nova
+    name: Feral Nova
+    power: 78
+    speed: 0
+    stun: 44
+    cooldown: 2
+semblance:
+  name: Miltiades's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 129
 variants:
 - id: miltiades-malachite/summer
   name: Miltiades Malachite Summer Edition

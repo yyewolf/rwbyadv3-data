@@ -5,10 +5,41 @@ team: CFVY
 categories: [Team CFVY]
 base_stats:
   health: 162
+  aura: 81
   armor: 12
   damage: 60
   healing: 0
   speed: 5
+attacks:
+  - id: mini_gun
+    name: Mini-Gun
+    power: 80
+    speed: 22
+    cooldown: 2
+  - id: suitcase_slap
+    name: Suitcase slap
+    power: 58
+    speed: 45
+    stun: 54
+    cooldown: 2
+  - id: aura_crush
+    name: Aura crush
+    power: 70
+    speed: 34
+    stun: 18
+    cooldown: 3
+  - id: jaw_slash
+    name: Jaw Slash
+    power: 57
+    speed: 45
+    stun: 10
+# TODO(script): v2 multiplies the damage stat by 1.2 for 2 turn(s)
+semblance:
+  name: Coco's Semblance
+  desc: Gets a damage buff for the next turn.
+  aura_cost: 60
+  speed: 10
+  power: 50
 variants:
 - id: coco-adel/easter
   name: Coco Adel Easter Edition

@@ -5,10 +5,41 @@ team: ABRN
 categories: [Team ABRN]
 base_stats:
   health: 170
+  aura: 85
   armor: 15
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: dual_revolvers
+    name: Dual Revolvers
+    power: 96
+    speed: 32
+    stun: 25
+    cooldown: 2
+  - id: bludgeon
+    name: Bludgeon
+    power: 58
+    speed: 28
+    stun: 31
+  - id: fiery_blasts
+    name: Fiery Blasts
+    power: 74
+    speed: 23
+    stun: 22
+    cooldown: 2
+  - id: get_frozen
+    name: Get Frozen!
+    power: 64
+    speed: 17
+    stun: 31
+    cooldown: 2
+semblance:
+  name: Reese's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 108
 variants:
 - id: reese-chloris/summer
   name: Reese Chloris Summer Edition

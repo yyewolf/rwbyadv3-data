@@ -5,10 +5,41 @@ team: ""
 categories: [White Fang]
 base_stats:
   health: 170
+  aura: 85
   armor: 12
   damage: 52
   healing: 0
   speed: 5
+attacks:
+  - id: spinning_blade
+    name: Spinning Blade
+    power: 69
+    speed: 26
+    stun: 23
+  - id: lightning_whip
+    name: Lightning Whip
+    power: 81
+    speed: 14
+    stun: 44
+    cooldown: 2
+  - id: strike
+    name: Strike!
+    power: 73
+    speed: 22
+    stun: 28
+    cooldown: 2
+  - id: thunder_bullets
+    name: Thunder Bullets
+    power: 83
+    speed: 21
+    stun: 16
+    cooldown: 2
+semblance:
+  name: Ilia's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 98
 variants:
 - id: ilia-amitola/cny
   name: Ilia Amitola Chinese New Year Edition

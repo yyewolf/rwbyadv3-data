@@ -5,7 +5,38 @@ team: STRQ
 categories: [Team STRQ]
 base_stats:
   health: 180
+  aura: 90
   armor: 20
   damage: 48
   healing: 0
   speed: 5
+attacks:
+  - id: war_scythe
+    name: War Scythe
+    power: 108
+    speed: 18
+    stun: 24
+    cooldown: 3
+  - id: croak
+    name: Croak
+    power: 63
+    speed: 24
+    stun: 31
+  - id: retract_sword
+    name: Retract Sword
+    power: 100
+    speed: 22
+    stun: 29
+    cooldown: 2
+  - id: unlucky_bullets
+    name: Unlucky Bullets
+    power: 96
+    speed: 29
+    stun: 21
+    cooldown: 2
+semblance:
+  name: Qrow's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 121

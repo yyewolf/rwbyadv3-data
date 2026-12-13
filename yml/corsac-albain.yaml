@@ -5,7 +5,38 @@ team: ""
 categories: [White Fang]
 base_stats:
   health: 175
+  aura: 88
   armor: 15
   damage: 47
   healing: 0
   speed: 5
+attacks:
+  - id: wind_tornado
+    name: Wind Tornado
+    power: 81
+    speed: 24
+    stun: 31
+  - id: double_daggers
+    name: Double daggers!
+    power: 91
+    speed: 14
+    stun: 24
+    cooldown: 2
+  - id: fire_cyclone
+    name: Fire Cyclone
+    power: 83
+    speed: 22
+    stun: 28
+    cooldown: 2
+  - id: stab
+    name: Stab
+    power: 85
+    speed: 19
+    stun: 16
+    cooldown: 2
+semblance:
+  name: Corsac's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 102

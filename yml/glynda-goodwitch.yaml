@@ -5,10 +5,39 @@ team: ""
 categories: [Ozpin]
 base_stats:
   health: 160
+  aura: 80
   armor: 15
   damage: 50
   healing: 0
   speed: 5
+attacks:
+  - id: telekinesis
+    name: Telekinesis!
+    power: 106
+    speed: 18
+    stun: 21
+    cooldown: 3
+  - id: weather_manipulation
+    name: Weather Manipulation
+    power: 86
+    speed: 26
+    stun: 25
+  - id: domination
+    name: Domination
+    power: 92
+    speed: 24
+    stun: 22
+  - id: levitate
+    name: Levitate
+    power: 76
+    speed: 25
+    stun: 36
+semblance:
+  name: Glynda's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 116
 variants:
 - id: glynda-goodwitch/summer
   name: Glynda Goodwitch Summer Edition

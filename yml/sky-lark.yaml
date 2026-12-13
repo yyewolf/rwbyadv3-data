@@ -5,7 +5,38 @@ team: CRDL
 categories: [Team CRDL]
 base_stats:
   health: 185
+  aura: 93
   armor: 18
   damage: 52
   healing: 0
   speed: 5
+attacks:
+  - id: gun_shot
+    name: Gun shot
+    power: 71
+    speed: 32
+    stun: 11
+    cooldown: 2
+  - id: slow_slash
+    name: Slow slash
+    power: 85
+    speed: 12
+    stun: 31
+    cooldown: 2
+  - id: crippling_strike
+    name: Crippling Strike
+    power: 65
+    speed: 21
+    stun: 22
+    cooldown: 2
+  - id: guillotine
+    name: Guillotine
+    power: 54
+    speed: 24
+    stun: 41
+semblance:
+  name: Sky's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 92

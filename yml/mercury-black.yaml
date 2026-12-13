@@ -5,7 +5,38 @@ team: ""
 categories: [Cinder's Faction]
 base_stats:
   health: 195
+  aura: 98
   armor: 20
   damage: 40
   healing: 0
   speed: 5
+attacks:
+  - id: roundhouse_kick
+    name: Roundhouse Kick
+    power: 138
+    speed: 17
+    stun: 29
+    cooldown: 3
+  - id: flurry
+    name: Flurry
+    power: 93
+    speed: 31
+    stun: 19
+    cooldown: 2
+  - id: parrrley
+    name: Parrrley
+    power: 65
+    speed: 22
+    stun: 41
+  - id: cripple
+    name: Cripple
+    power: 110
+    speed: 25
+    stun: 24
+    cooldown: 2
+semblance:
+  name: Mercury's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 145

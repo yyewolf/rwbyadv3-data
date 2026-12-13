@@ -5,7 +5,38 @@ team: STRQ
 categories: [Team STRQ]
 base_stats:
   health: 180
+  aura: 90
   armor: 20
   damage: 45
   healing: 0
   speed: 5
+attacks:
+  - id: knuckle_down
+    name: Knuckle Down
+    power: 116
+    speed: 18
+    stun: 28
+    cooldown: 3
+  - id: charge
+    name: Charge
+    power: 76
+    speed: 28
+    stun: 29
+  - id: smash
+    name: Smash !
+    power: 93
+    speed: 0
+    stun: 17
+    cooldown: 2
+  - id: high_kick
+    name: High Kick
+    power: 107
+    speed: 21
+    stun: 17
+    cooldown: 2
+semblance:
+  name: Taiyang's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 129

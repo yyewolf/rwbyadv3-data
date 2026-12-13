@@ -5,10 +5,41 @@ team: Penny
 categories: [Team Penny]
 base_stats:
   health: 175
+  aura: 88
   armor: 12
   damage: 48
   healing: 0
   speed: 5
+attacks:
+  - id: persistent_look
+    name: Persistent Look
+    power: 79
+    speed: 28
+    stun: 28
+  - id: vault_breaker
+    name: Vault Breaker
+    power: 92
+    speed: 16
+    stun: 34
+    cooldown: 2
+  - id: smash
+    name: Smash
+    power: 83
+    speed: 22
+    stun: 42
+    cooldown: 2
+  - id: chic_kick
+    name: Chic Kick
+    power: 90
+    speed: 21
+    stun: 16
+    cooldown: 2
+semblance:
+  name: Ciel's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 110
 variants:
 - id: ciel-soleil/easter
   name: Ciel Soleil Easter Edition

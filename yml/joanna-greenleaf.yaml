@@ -5,7 +5,38 @@ team: ""
 categories: [Happy Huntresses]
 base_stats:
   health: 180
+  aura: 90
   armor: 20
   damage: 43
   healing: 0
   speed: 5
+attacks:
+  - id: last_rites
+    name: Last Rites
+    power: 130
+    speed: 45
+    stun: 20
+    cooldown: 3
+  - id: harrier
+    name: Harrier
+    power: 88
+    speed: 11
+    stun: 20
+    cooldown: 2
+  - id: whispering_blow
+    name: Whispering Blow
+    power: 65
+    speed: 13
+    stun: 12
+  - id: lacerating_shot
+    name: Lacerating Shot
+    power: 77
+    speed: 15
+    stun: 20
+    cooldown: 2
+semblance:
+  name: Joanna's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 144

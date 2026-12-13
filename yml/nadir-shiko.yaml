@@ -5,7 +5,38 @@ team: ABRN
 categories: [Team ABRN]
 base_stats:
   health: 175
+  aura: 88
   armor: 20
   damage: 42
   healing: 0
   speed: 5
+attacks:
+  - id: submachine_gun
+    name: Submachine Gun
+    power: 110
+    speed: 8
+    stun: 30
+    cooldown: 2
+  - id: sword_slash
+    name: Sword Slash
+    power: 71
+    speed: 21
+    stun: 49
+    cooldown: 2
+  - id: pierce
+    name: Pierce
+    power: 79
+    speed: 12
+    stun: 26
+    cooldown: 2
+  - id: sundering_shot
+    name: Sundering Shot
+    power: 67
+    speed: 44
+    stun: 32
+semblance:
+  name: Nadir's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 117

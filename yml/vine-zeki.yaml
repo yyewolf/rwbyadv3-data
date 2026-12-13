@@ -5,7 +5,38 @@ team: ""
 categories: [Ace Operatives]
 base_stats:
   health: 170
+  aura: 85
   armor: 15
   damage: 54
   healing: 0
   speed: 5
+attacks:
+  - id: vine_slap
+    name: Vine Slap
+    power: 85
+    speed: 12
+    stun: 50
+    cooldown: 2
+  - id: boomerang
+    name: Boomerang
+    power: 65
+    speed: 31
+    stun: 28
+    cooldown: 2
+  - id: lance
+    name: Lance
+    power: 50
+    speed: 27
+    stun: 35
+  - id: genesis
+    name: Genesis
+    power: 70
+    speed: 52
+    stun: 12
+    cooldown: 2
+semblance:
+  name: Vine's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 102

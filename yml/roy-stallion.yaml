@@ -5,7 +5,38 @@ team: BRNZ
 categories: [Team BRNZ]
 base_stats:
   health: 149
+  aura: 75
   armor: 20
   damage: 45
   healing: 0
   speed: 5
+attacks:
+  - id: quick_saw_dash
+    name: Quick Saw Dash
+    power: 116
+    speed: 31
+    stun: 11
+    cooldown: 3
+  - id: saw_throw
+    name: Saw throw
+    power: 91
+    speed: 22
+    stun: 25
+    cooldown: 2
+  - id: ruthless_predator
+    name: Ruthless Predator
+    power: 62
+    speed: 31
+    stun: 23
+  - id: cull_the_meek
+    name: Cull the Meek
+    power: 71
+    speed: 22
+    stun: 31
+    cooldown: 2
+semblance:
+  name: Roy's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 129

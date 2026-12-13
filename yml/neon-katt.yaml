@@ -5,10 +5,41 @@ team: FNKI
 categories: [Team FNKI]
 base_stats:
   health: 150
+  aura: 75
   armor: 13
   damage: 50
   healing: 0
   speed: 7
+attacks:
+  - id: rainbow_dash
+    name: Rainbow Dash
+    power: 84
+    speed: 30
+    stun: 15
+    cooldown: 2
+  - id: nunchaku
+    name: Nunchaku!
+    power: 102
+    speed: 20
+    stun: 30
+    cooldown: 3
+  - id: wink_wink
+    name: Wink Wink
+    power: 56
+    speed: 10
+    stun: 20
+  - id: never_miss_a_beat
+    name: Never Miss a Beat
+    power: 70
+    speed: 15
+    stun: 32
+    cooldown: 2
+semblance:
+  name: Neon's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 110
 variants:
 - id: neon-katt/summer
   name: Neon Katt Summer Edition

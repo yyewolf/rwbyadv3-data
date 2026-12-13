@@ -5,7 +5,38 @@ team: ""
 categories: [Ozpin]
 base_stats:
   health: 180
+  aura: 90
   armor: 20
   damage: 47
   healing: 0
   speed: 5
+attacks:
+  - id: hope
+    name: Hope
+    power: 113
+    speed: 26
+    stun: 22
+    cooldown: 3
+  - id: aphrodite
+    name: Aphrodite
+    power: 104
+    speed: 24
+    stun: 18
+    cooldown: 2
+  - id: goodbye
+    name: Goodbye.
+    power: 100
+    speed: 21
+    stun: 24
+    cooldown: 2
+  - id: staff_smash
+    name: Staff Smash
+    power: 85
+    speed: 28
+    stun: 35
+semblance:
+  name: Ozma's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 123

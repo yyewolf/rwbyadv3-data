@@ -5,10 +5,41 @@ team: SSSN
 categories: [Team SSSN]
 base_stats:
   health: 165
+  aura: 83
   armor: 15
   damage: 40
   healing: 0
   speed: 7
+attacks:
+  - id: crushing_blow
+    name: Crushing Blow
+    power: 128
+    speed: 23
+    stun: 32
+    cooldown: 3
+  - id: sun_shot
+    name: Sun Shot
+    power: 80
+    speed: 27
+    stun: 28
+    cooldown: 2
+  - id: jumping_tail
+    name: Jumping Tail
+    power: 65
+    speed: 35
+    stun: 35
+  - id: sunny_staff
+    name: Sunny Staff
+    power: 93
+    speed: 18
+    stun: 21
+    cooldown: 2
+semblance:
+  name: Sun's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 150
 variants:
 - id: sun-wukong/halloween
   name: Sun Wukong Halloween Edition

@@ -5,10 +5,42 @@ team: JNPR
 categories: [Team JNPR]
 base_stats:
   health: 200
+  aura: 100
   armor: 50
   damage: 20
   healing: 20
   speed: 5
+attacks:
+  - id: patch_up
+    name: Patch up
+    power: 0
+    speed: 80
+    heal: 210
+  - id: crippling_slash
+    name: Crippling Slash
+    power: 150
+    speed: 0
+    stun: 23
+    cooldown: 2
+  - id: rive
+    name: Rive
+    power: 150
+    speed: 0
+    stun: 12
+    cooldown: 2
+  - id: riposte
+    name: Riposte
+    power: 150
+    speed: 0
+    stun: 23
+    cooldown: 2
+semblance:
+  name: Jaune's Semblance
+  desc: Deals more damage than a normal ability and heals you this turn.
+  aura_cost: 60
+  speed: 10
+  power: 150
+  heal: 70
 variants:
 - id: jaune-arc/halloween
   name: Jaune Arc Halloween Edition

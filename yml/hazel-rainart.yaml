@@ -5,7 +5,38 @@ team: ""
 categories: [Salem's Inner Circle]
 base_stats:
   health: 190
+  aura: 95
   armor: 25
   damage: 40
   healing: 0
   speed: 5
+attacks:
+  - id: knuckle_down
+    name: Knuckle Down
+    power: 120
+    speed: 12
+    stun: 40
+    cooldown: 3
+  - id: haymaker
+    name: Haymaker
+    power: 78
+    speed: 36
+    stun: 32
+  - id: facebreaker
+    name: Facebreaker
+    power: 95
+    speed: 23
+    stun: 27
+    cooldown: 2
+  - id: smash
+    name: SMASH
+    power: 108
+    speed: 30
+    stun: 10
+    cooldown: 2
+semblance:
+  name: Hazel's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 145

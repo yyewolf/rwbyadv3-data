@@ -5,7 +5,38 @@ team: BRNZ
 categories: [Team BRNZ]
 base_stats:
   health: 157
+  aura: 79
   armor: 13
   damage: 42
   healing: 0
   speed: 5
+attacks:
+  - id: quick_dash
+    name: Quick Dash
+    power: 124
+    speed: 50
+    stun: 11
+    cooldown: 3
+  - id: claw_strike
+    name: Claw Strike
+    power: 90
+    speed: 0
+    stun: 32
+  - id: claw_eruption
+    name: Claw Eruption
+    power: 50
+    speed: 0
+    stun: 54
+    cooldown: 2
+  - id: leaf_stomp
+    name: Leaf Stomp
+    power: 83
+    speed: 0
+    stun: 44
+    cooldown: 2
+semblance:
+  name: Brawnz's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 138

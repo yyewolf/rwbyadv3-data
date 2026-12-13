@@ -5,7 +5,38 @@ team: ABRN
 categories: [Team ABRN]
 base_stats:
   health: 175
+  aura: 88
   armor: 15
   damage: 47
   healing: 0
   speed: 6
+attacks:
+  - id: staff_hit
+    name: Staff Hit
+    power: 102
+    speed: 20
+    stun: 42
+    cooldown: 2
+  - id: curved_blades
+    name: Curved Blades
+    power: 64
+    speed: 0
+    stun: 30
+    cooldown: 2
+  - id: rock_spear
+    name: Rock Spear
+    power: 74
+    speed: 30
+    stun: 13
+    cooldown: 2
+  - id: fang_wave
+    name: Fang Wave
+    power: 47
+    speed: 0
+    stun: 24
+semblance:
+  name: Bolin's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 104

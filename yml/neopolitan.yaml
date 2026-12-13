@@ -5,10 +5,41 @@ team: ""
 categories: [Cinder's Faction]
 base_stats:
   health: 187
+  aura: 94
   armor: 15
   damage: 55
   healing: 0
   speed: 9
+attacks:
+  - id: dolon_cane
+    name: Dolon Cane
+    power: 96
+    speed: 23
+    stun: 26
+    cooldown: 3
+  - id: extended_hush
+    name: Extended Hush
+    power: 49
+    speed: 32
+    stun: 24
+  - id: guess_who
+    name: Guess who?
+    power: 67
+    speed: 21
+    stun: 21
+    cooldown: 2
+  - id: heavy_kick
+    name: Heavy Kick
+    power: 78
+    speed: 19
+    stun: 38
+    cooldown: 2
+semblance:
+  name: Neopolitan's Semblance
+  desc: Deals more damage than a normal ability.
+  aura_cost: 60
+  speed: 10
+  power: 105
 variants:
 - id: neopolitan/cny
   name: Neopolitan Chinese New Year Edition

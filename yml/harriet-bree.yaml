@@ -5,7 +5,39 @@ team: ""
 categories: [Ace Operatives]
 base_stats:
   health: 175
+  aura: 88
   armor: 20
   damage: 48
   healing: 0
   speed: 5
+attacks:
+  - id: fast_knuckles
+    name: Fast Knuckles
+    power: 108
+    speed: 11
+    stun: 23
+    cooldown: 3
+  - id: electric_speed
+    name: Electric Speed
+    power: 75
+    speed: 34
+    stun: 32
+    cooldown: 2
+  - id: wombo_combo
+    name: Wombo Combo
+    power: 85
+    speed: 56
+    stun: 21
+    cooldown: 2
+  - id: crab_fists
+    name: Crab Fists
+    power: 75
+    speed: 34
+    stun: 32
+# TODO(script): v2 sets the dodge chance to 62 for 1 turn(s)
+semblance:
+  name: Harriet's Semblance
+  desc: Earn more dodge chance for the next turn.
+  aura_cost: 60
+  speed: 50
+  power: 50
