@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: quick_dash
     name: Quick Dash
-    power: 78
+    power: 67
     speed: 48
     stun: 10
     cooldown: 2
   - id: sting
     name: Sting
-    power: 70
+    power: 61
     speed: 32
     stun: 23
   - id: surprise
     name: Surprise !
-    power: 83
+    power: 72
     speed: 22
     stun: 42
     cooldown: 2
   - id: side_strike
     name: Side Strike
-    power: 81
+    power: 70
     speed: 31
     stun: 12
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 107
+  power: 93

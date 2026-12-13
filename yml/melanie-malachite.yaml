@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: high_kick
     name: High Kick
-    power: 116
+    power: 83
     speed: 50
     stun: 11
     cooldown: 3
   - id: backflip_slash
     name: Backflip Slash
-    power: 84
+    power: 61
     speed: 0
     stun: 32
   - id: back_kick
     name: Back Kick
-    power: 47
+    power: 34
     speed: 0
     stun: 54
     cooldown: 2
   - id: low_kick
     name: Low Kick
-    power: 78
+    power: 56
     speed: 0
     stun: 44
     cooldown: 2
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 129
+  power: 93
 variants:
 - id: melanie-malachite/summer
   name: Melanie Malachite Summer Edition

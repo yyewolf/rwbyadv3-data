@@ -13,23 +13,23 @@ base_stats:
 attacks:
   - id: sidekick
     name: Sidekick
-    power: 81
+    power: 54
     speed: 54
     cooldown: 2
   - id: piercing_eyes
     name: Piercing Eyes
-    power: 126
+    power: 85
     speed: 13
     stun: 40
     cooldown: 3
   - id: classic_hit
     name: Classic Hit
-    power: 98
+    power: 66
     speed: 32
     cooldown: 2
   - id: come_here
     name: Come Here
-    power: 81
+    power: 54
     speed: 18
     stun: 12
 semblance:
@@ -37,7 +37,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 131
+  power: 88
 variants:
 - id: kali-belladonna/summer
   name: Kali Belladonna Summer Edition

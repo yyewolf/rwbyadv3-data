@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: revenge
     name: Revenge
-    power: 89
+    power: 75
     speed: 25
     stun: 32
     cooldown: 2
   - id: hatred
     name: Hatred
-    power: 100
+    power: 85
     speed: 21
     stun: 15
     cooldown: 3
   - id: salem_s_tears
     name: Salem's tears
-    power: 72
+    power: 61
     speed: 29
     stun: 40
   - id: heartache
     name: Heartache
-    power: 92
+    power: 78
     speed: 18
     stun: 27
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 109
+  power: 93

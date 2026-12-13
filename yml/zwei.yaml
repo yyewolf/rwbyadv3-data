@@ -13,26 +13,26 @@ base_stats:
 attacks:
   - id: pat_pat
     name: Pat pat
-    power: 60
+    power: 56
     speed: 32
     stun: 20
-    heal: 45
+    heal: 5
     cooldown: 2
   - id: cute_pose
     name: Cute pose
-    power: 53
+    power: 50
     speed: 54
     stun: 65
     cooldown: 2
   - id: distant_woofing
     name: Distant woofing
-    power: 72
+    power: 67
     speed: 31
     stun: 5
     cooldown: 3
   - id: munch_munch
     name: Munch munch
-    power: 53
+    power: 50
     speed: 16
     stun: 12
 # TODO(script): v2 sets the dodge chance to 81 for 1 turn(s)

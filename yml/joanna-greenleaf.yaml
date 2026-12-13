@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: last_rites
     name: Last Rites
-    power: 130
+    power: 90
     speed: 45
     stun: 20
     cooldown: 3
   - id: harrier
     name: Harrier
-    power: 88
+    power: 61
     speed: 11
     stun: 20
     cooldown: 2
   - id: whispering_blow
     name: Whispering Blow
-    power: 65
+    power: 45
     speed: 13
     stun: 12
   - id: lacerating_shot
     name: Lacerating Shot
-    power: 77
+    power: 53
     speed: 15
     stun: 20
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 144
+  power: 99

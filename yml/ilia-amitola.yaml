@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: spinning_blade
     name: Spinning Blade
-    power: 69
+    power: 58
     speed: 26
     stun: 23
   - id: lightning_whip
     name: Lightning Whip
-    power: 81
+    power: 67
     speed: 14
     stun: 44
     cooldown: 2
   - id: strike
     name: Strike!
-    power: 73
+    power: 61
     speed: 22
     stun: 28
     cooldown: 2
   - id: thunder_bullets
     name: Thunder Bullets
-    power: 83
+    power: 69
     speed: 21
     stun: 16
     cooldown: 2
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 98
+  power: 82
 variants:
 - id: ilia-amitola/cny
   name: Ilia Amitola Chinese New Year Edition

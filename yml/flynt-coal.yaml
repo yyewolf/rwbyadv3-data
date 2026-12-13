@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: sound_waves
     name: Sound Waves
-    power: 86
+    power: 58
     speed: 63
     stun: 45
     cooldown: 2
   - id: clones
     name: Clones
-    power: 124
+    power: 83
     speed: 0
     stun: 30
     cooldown: 3
   - id: sound_blast
     name: Sound Blast
-    power: 98
+    power: 66
     speed: 12
     stun: 22
     cooldown: 2
   - id: fire_wave
     name: Fire wave
-    power: 67
+    power: 45
     speed: 14
     stun: 34
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 148
+  power: 99

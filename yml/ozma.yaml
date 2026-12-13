@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: hope
     name: Hope
-    power: 113
+    power: 85
     speed: 26
     stun: 22
     cooldown: 3
   - id: aphrodite
     name: Aphrodite
-    power: 104
+    power: 78
     speed: 24
     stun: 18
     cooldown: 2
   - id: goodbye
     name: Goodbye.
-    power: 100
+    power: 75
     speed: 21
     stun: 24
     cooldown: 2
   - id: staff_smash
     name: Staff Smash
-    power: 85
+    power: 64
     speed: 28
     stun: 35
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 123
+  power: 93

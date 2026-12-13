@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: staff_hit
     name: Staff Hit
-    power: 112
+    power: 93
     speed: 42
     stun: 20
     cooldown: 2
   - id: bayonet
     name: Bayonet
-    power: 77
+    power: 64
     speed: 23
     stun: 20
     cooldown: 2
   - id: swift_strike
     name: Swift Strike
-    power: 67
+    power: 56
     speed: 30
     stun: 13
     cooldown: 2
   - id: frenzy
     name: Frenzy
-    power: 42
+    power: 35
     speed: 12
     stun: 24
 semblance:
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 98
+  power: 82
 variants:
 - id: fiona-thyme/summer
   name: Fiona Thyme Summer Edition

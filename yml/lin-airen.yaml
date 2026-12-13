@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: dancing_breeze
     name: Dancing breeze
-    power: 73
+    power: 61
     speed: 29
     stun: 25
     cooldown: 2
   - id: swirling_webs
     name: Swirling webs
-    power: 81
+    power: 67
     speed: 24
     stun: 18
     cooldown: 2
   - id: fiery_revenge
     name: Fiery revenge
-    power: 96
+    power: 80
     speed: 18
     stun: 19
     cooldown: 3
   - id: show_time
     name: Show time
-    power: 52
+    power: 43
     speed: 28
     stun: 31
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 112
+  power: 93

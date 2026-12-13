@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: dolon_cane
     name: Dolon Cane
-    power: 96
+    power: 85
     speed: 23
     stun: 26
     cooldown: 3
   - id: extended_hush
     name: Extended Hush
-    power: 49
+    power: 43
     speed: 32
     stun: 24
   - id: guess_who
     name: Guess who?
-    power: 67
+    power: 59
     speed: 21
     stun: 21
     cooldown: 2
   - id: heavy_kick
     name: Heavy Kick
-    power: 78
+    power: 69
     speed: 19
     stun: 38
     cooldown: 2
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 105
+  power: 93
 variants:
 - id: neopolitan/cny
   name: Neopolitan Chinese New Year Edition

@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: mini_gun
     name: Mini-Gun
-    power: 80
+    power: 77
     speed: 22
     cooldown: 2
   - id: suitcase_slap
     name: Suitcase slap
-    power: 58
+    power: 56
     speed: 45
     stun: 54
     cooldown: 2
   - id: aura_crush
     name: Aura crush
-    power: 70
+    power: 67
     speed: 34
     stun: 18
     cooldown: 3
   - id: jaw_slash
     name: Jaw Slash
-    power: 57
+    power: 54
     speed: 45
     stun: 10
 # TODO(script): v2 multiplies the damage stat by 1.2 for 2 turn(s)

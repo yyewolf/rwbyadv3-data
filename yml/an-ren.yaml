@@ -13,23 +13,23 @@ base_stats:
 attacks:
   - id: lotus_attack
     name: Lotus Attack
-    power: 85
+    power: 54
     speed: 54
     cooldown: 2
   - id: blossom_spirit
     name: Blossom Spirit
-    power: 133
+    power: 85
     speed: 13
     stun: 40
     cooldown: 3
   - id: bamboo_hit
     name: Bamboo hit
-    power: 103
+    power: 66
     speed: 32
     cooldown: 2
   - id: retaliate
     name: Retaliate
-    power: 85
+    power: 54
     speed: 18
     stun: 12
 semblance:
@@ -37,7 +37,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 138
+  power: 88
 variants:
 - id: an-ren/summer
   name: An Ren Summer Edition

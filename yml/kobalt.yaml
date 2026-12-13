@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: blue_kick
     name: Blue Kick
-    power: 72
+    power: 61
     speed: 22
     stun: 44
     cooldown: 2
   - id: punch
     name: Punch!
-    power: 98
+    power: 83
     speed: 12
     stun: 26
     cooldown: 3
   - id: blitz
     name: Blitz
-    power: 81
+    power: 69
     speed: 15
     stun: 12
     cooldown: 2
   - id: reap
     name: Reap
-    power: 51
+    power: 43
     speed: 12
     stun: 33
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 104
+  power: 88

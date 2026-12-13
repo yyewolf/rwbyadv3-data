@@ -13,22 +13,22 @@ base_stats:
 attacks:
   - id: blunderbuss_shot
     name: Blunderbuss Shot
-    power: 117
+    power: 77
     speed: 15
     stun: 24
   - id: furious_axe
     name: Furious Axe
-    power: 105
+    power: 69
     speed: 24
     stun: 18
   - id: nice_shot
     name: Nice Shot!
-    power: 112
+    power: 74
     speed: 18
     stun: 15
   - id: undertow
     name: Undertow
-    power: 98
+    power: 64
     speed: 26
     stun: 28
 semblance:
@@ -36,4 +36,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 141
+  power: 93

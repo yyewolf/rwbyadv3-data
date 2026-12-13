@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: fire_dust
     name: Fire Dust
-    power: 104
+    power: 83
     speed: 15
     stun: 20
     cooldown: 3
   - id: sand_arch
     name: Sand Arch
-    power: 62
+    power: 50
     speed: 28
     stun: 12
     cooldown: 2
   - id: fire_sweep
     name: Fire Sweep
-    power: 66
+    power: 53
     speed: 20
     stun: 15
     cooldown: 2
   - id: blinding_dust
     name: Blinding Dust
-    power: 56
+    power: 45
     speed: 38
     stun: 35
 semblance:
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 110
+  power: 88
 variants:
 - id: octavia-ember/summer
   name: Octavia Ember Summer Edition

@@ -13,23 +13,23 @@ base_stats:
 attacks:
   - id: telekinesis
     name: Telekinesis!
-    power: 106
+    power: 85
     speed: 18
     stun: 21
     cooldown: 3
   - id: weather_manipulation
     name: Weather Manipulation
-    power: 86
+    power: 69
     speed: 26
     stun: 25
   - id: domination
     name: Domination
-    power: 92
+    power: 74
     speed: 24
     stun: 22
   - id: levitate
     name: Levitate
-    power: 76
+    power: 61
     speed: 25
     stun: 36
 semblance:
@@ -37,7 +37,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 116
+  power: 93
 variants:
 - id: glynda-goodwitch/summer
   name: Glynda Goodwitch Summer Edition

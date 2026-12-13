@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: knuckle_down
     name: Knuckle Down
-    power: 116
+    power: 83
     speed: 18
     stun: 28
     cooldown: 3
   - id: charge
     name: Charge
-    power: 76
+    power: 54
     speed: 28
     stun: 29
   - id: smash
     name: Smash !
-    power: 93
+    power: 67
     speed: 0
     stun: 17
     cooldown: 2
   - id: high_kick
     name: High Kick
-    power: 107
+    power: 77
     speed: 21
     stun: 17
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 129
+  power: 93

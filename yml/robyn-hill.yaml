@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: crossbow_bolts
     name: Crossbow Bolts
-    power: 110
+    power: 88
     speed: 38
     stun: 21
     cooldown: 3
   - id: vault
     name: Vault
-    power: 72
+    power: 58
     speed: 19
     stun: 39
     cooldown: 2
   - id: eye_of_fools
     name: Eye of Fools
-    power: 56
+    power: 45
     speed: 23
     stun: 24
   - id: blinding_assault
     name: Blinding Assault
-    power: 66
+    power: 53
     speed: 15
     stun: 28
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 108
+  power: 86

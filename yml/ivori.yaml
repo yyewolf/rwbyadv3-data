@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: kick
     name: Kick
-    power: 95
+    power: 66
     speed: 11
     stun: 62
     cooldown: 3
   - id: double_whip
     name: Double whip
-    power: 123
+    power: 85
     speed: 21
     stun: 20
     cooldown: 2
   - id: replica_slash
     name: Replica Slash
-    power: 74
+    power: 51
     speed: 31
     stun: 20
     cooldown: 2
   - id: fierce_slap
     name: Fierce Slap
-    power: 65
+    power: 45
     speed: 42
     stun: 11
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 128
+  power: 88

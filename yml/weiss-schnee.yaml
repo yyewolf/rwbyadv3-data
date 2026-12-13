@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: rush_in
     name: Rush-in
-    power: 96
+    power: 77
     speed: 32
     stun: 20
     cooldown: 2
   - id: parade
     name: Parade
-    power: 74
+    power: 59
     speed: 54
     stun: 48
     cooldown: 2
   - id: pure_strike
     name: Pure Strike
-    power: 104
+    power: 83
     speed: 28
     stun: 31
     cooldown: 3
   - id: steelfang_slash
     name: Steelfang Slash
-    power: 62
+    power: 50
     speed: 12
     stun: 28
 semblance:
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 122
+  power: 98
 variants:
 - id: weiss-schnee/cny
   name: Weiss Schnee Chinese New Year Edition

@@ -15,22 +15,22 @@ attacks:
     name: Patch up
     power: 0
     speed: 80
-    heal: 210
+    heal: 42
   - id: crippling_slash
     name: Crippling Slash
-    power: 150
+    power: 77
     speed: 0
     stun: 23
     cooldown: 2
   - id: rive
     name: Rive
-    power: 150
+    power: 51
     speed: 0
     stun: 12
     cooldown: 2
   - id: riposte
     name: Riposte
-    power: 150
+    power: 56
     speed: 0
     stun: 23
     cooldown: 2
@@ -39,8 +39,8 @@ semblance:
   desc: Deals more damage than a normal ability and heals you this turn.
   aura_cost: 60
   speed: 10
-  power: 150
-  heal: 70
+  power: 80
+  heal: 14
 variants:
 - id: jaune-arc/halloween
   name: Jaune Arc Halloween Edition

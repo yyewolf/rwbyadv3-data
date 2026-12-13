@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: frenzy_strikes
     name: Frenzy Strikes
-    power: 74
+    power: 69
     speed: 54
     stun: 8
     cooldown: 2
   - id: whirling_shot
     name: Whirling Shot
-    power: 72
+    power: 67
     speed: 35
     stun: 12
   - id: blocking_force
     name: Blocking Force
-    power: 78
+    power: 72
     speed: 22
     stun: 42
     cooldown: 2
   - id: headshot
     name: Headshot
-    power: 84
+    power: 78
     speed: 31
     stun: 12
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 100
+  power: 93

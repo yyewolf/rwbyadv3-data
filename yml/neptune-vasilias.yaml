@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: trident_mode
     name: Trident Mode
-    power: 116
+    power: 83
     speed: 20
     stun: 25
     cooldown: 3
   - id: guandao_mode
     name: Guandao Mode
-    power: 76
+    power: 54
     speed: 15
     stun: 20
     cooldown: 2
   - id: rifle_mode
     name: Rifle Mode
-    power: 67
+    power: 48
     speed: 25
     stun: 25
     cooldown: 2
   - id: compact_mode
     name: Compact Mode
-    power: 58
+    power: 42
     speed: 10
     stun: 10
 semblance:
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 122
+  power: 88
 variants:
 - id: neptune-vasilias/halloween
   name: Neptune Vasilias Halloween Edition

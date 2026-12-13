@@ -13,22 +13,22 @@ base_stats:
 attacks:
   - id: slap
     name: Slap!
-    power: 92
+    power: 77
     speed: 19
     stun: 18
   - id: want_a_drink
     name: Want a drink?
-    power: 81
+    power: 67
     speed: 21
     stun: 26
   - id: kick
     name: Kick
-    power: 87
+    power: 72
     speed: 25
     stun: 24
   - id: owo
     name: OwO
-    power: 75
+    power: 62
     speed: 29
     stun: 31
 semblance:
@@ -36,4 +36,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 112
+  power: 93

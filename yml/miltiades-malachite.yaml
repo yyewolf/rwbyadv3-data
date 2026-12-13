@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: quick_slash
     name: Quick Slash
-    power: 116
+    power: 83
     speed: 50
     stun: 11
     cooldown: 3
   - id: claw_dash
     name: Claw Dash
-    power: 84
+    power: 61
     speed: 0
     stun: 32
   - id: claw_trap
     name: Claw Trap
-    power: 47
+    power: 34
     speed: 0
     stun: 54
     cooldown: 2
   - id: feral_nova
     name: Feral Nova
-    power: 78
+    power: 56
     speed: 0
     stun: 44
     cooldown: 2
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 129
+  power: 93
 variants:
 - id: miltiades-malachite/summer
   name: Miltiades Malachite Summer Edition

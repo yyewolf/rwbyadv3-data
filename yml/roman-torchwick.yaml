@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: flare_gun
     name: Flare Gun
-    power: 108
+    power: 85
     speed: 29
     stun: 24
     cooldown: 3
   - id: sword_cane
     name: Sword Cane
-    power: 69
+    power: 54
     speed: 18
     stun: 23
     cooldown: 2
   - id: come_here
     name: Come here!
-    power: 43
+    power: 34
     speed: 22
     stun: 42
   - id: guess_who
     name: Guess who?
-    power: 90
+    power: 70
     speed: 31
     stun: 12
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 118
+  power: 93

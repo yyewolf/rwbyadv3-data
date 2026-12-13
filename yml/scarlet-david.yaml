@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: grapple_hook
     name: Grapple Hook
-    power: 57
+    power: 40
     speed: 14
     stun: 31
   - id: darling
     name: Darling!
-    power: 127
+    power: 90
     speed: 21
     stun: 17
     cooldown: 2
   - id: fencing
     name: Fencing
-    power: 77
+    power: 54
     speed: 31
     stun: 23
     cooldown: 2
   - id: cutlass
     name: Cutlass
-    power: 107
+    power: 75
     speed: 12
     stun: 36
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 125
+  power: 88

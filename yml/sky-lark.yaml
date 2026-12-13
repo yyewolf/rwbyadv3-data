@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: gun_shot
     name: Gun shot
-    power: 71
+    power: 59
     speed: 32
     stun: 11
     cooldown: 2
   - id: slow_slash
     name: Slow slash
-    power: 85
+    power: 70
     speed: 12
     stun: 31
     cooldown: 2
   - id: crippling_strike
     name: Crippling Strike
-    power: 65
+    power: 54
     speed: 21
     stun: 22
     cooldown: 2
   - id: guillotine
     name: Guillotine
-    power: 54
+    power: 45
     speed: 24
     stun: 41
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 92
+  power: 77

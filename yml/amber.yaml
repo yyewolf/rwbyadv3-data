@@ -13,23 +13,23 @@ base_stats:
 attacks:
   - id: falling_leaves
     name: Falling Leaves
-    power: 100
+    power: 86
     speed: 15
     stun: 18
     cooldown: 3
   - id: reverse_shield
     name: Reverse shield 
-    power: 70
+    power: 61
     speed: 28
     stun: 27
   - id: brown_fire
     name: Brown Fire
-    power: 89
+    power: 77
     speed: 14
     stun: 21
   - id: blasts_of_wind
     name: Blasts of Wind
-    power: 81
+    power: 70
     speed: 17
     stun: 35
 semblance:
@@ -37,7 +37,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 107
+  power: 93
 variants:
 - id: amber/summer
   name: Amber Summer Edition

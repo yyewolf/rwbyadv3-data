@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: chronobreak
     name: Chronobreak
-    power: 102
+    power: 90
     speed: 12
     stun: 27
     cooldown: 3
   - id: timewinder
     name: Timewinder
-    power: 53
+    power: 46
     speed: 38
     stun: 32
   - id: whirling_death
     name: Whirling Death
-    power: 73
+    power: 64
     speed: 21
     stun: 24
     cooldown: 2
   - id: rewind
     name: Rewind
-    power: 87
+    power: 77
     speed: 29
     stun: 12
     cooldown: 2

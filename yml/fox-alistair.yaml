@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: flash_slash
     name: Flash Slash
-    power: 57
+    power: 54
     speed: 42
     stun: 12
     cooldown: 2
   - id: axe_kick
     name: Axe Kick
-    power: 90
+    power: 86
     speed: 13
     stun: 34
     cooldown: 3
   - id: cross
     name: Cross
-    power: 63
+    power: 61
     speed: 21
     stun: 21
     cooldown: 2
   - id: jab
     name: Jab
-    power: 42
+    power: 40
     speed: 23
     stun: 12
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 92
+  power: 88

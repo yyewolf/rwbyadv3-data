@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: mini_gun
     name: Mini-Gun
-    power: 102
+    power: 83
     speed: 32
     stun: 17
     cooldown: 3
   - id: scythe_slash
     name: Scythe Slash
-    power: 82
+    power: 67
     speed: 21
     stun: 23
     cooldown: 2
   - id: wink_wink
     name: Wink Wink
-    power: 51
+    power: 42
     speed: 19
     stun: 35
   - id: stomp
     name: Stomp!
-    power: 71
+    power: 58
     speed: 21
     stun: 29
     cooldown: 2

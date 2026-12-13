@@ -13,23 +13,23 @@ base_stats:
 attacks:
   - id: cobweb
     name: Cobweb
-    power: 92
+    power: 70
     speed: 21
     stun: 25
   - id: venomous_bite
     name: Venomous Bite
-    power: 108
+    power: 83
     speed: 18
     stun: 17
     cooldown: 3
   - id: cocoon
     name: Cocoon
-    power: 96
+    power: 74
     speed: 20
     stun: 31
   - id: it_s_a_trap
     name: It's a trap!
-    power: 75
+    power: 58
     speed: 29
     stun: 28
 semblance:
@@ -37,7 +37,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 121
+  power: 93
 variants:
 - id: trifa/summer
   name: Trifa Summer Edition

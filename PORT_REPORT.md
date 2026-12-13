@@ -3,116 +3,10 @@
 Ported the v2 roster onto 91 imported cards: attacks, aura and semblances now come from `RWBY-Adventuresv2/characters/*.go`.
 3 hand-written cards (adam, nora, ruby) keep their scripts.
 
-## Removed wiki-only cards (107)
+## Removed wiki-only cards (0)
 Base stats were all zero and no v2 file exists; the YAML and img/ directories are gone.
 
-- abigail-pyre
-- alyx
-- ambrosius
-- amoncio-glass
-- argento-pocoron
-- arrastra-skye
-- asher-mora
-- august-caspian
-- bertilak-celadon
-- bianca-prisma
-- big-nicholas
-- blacksmith
-- bram-thornmane
-- butterfly
-- camilla
-- card
-- carmel-vanille
-- carmine-esclados
-- caroline-cordovin
-- curious-cat
-- dark-jade
-- dee
-- deery
-- dudley
-- edward-caspian
-- fall
-- fenix-atar
-- fenix-nemean
-- forest
-- fort-lee
-- fria
-- ghira-belladonna
-- gillian-asturias
-- god-of-darkness
-- god-of-light
-- hanlon-fifestone
-- henry-marigold
-- ivory
-- ivy-thickety
-- jabberwalker
-- jacques
-- jacques-schnee
-- jaune
-- jax-asturias
-- jimmy-vanille
-- jinn
-- jinxy-peddler
-- johann-betula
-- junior-xiong
-- juniper
-- khaki
-- klein-sieben
-- lemon
-- leonardo-lionheart
-- lewis
-- li-ren
-- lisa-lavender
-- little-weiss
-- marton
-- mata
-- merlot
-- miltia-malachite
-- mina-lavender
-- negative-blake
-- negative-weiss
-- nicholas-schnee
-- nubuck-guards
-- olive-gashley
-- olive-harper
-- oscar-pine
-- ozpin
-- perry
-- pietro-polendina
-- pink
-- plum-greenwood
-- pyke-rite
-- pyrrha
-- red-prince
-- ren
-- rhodes
-- roane-ashwood
-- rosa-schwein
-- ruda-tilleroot
-- saber-rodentia
-- salem
-- shay-d-mann
-- shion-zaiden
-- sil
-- sion-greymoon
-- slate
-- sleet
-- somewhat
-- spring
-- summer
-- the-hound
-- theodore
-- trish-rust
-- tukson
-- umber-gorgoneion
-- unknown
-- vermillion-raddock
-- vernal
-- whitley
-- willow-schnee
-- winter
-- xanthe-rumpole
-- yuma
+- none
 
 ## Cards with TODO(script) semblances (11)
 The v2 Main does more than set constants; the YAML carries the closest constant version.
@@ -178,26 +72,46 @@ Hand-written cards (ruby, nora, adam) own these names; the imported adam-taurus 
 - Adam Taurus
 - Nora Valkyrie
 - Ruby Rose
+
 ## Balance outliers (duelsim matrix, greedy, -n 50, 184 cards)
 Average win rate across the matrix is above 80% or below 20%; listed for the owner to balance, not auto-tuned.
 
-### Above 80% (8)
-- sunset-phoe: 99.8%
-- yatsuhashi-daichi: 98.7%
-- peter-port: 89.9%
-- mercury-black: 89.1%
-- hazel-rainart: 87.4%
-- elm-ederne: 86.8%
-- ozma: 86.2%
-- james-ironwood: 84.1%
+### Above 80% (24)
+- nora: 93.8%
+- sunset-phoe: 92.2%
+- neopolitan: 90.4%
+- neopolitan/cny: 90.4%
+- neopolitan/easter: 90.4%
+- neopolitan/halloween-v2: 90.4%
+- neopolitan/summer: 90.4%
+- neopolitan/xmas: 90.4%
+- adam: 88.2%
+- ozma: 87.0%
+- tyrian-callows: 85.2%
+- yatsuhashi-daichi: 84.4%
+- penny-polendina: 84.3%
+- penny-polendina/cny: 84.3%
+- penny-polendina/easter: 84.3%
+- penny-polendina/halloween: 84.3%
+- penny-polendina/halloween-v2: 84.3%
+- penny-polendina/summer: 84.3%
+- penny-polendina/xmas: 84.3%
+- arthur-watts: 84.2%
+- ruby: 80.9%
+- ruby/summer: 80.9%
+- peter-port: 80.6%
+- james-ironwood: 80.5%
 
-### Below 20% (9)
-- jaune-arc: 1.6%
-- jaune-arc/halloween: 1.6%
-- jaune-arc/summer: 1.6%
-- octavia-ember: 16.3%
-- octavia-ember/summer: 16.3%
-- fox-alistair: 16.9%
-- bolva-wolfmoth: 17.5%
-- nebula-violette: 19.7%
-- nebula-violette/summer: 19.7%
+### Below 20% (12)
+- sage-ayana: 3.1%
+- jaune-arc: 5.7%
+- jaune-arc/halloween: 5.7%
+- jaune-arc/summer: 5.7%
+- octavia-ember: 12.4%
+- octavia-ember/summer: 12.4%
+- nebula-violette: 15.1%
+- nebula-violette/summer: 15.1%
+- neptune-vasilias: 15.7%
+- neptune-vasilias/halloween: 15.7%
+- may-zedong: 16.5%
+- scarlet-david: 18.5%

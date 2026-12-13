@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: fast_knuckles
     name: Fast Knuckles
-    power: 108
+    power: 83
     speed: 11
     stun: 23
     cooldown: 3
   - id: electric_speed
     name: Electric Speed
-    power: 75
+    power: 58
     speed: 34
     stun: 32
     cooldown: 2
   - id: wombo_combo
     name: Wombo Combo
-    power: 85
+    power: 66
     speed: 56
     stun: 21
     cooldown: 2
   - id: crab_fists
     name: Crab Fists
-    power: 75
+    power: 58
     speed: 34
     stun: 32
 # TODO(script): v2 sets the dodge chance to 62 for 1 turn(s)

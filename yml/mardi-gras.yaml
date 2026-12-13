@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: strike
     name: Strike
-    power: 116
+    power: 83
     speed: 15
     stun: 18
     cooldown: 3
   - id: roguish_guile
     name: Roguish Guile
-    power: 80
+    power: 58
     speed: 19
     stun: 29
   - id: dust_blast
     name: Dust Blast
-    power: 98
+    power: 70
     speed: 21
     stun: 16
     cooldown: 2
   - id: party_starter
     name: Party Starter
-    power: 102
+    power: 74
     speed: 14
     stun: 18
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 129
+  power: 93

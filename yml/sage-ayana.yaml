@@ -13,7 +13,7 @@ base_stats:
 attacks:
   - id: shock_burst
     name: Shock burst
-    power: 140
+    power: 67
     speed: 21
     stun: 32
     cooldown: 2
@@ -21,16 +21,16 @@ attacks:
     name: Heal up!
     power: 0
     speed: 54
-    heal: 200
+    heal: 40
   - id: spinning_slash
     name: Spinning Slash
-    power: 103
+    power: 50
     speed: 19
     stun: 26
     cooldown: 2
   - id: dash_in
     name: Dash in
-    power: 127
+    power: 61
     speed: 32
     stun: 31
     cooldown: 2
@@ -39,5 +39,5 @@ semblance:
   desc: Deals more damage than a normal ability and heals you a little.
   aura_cost: 60
   speed: 10
-  power: 150
-  heal: 60
+  power: 88
+  heal: 12

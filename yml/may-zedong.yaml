@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: snipe_shot
     name: Snipe SHot
-    power: 76
+    power: 51
     speed: 35
     stun: 11
     cooldown: 2
   - id: slow_aim
     name: Slow Aim
-    power: 126
+    power: 85
     speed: 5
     stun: 44
     cooldown: 3
   - id: hilt_slap
     name: Hilt slap
-    power: 90
+    power: 61
     speed: 18
     stun: 23
     cooldown: 2
   - id: slow_aim_2
     name: Slow Aim
-    power: 76
+    power: 51
     speed: 14
     stun: 11
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 138
+  power: 93

@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: dual_revolvers
     name: Dual Revolvers
-    power: 96
+    power: 77
     speed: 32
     stun: 25
     cooldown: 2
   - id: bludgeon
     name: Bludgeon
-    power: 58
+    power: 46
     speed: 28
     stun: 31
   - id: fiery_blasts
     name: Fiery Blasts
-    power: 74
+    power: 59
     speed: 23
     stun: 22
     cooldown: 2
   - id: get_frozen
     name: Get Frozen!
-    power: 64
+    power: 51
     speed: 17
     stun: 31
     cooldown: 2
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 108
+  power: 86
 variants:
 - id: reese-chloris/summer
   name: Reese Chloris Summer Edition

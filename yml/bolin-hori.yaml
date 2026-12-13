@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: staff_hit
     name: Staff Hit
-    power: 102
+    power: 77
     speed: 20
     stun: 42
     cooldown: 2
   - id: curved_blades
     name: Curved Blades
-    power: 64
+    power: 48
     speed: 0
     stun: 30
     cooldown: 2
   - id: rock_spear
     name: Rock Spear
-    power: 74
+    power: 56
     speed: 30
     stun: 13
     cooldown: 2
   - id: fang_wave
     name: Fang Wave
-    power: 47
+    power: 35
     speed: 0
     stun: 24
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 104
+  power: 78

@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: quick_slash
     name: Quick Slash
-    power: 100
+    power: 72
     speed: 12
     stun: 11
     cooldown: 2
   - id: slice_him_up
     name: Slice him up !
-    power: 98
+    power: 70
     speed: 20
     stun: 35
     cooldown: 2
   - id: electric_shock
     name: Electric Shock
-    power: 78
+    power: 56
     speed: 30
     stun: 20
     cooldown: 2
   - id: u_can_t_run_out
     name: U can't run out
-    power: 56
+    power: 40
     speed: 10
     stun: 40
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 129
+  power: 93

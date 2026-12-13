@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: wind_tornado
     name: Wind Tornado
-    power: 81
+    power: 61
     speed: 24
     stun: 31
   - id: double_daggers
     name: Double daggers!
-    power: 91
+    power: 69
     speed: 14
     stun: 24
     cooldown: 2
   - id: fire_cyclone
     name: Fire Cyclone
-    power: 83
+    power: 62
     speed: 22
     stun: 28
     cooldown: 2
   - id: stab
     name: Stab
-    power: 85
+    power: 64
     speed: 19
     stun: 16
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 102
+  power: 77

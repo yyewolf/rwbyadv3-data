@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: persistent_look
     name: Persistent Look
-    power: 79
+    power: 61
     speed: 28
     stun: 28
   - id: vault_breaker
     name: Vault Breaker
-    power: 92
+    power: 70
     speed: 16
     stun: 34
     cooldown: 2
   - id: smash
     name: Smash
-    power: 83
+    power: 64
     speed: 22
     stun: 42
     cooldown: 2
   - id: chic_kick
     name: Chic Kick
-    power: 90
+    power: 69
     speed: 21
     stun: 16
     cooldown: 2
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 110
+  power: 85
 variants:
 - id: ciel-soleil/easter
   name: Ciel Soleil Easter Edition

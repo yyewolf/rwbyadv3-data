@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: rockets
     name: Rockets
-    power: 105
+    power: 64
     speed: 20
     stun: 30
     cooldown: 2
   - id: hammer_knock
     name: Hammer Knock
-    power: 139
+    power: 85
     speed: 10
     stun: 35
     cooldown: 3
   - id: hard_pound
     name: Hard Pound
-    power: 111
+    power: 67
     speed: 4
     stun: 33
     cooldown: 2
   - id: chop_chop
     name: Chop chop
-    power: 66
+    power: 40
     speed: 12
     stun: 54
 # TODO(script): v2 doubles the armor stat for 1 turn(s)

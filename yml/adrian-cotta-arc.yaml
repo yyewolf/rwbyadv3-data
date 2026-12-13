@@ -13,22 +13,22 @@ base_stats:
 attacks:
   - id: nom
     name: Nom
-    power: 89
+    power: 77
     speed: 22
     stun: 19
   - id: yum
     name: Yum
-    power: 85
+    power: 74
     speed: 22
     stun: 18
   - id: bah
     name: Bah
-    power: 78
+    power: 67
     speed: 21
     stun: 25
   - id: boohoo
     name: Boohoo
-    power: 70
+    power: 61
     speed: 21
     stun: 26
 semblance:
@@ -36,4 +36,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 107
+  power: 93

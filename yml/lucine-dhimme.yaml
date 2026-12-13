@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: slash
     name: Slash
-    power: 96
+    power: 74
     speed: 18
     stun: 16
     cooldown: 2
   - id: dash
     name: Dash
-    power: 85
+    power: 66
     speed: 21
     stun: 29
   - id: don_t_crash
     name: Don't crash
-    power: 100
+    power: 77
     speed: 23
     stun: 12
     cooldown: 2
   - id: lash
     name: Lash
-    power: 92
+    power: 70
     speed: 14
     stun: 18
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 121
+  power: 93

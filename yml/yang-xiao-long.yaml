@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: skull_cracker
     name: Skull cracker
-    power: 88
+    power: 56
     speed: 12
     stun: 42
     cooldown: 2
   - id: upper_cut
     name: Upper cut
-    power: 110
+    power: 70
     speed: 38
     stun: 12
     cooldown: 2
   - id: i_m_on_fire
     name: "I'm on fire ! 🔥"
-    power: 80
+    power: 51
     speed: 33
     stun: 24
   - id: low_punch
     name: Low punch
-    power: 98
+    power: 62
     speed: 54
     stun: 12
     cooldown: 2

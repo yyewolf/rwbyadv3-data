@@ -13,32 +13,32 @@ base_stats:
 attacks:
   - id: gravity_propel
     name: Gravity Propel
-    power: 67
+    power: 54
     speed: 9
     stun: 31
-    heal: 150
+    heal: 30
   - id: fire_punch
     name: Fire Punch
-    power: 92
+    power: 75
     speed: 16
     stun: 22
     cooldown: 2
   - id: lily_smash
     name: Lily Smash
-    power: 102
+    power: 83
     speed: 11
     stun: 21
     cooldown: 3
   - id: healing_fire
     name: Healing Fire
-    power: 88
+    power: 72
     speed: 25
     stun: 27
-    heal: 300
+    heal: 60
     cooldown: 2
 semblance:
   name: Sunset's Semblance
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 114
+  power: 93

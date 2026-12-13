@@ -13,23 +13,23 @@ base_stats:
 attacks:
   - id: double_shot
     name: Double Shot
-    power: 104
+    power: 75
     speed: 19
     stun: 26
   - id: shadow_bullet
     name: Shadow Bullet
-    power: 89
+    power: 64
     speed: 24
     stun: 28
   - id: iron_arm_hit
     name: Iron Arm Hit
-    power: 113
+    power: 82
     speed: 21
     stun: 18
     cooldown: 3
   - id: light_bullet
     name: Light Bullet
-    power: 89
+    power: 64
     speed: 24
     stun: 28
 semblance:
@@ -37,4 +37,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 129
+  power: 93

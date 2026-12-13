@@ -13,22 +13,22 @@ base_stats:
 attacks:
   - id: sunlight
     name: Sunlight
-    power: 85
+    power: 70
     speed: 21
     stun: 28
   - id: sunrise
     name: Sunrise
-    power: 81
+    power: 67
     speed: 24
     stun: 22
   - id: solar_flare
     name: Solar Flare
-    power: 75
+    power: 62
     speed: 28
     stun: 31
   - id: eclipse
     name: Eclipse
-    power: 90
+    power: 75
     speed: 19
     stun: 12
 semblance:
@@ -36,4 +36,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 112
+  power: 93

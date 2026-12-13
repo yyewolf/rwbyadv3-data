@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: 10_floating_blades
     name: 10 Floating Blades
-    power: 98
+    power: 82
     speed: 37
     stun: 21
     cooldown: 3
   - id: gotcha
     name: Gotcha!
-    power: 81
+    power: 67
     speed: 28
     stun: 18
     cooldown: 2
   - id: puppet_strings
     name: Puppet Strings
-    power: 48
+    power: 40
     speed: 22
     stun: 36
   - id: laser_beams
     name: Laser Beams
-    power: 71
+    power: 59
     speed: 31
     stun: 24
     cooldown: 2
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 106
+  power: 88
 variants:
 - id: penny-polendina/cny
   name: Penny Polendina Chinese New Year Edition

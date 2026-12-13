@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: kusarigama
     name: Kusarigama
-    power: 100
+    power: 86
     speed: 21
     stun: 28
     cooldown: 3
   - id: large_sickles
     name: Large Sickles
-    power: 67
+    power: 58
     speed: 29
     stun: 18
     cooldown: 2
   - id: punch
     name: Punch!
-    power: 44
+    power: 38
     speed: 32
     stun: 31
   - id: bullet_time
     name: Bullet Time
-    power: 81
+    power: 70
     speed: 26
     stun: 24
     cooldown: 2
@@ -39,7 +39,7 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 107
+  power: 93
 variants:
 - id: emerald-sustrai/summer
   name: Emerald Sustrai Summer Edition

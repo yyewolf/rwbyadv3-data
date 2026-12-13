@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: silver_eyes
     name: Silver Eyes
-    power: 104
+    power: 86
     speed: 11
     stun: 31
     cooldown: 3
   - id: purple_bullet
     name: Purple Bullet
-    power: 60
+    power: 50
     speed: 24
     stun: 21
   - id: your_death
     name: Your Death
-    power: 88
+    power: 74
     speed: 21
     stun: 18
     cooldown: 2
   - id: life_staff
     name: Life Staff
-    power: 83
+    power: 69
     speed: 23
     stun: 12
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 112
+  power: 93

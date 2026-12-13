@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: quick_saw_dash
     name: Quick Saw Dash
-    power: 116
+    power: 83
     speed: 31
     stun: 11
     cooldown: 3
   - id: saw_throw
     name: Saw throw
-    power: 91
+    power: 66
     speed: 22
     stun: 25
     cooldown: 2
   - id: ruthless_predator
     name: Ruthless Predator
-    power: 62
+    power: 45
     speed: 31
     stun: 23
   - id: cull_the_meek
     name: Cull the Meek
-    power: 71
+    power: 51
     speed: 22
     stun: 31
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 129
+  power: 93

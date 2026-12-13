@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: leap_strike
     name: Leap Strike
-    power: 98
+    power: 78
     speed: 42
     stun: 33
     cooldown: 2
   - id: counter_strike
     name: Counter Strike
-    power: 72
+    power: 58
     speed: 12
     stun: 20
     cooldown: 2
   - id: lacerating_shot
     name: Lacerating Shot
-    power: 72
+    power: 58
     speed: 11
     stun: 20
     cooldown: 2
   - id: darkness_strike
     name: Darkness Strike
-    power: 56
+    power: 45
     speed: 13
     stun: 23
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 102
+  power: 82

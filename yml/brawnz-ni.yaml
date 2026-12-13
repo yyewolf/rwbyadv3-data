@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: quick_dash
     name: Quick Dash
-    power: 124
+    power: 83
     speed: 50
     stun: 11
     cooldown: 3
   - id: claw_strike
     name: Claw Strike
-    power: 90
+    power: 61
     speed: 0
     stun: 32
   - id: claw_eruption
     name: Claw Eruption
-    power: 50
+    power: 34
     speed: 0
     stun: 54
     cooldown: 2
   - id: leaf_stomp
     name: Leaf Stomp
-    power: 83
+    power: 56
     speed: 0
     stun: 44
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 138
+  power: 93

@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: knuckle_down
     name: Knuckle Down
-    power: 120
+    power: 77
     speed: 12
     stun: 40
     cooldown: 3
   - id: haymaker
     name: Haymaker
-    power: 78
+    power: 50
     speed: 36
     stun: 32
   - id: facebreaker
     name: Facebreaker
-    power: 95
+    power: 61
     speed: 23
     stun: 27
     cooldown: 2
   - id: smash
     name: SMASH
-    power: 108
+    power: 69
     speed: 30
     stun: 10
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 145
+  power: 93

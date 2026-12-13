@@ -13,23 +13,23 @@ base_stats:
 attacks:
   - id: flamethrower
     name: Flamethrower
-    power: 106
+    power: 82
     speed: 12
     stun: 18
     cooldown: 3
   - id: fire_blast
     name: Fire Blast
-    power: 88
+    power: 67
     speed: 28
     stun: 25
   - id: spear_throw
     name: Spear Throw
-    power: 79
+    power: 61
     speed: 14
     stun: 31
   - id: go_zwei_go
     name: Go Zwei Go!
-    power: 96
+    power: 74
     speed: 25
     stun: 24
 semblance:
@@ -37,4 +37,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 121
+  power: 93

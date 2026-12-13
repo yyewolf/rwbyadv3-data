@@ -13,25 +13,25 @@ base_stats:
 attacks:
   - id: headshot
     name: Headshot !
-    power: 100
+    power: 77
     speed: 52
     stun: 12
     cooldown: 3
   - id: quick_slash
     name: Quick Slash
-    power: 73
+    power: 56
     speed: 0
     stun: 32
     cooldown: 2
   - id: crescent_slam
     name: Crescent Slam
-    power: 85
+    power: 66
     speed: 0
     stun: 15
     cooldown: 2
   - id: outburst
     name: Outburst
-    power: 67
+    power: 51
     speed: 12
     stun: 24
 semblance:
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 90
+  power: 69

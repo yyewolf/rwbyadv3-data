@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: repeaters
     name: Repeaters
-    power: 83
+    power: 70
     speed: 25
     stun: 21
   - id: dancing_whips
     name: Dancing Whips
-    power: 91
+    power: 77
     speed: 18
     stun: 12
     cooldown: 2
   - id: summer_assaults
     name: Summer-Assaults
-    power: 89
+    power: 75
     speed: 19
     stun: 22
     cooldown: 2
   - id: elemental_attacks
     name: Elemental Attacks
-    power: 87
+    power: 74
     speed: 16
     stun: 14
     cooldown: 2
@@ -39,4 +39,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 109
+  power: 93

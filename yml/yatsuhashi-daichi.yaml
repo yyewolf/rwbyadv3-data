@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: knock_out
     name: Knock out
-    power: 127
+    power: 61
     speed: 21
     stun: 48
     cooldown: 2
   - id: sword_slash
     name: Sword Slash
-    power: 150
+    power: 86
     speed: 12
     cooldown: 3
   - id: savage_slash
     name: Savage Slash
-    power: 107
+    power: 51
     speed: 14
     stun: 11
     cooldown: 2
   - id: silverwing_slash
     name: Silverwing Slash
-    power: 93
+    power: 45
     speed: 52
     stun: 11
 semblance:
@@ -38,4 +38,4 @@ semblance:
   desc: Deals more damage than a normal ability.
   aura_cost: 60
   speed: 10
-  power: 150
+  power: 93

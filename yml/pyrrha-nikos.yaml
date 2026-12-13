@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: magnetic_slash
     name: Magnetic Slash
-    power: 106
+    power: 82
     speed: 23
     stun: 38
     cooldown: 3
   - id: snipe_hit
     name: Snipe hit
-    power: 75
+    power: 58
     speed: 34
     stun: 32
     cooldown: 2
   - id: xiphos
     name: Xiphos
-    power: 52
+    power: 40
     speed: 23
     stun: 14
   - id: gloden_javelin
     name: Gloden Javelin
-    power: 75
+    power: 58
     speed: 29
     stun: 23
     cooldown: 2

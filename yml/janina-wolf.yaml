@@ -13,24 +13,24 @@ base_stats:
 attacks:
   - id: scythe_trip
     name: Scythe Trip
-    power: 82
+    power: 66
     speed: 26
     stun: 21
     cooldown: 2
   - id: rip_and_tear
     name: Rip and Tear
-    power: 74
+    power: 59
     speed: 14
     stun: 32
   - id: run_n_gun
     name: Run n' Gun
-    power: 90
+    power: 72
     speed: 28
     stun: 18
     cooldown: 2
   - id: die_hard
     name: Die hard
-    power: 80
+    power: 64
     speed: 21
     stun: 28
     cooldown: 2
