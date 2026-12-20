@@ -3,6 +3,8 @@ name: Fox Alistair
 type: character
 team: CFVY
 categories: [Team CFVY]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 144
   aura: 72

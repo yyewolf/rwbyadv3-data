@@ -3,6 +3,8 @@ name: Bolin Hori
 type: character
 team: ABRN
 categories: [Team ABRN]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 175
   aura: 88

@@ -3,6 +3,8 @@ name: Trifa
 type: character
 team: ""
 categories: [White Fang]
+credits:
+  image_author: Zentics
 base_stats:
   health: 160
   aura: 80

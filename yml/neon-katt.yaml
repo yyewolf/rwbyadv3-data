@@ -3,6 +3,8 @@ name: Neon Katt
 type: character
 team: FNKI
 categories: [Team FNKI]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 150
   aura: 75
@@ -55,3 +57,7 @@ variants:
   - id: neon-katt/summer
     name: Neon Katt Summer Edition
     categories: [Team FNKI, Summer]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ

@@ -3,6 +3,8 @@ name: Roy Stallion
 type: character
 team: BRNZ
 categories: [Team BRNZ]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 149
   aura: 75

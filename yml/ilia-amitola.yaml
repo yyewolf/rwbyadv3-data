@@ -3,6 +3,8 @@ name: Ilia Amitola
 type: character
 team: ""
 categories: [White Fang]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 170
   aura: 85
@@ -55,6 +57,14 @@ variants:
   - id: ilia-amitola/cny
     name: Ilia Amitola Chinese New Year Edition
     categories: [White Fang, Chinese New Year]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: ilia-amitola/summer
     name: Ilia Amitola Summer Edition
     categories: [White Fang, Summer]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ

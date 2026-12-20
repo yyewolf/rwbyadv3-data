@@ -3,6 +3,8 @@ name: Mercury Black
 type: character
 team: ""
 categories: [Cinder's Faction]
+credits:
+  image_author: RWBY Amity Arena
 base_stats:
   health: 195
   aura: 98

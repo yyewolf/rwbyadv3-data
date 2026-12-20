@@ -3,6 +3,8 @@ name: Blake Belladonna
 type: character
 team: RWBY
 categories: [Team RWBY]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 150
   aura: 75
@@ -69,9 +71,19 @@ variants:
   - id: blake-belladonna/summer
     name: Blake Belladonna Summer Edition
     categories: [Team RWBY, Summer]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: blake-belladonna/summer-v2
     name: Blake Belladonna Summer V2 Edition
     categories: [Team RWBY, Summer V2]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: blake-belladonna/xmas
     name: Blake Belladonna Christmas Edition
     categories: [Team RWBY, Christmas]
+    credits:
+      image_author: いえすぱ

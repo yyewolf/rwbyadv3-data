@@ -3,6 +3,8 @@ name: Ciel Soleil
 type: character
 team: Penny
 categories: [Team Penny]
+credits:
+  image_author: いえすぱ
 base_stats:
   health: 175
   aura: 88

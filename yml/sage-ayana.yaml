@@ -3,6 +3,8 @@ name: Sage Ayana
 type: character
 team: SSSN
 categories: [Team SSSN]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 143
   aura: 72

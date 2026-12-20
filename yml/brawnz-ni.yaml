@@ -3,6 +3,8 @@ name: Brawnz Ni
 type: character
 team: BRNZ
 categories: [Team BRNZ]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 157
   aura: 79

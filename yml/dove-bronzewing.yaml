@@ -3,6 +3,8 @@ name: Dove Bronzewing
 type: character
 team: CRDL
 categories: [Team CRDL]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 172
   aura: 86

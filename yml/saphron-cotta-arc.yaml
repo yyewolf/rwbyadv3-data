@@ -3,6 +3,8 @@ name: Saphron Cotta-Arc
 type: character
 team: ""
 categories: [Arc]
+credits:
+  image_author: RoosterTeeth Anim.
 base_stats:
   health: 150
   aura: 75

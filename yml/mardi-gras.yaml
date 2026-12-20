@@ -3,6 +3,8 @@ name: Mardi Gras
 type: character
 team: ""
 categories: [OC Contest 2]
+credits:
+  author: '@RKD_ART'
 base_stats:
   health: 175
   aura: 88

@@ -3,6 +3,8 @@ name: Adam Taurus
 type: character
 team: White Fang
 categories: [White Fang]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 170
   aura: 90

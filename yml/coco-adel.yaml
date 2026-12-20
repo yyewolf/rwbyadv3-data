@@ -3,6 +3,8 @@ name: Coco Adel
 type: character
 team: CFVY
 categories: [Team CFVY]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 162
   aura: 81
@@ -55,6 +57,14 @@ variants:
   - id: coco-adel/easter
     name: Coco Adel Easter Edition
     categories: [Team CFVY, Easter]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: coco-adel/summer
     name: Coco Adel Summer Edition
     categories: [Team CFVY, Summer]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ

@@ -3,6 +3,8 @@ name: Gwen Darcy
 type: character
 team: NDGO
 categories: [Team NDGO]
+credits:
+  image_author: kyoukohorimiya
 base_stats:
   health: 140
   aura: 70
@@ -55,3 +57,7 @@ variants:
   - id: gwen-darcy/summer
     name: Gwen Darcy Summer Edition
     categories: [Team NDGO, Summer]
+    credits:
+      image_author: |-
+        kyoukohorimiya
+        いえすぱ

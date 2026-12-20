@@ -3,6 +3,8 @@ name: Cenitaur
 type: grimm
 team: Grimm
 categories: [Grimm, Limited]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 170
   aura: 85

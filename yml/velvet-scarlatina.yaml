@@ -3,6 +3,8 @@ name: Velvet Scarlatina
 type: character
 team: CFVY
 categories: [Team CFVY]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 160
   aura: 80
@@ -57,18 +59,36 @@ variants:
   - id: velvet-scarlatina/cny
     name: Velvet Scarlatina Chinese New Year Edition
     categories: [Team CFVY, Chinese New Year]
+    credits:
+      image_author: いえすぱ
   - id: velvet-scarlatina/easter
     name: Velvet Scarlatina Easter Edition
     categories: [Team CFVY, Easter]
+    credits:
+      image_author: いえすぱ
   - id: velvet-scarlatina/halloween-v2
     name: Velvet Scarlatina Halloween V2 Edition
     categories: [Team CFVY, Halloween V2]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: velvet-scarlatina/summer
     name: Velvet Scarlatina Summer Edition
     categories: [Team CFVY, Summer]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: velvet-scarlatina/summer-v2
     name: Velvet Scarlatina Summer V2 Edition
     categories: [Team CFVY, Summer V2]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: velvet-scarlatina/xmas
     name: Velvet Scarlatina Christmas Edition
     categories: [Team CFVY, Christmas]
+    credits:
+      image_author: いえすぱ

@@ -3,6 +3,8 @@ name: Sunset Phoe
 type: character
 team: ""
 categories: [OC Contest 2]
+credits:
+  author: deboo#9678
 base_stats:
   health: 150
   aura: 75

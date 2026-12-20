@@ -3,6 +3,8 @@ name: Amber
 type: character
 team: ""
 categories: [Maiden]
+credits:
+  image_author: Amino Autumn Garnet
 base_stats:
   health: 155
   aura: 78

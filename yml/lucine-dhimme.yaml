@@ -3,6 +3,8 @@ name: Lucine Dhimme
 type: character
 team: ""
 categories: [OC Contest 2]
+credits:
+  author: Lacinyc#0912
 base_stats:
   health: 160
   aura: 80

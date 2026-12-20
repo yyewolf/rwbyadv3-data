@@ -3,6 +3,8 @@ name: Corsac Albain
 type: character
 team: ""
 categories: [White Fang]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 175
   aura: 88

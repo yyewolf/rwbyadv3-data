@@ -3,6 +3,8 @@ name: Nora Valkyrie
 type: character
 team: JNPR
 categories: [Team JNPR]
+credits:
+  image_author: icons-for-everyone
 base_stats:
   health: 160
   aura: 130

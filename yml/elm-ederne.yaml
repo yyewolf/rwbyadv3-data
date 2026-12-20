@@ -3,6 +3,8 @@ name: Elm Ederne
 type: character
 team: ""
 categories: [Ace Operatives]
+credits:
+  image_author: Jimmiek Rankin
 base_stats:
   health: 180
   aura: 90

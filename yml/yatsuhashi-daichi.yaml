@@ -3,6 +3,8 @@ name: Yatsuhashi Daichi
 type: character
 team: CFVY
 categories: [Team CFVY]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 220
   aura: 110

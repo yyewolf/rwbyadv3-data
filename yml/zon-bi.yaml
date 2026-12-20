@@ -3,6 +3,8 @@ name: Zon Bi
 type: character
 team: ""
 categories: [OC Contest (Team WWZA)]
+credits:
+  author: "• \U0001D649\U0001D64E\U0001D63C\U0001D649\U0001D644\U0001D64F\U0001D654 •#7109"
 base_stats:
   health: 150
   aura: 75

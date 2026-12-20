@@ -3,6 +3,8 @@ name: Cerise Han-Brunswick
 type: character
 team: ""
 categories: [OC Contest 2]
+credits:
+  author: mcmystery#0971
 base_stats:
   health: 150
   aura: 75

@@ -3,6 +3,8 @@ name: Wyvern
 type: grimm
 team: Grimm
 categories: [Grimm, Classic]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 170
   aura: 85

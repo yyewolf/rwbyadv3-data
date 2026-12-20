@@ -3,6 +3,8 @@ name: Whitley Schnee
 type: character
 team: ""
 categories: [Schnee Family]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 150
   aura: 75

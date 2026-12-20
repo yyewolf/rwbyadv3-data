@@ -3,6 +3,8 @@ name: Arslan Altan
 type: character
 team: ABRN
 categories: [Team ABRN]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 175
   aura: 88
@@ -55,3 +57,7 @@ variants:
   - id: arslan-altan/summer
     name: Arslan Altan Summer Edition
     categories: [Team ABRN, Summer]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ

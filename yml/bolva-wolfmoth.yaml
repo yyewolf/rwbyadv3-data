@@ -3,6 +3,8 @@ name: Bolva Wolfmoth
 type: character
 team: ""
 categories: [OC Contest (Team WWZA)]
+credits:
+  author: '月蚀 #9999'
 base_stats:
   health: 160
   aura: 80

@@ -3,6 +3,8 @@ name: Sun Wukong
 type: character
 team: SSSN
 categories: [Team SSSN]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 165
   aura: 83

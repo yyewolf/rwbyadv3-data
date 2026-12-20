@@ -3,6 +3,8 @@ name: Glynda Goodwitch
 type: character
 team: ""
 categories: [Ozpin]
+credits:
+  image_author: RWBY Amity Arena
 base_stats:
   health: 160
   aura: 80

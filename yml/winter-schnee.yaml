@@ -3,6 +3,8 @@ name: Winter Schnee
 type: character
 team: ""
 categories: [Schnee Family]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 170
   aura: 85
@@ -55,9 +57,21 @@ variants:
   - id: winter-schnee/easter
     name: Winter Schnee Easter Edition
     categories: [Schnee Family, Easter]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: winter-schnee/summer
     name: Winter Schnee Summer Edition
     categories: [Schnee Family, Summer]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: winter-schnee/summer-v2
     name: Winter Schnee Summer V2 Edition
     categories: [Schnee Family, Summer V2]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ

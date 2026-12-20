@@ -3,6 +3,8 @@ name: Higanbana Waitress
 type: character
 team: ""
 categories: [Random]
+credits:
+  image_author: ExtremeSoda
 base_stats:
   health: 150
   aura: 75

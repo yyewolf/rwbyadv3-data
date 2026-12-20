@@ -3,6 +3,8 @@ name: Tock
 type: character
 team: ""
 categories: [Salem's Inner Circle]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 172
   aura: 86

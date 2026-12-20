@@ -3,6 +3,8 @@ name: Summer Rose
 type: character
 team: STRQ
 categories: [Team STRQ]
+credits:
+  image_author: いえすぱ
 base_stats:
   health: 150
   aura: 75

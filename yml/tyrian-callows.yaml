@@ -3,6 +3,8 @@ name: Tyrian Callows
 type: character
 team: ""
 categories: [Salem's Inner Circle]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 185
   aura: 93

@@ -3,6 +3,8 @@ name: James Ironwood
 type: character
 team: ""
 categories: [Headmasters]
+credits:
+  image_author: RWBY Amity Arena
 base_stats:
   health: 190
   aura: 95

@@ -3,6 +3,8 @@ name: Jaune Arc
 type: character
 team: JNPR
 categories: [Team JNPR]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 200
   aura: 100

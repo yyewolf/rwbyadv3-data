@@ -3,6 +3,8 @@ name: Hazel Rainart
 type: character
 team: ""
 categories: [Salem's Inner Circle]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 190
   aura: 95

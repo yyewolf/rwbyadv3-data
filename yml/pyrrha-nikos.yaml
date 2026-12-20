@@ -3,6 +3,8 @@ name: Pyrrha Nikos
 type: character
 team: JNPR
 categories: [Team JNPR]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 200
   aura: 100
@@ -69,12 +71,22 @@ variants:
   - id: pyrrha-nikos/summer
     name: Pyrrha Nikos Summer Edition
     categories: [Team JNPR, Summer]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: pyrrha-nikos/summer-v2
     name: Pyrrha Nikos Summer V2 Edition
     categories: [Team JNPR, Summer V2]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: pyrrha-nikos/valentines-day
     name: Pyrrha Nikos Valentine's Day Edition
     categories: [Team JNPR, Valentine's Day]
   - id: pyrrha-nikos/xmas
     name: Pyrrha Nikos Christmas Edition
     categories: [Team JNPR, Christmas]
+    credits:
+      image_author: いえすぱ

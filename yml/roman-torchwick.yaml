@@ -3,6 +3,8 @@ name: Roman Torchwick
 type: character
 team: ""
 categories: [Cinder's Faction]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 190
   aura: 95

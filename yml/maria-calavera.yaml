@@ -3,6 +3,8 @@ name: Maria Calavera
 type: character
 team: ""
 categories: ["/"]
+credits:
+  image_author: RWBY Amity Arena
 base_stats:
   health: 175
   aura: 88

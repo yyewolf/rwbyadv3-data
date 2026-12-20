@@ -3,6 +3,8 @@ name: Vine Zeki
 type: character
 team: ""
 categories: [Ace Operatives]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 170
   aura: 85

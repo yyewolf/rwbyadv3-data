@@ -3,6 +3,8 @@ name: Qrow Branwen
 type: character
 team: STRQ
 categories: [Team STRQ]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 180
   aura: 90

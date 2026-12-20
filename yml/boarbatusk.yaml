@@ -3,6 +3,8 @@ name: Boarbatusk
 type: grimm
 team: Grimm
 categories: [Grimm, Classic]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 190
   aura: 95

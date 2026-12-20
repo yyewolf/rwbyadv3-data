@@ -3,6 +3,8 @@ name: Kobalt
 type: character
 team: FNKI
 categories: [Team FNKI]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 160
   aura: 80

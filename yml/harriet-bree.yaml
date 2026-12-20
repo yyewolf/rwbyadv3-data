@@ -3,6 +3,8 @@ name: Harriet Bree
 type: character
 team: ""
 categories: [Ace Operatives]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 175
   aura: 88

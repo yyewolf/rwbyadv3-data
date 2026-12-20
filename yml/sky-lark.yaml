@@ -3,6 +3,8 @@ name: Sky Lark
 type: character
 team: CRDL
 categories: [Team CRDL]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 185
   aura: 93

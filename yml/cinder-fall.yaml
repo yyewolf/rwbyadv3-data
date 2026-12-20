@@ -3,6 +3,8 @@ name: Cinder Fall
 type: character
 team: ""
 categories: [Cinder's Faction]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 182
   aura: 91

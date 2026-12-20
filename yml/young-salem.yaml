@@ -3,6 +3,8 @@ name: Young Salem
 type: character
 team: ""
 categories: [Salem's Inner Circle]
+credits:
+  image_author: RoosterTeeth Anim.
 base_stats:
   health: 160
   aura: 80

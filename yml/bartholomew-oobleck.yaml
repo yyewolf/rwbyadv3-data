@@ -3,6 +3,8 @@ name: Bartholomew Oobleck
 type: character
 team: ""
 categories: [Teachers]
+credits:
+  image_author: RWBY Amity Arena
 base_stats:
   health: 180
   aura: 90

@@ -3,6 +3,8 @@ name: Dew Gayl
 type: character
 team: NDGO
 categories: [Team NDGO]
+credits:
+  image_author: いえすぱ
 base_stats:
   health: 140
   aura: 70

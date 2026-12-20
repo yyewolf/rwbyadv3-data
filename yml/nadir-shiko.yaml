@@ -3,6 +3,8 @@ name: Nadir Shiko
 type: character
 team: ABRN
 categories: [Team ABRN]
+credits:
+  image_author: doodlebugarts
 base_stats:
   health: 175
   aura: 88

@@ -3,6 +3,8 @@ name: Melanie Malachite
 type: character
 team: ""
 categories: [Junior's Club]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 148
   aura: 74
@@ -55,6 +57,12 @@ variants:
   - id: melanie-malachite/summer
     name: Melanie Malachite Summer Edition
     categories: [Junior's Club, Summer]
+    credits:
+      image_author: |-
+        Rooster Teeth Anim.
+        いえすぱ
   - id: melanie-malachite/xmas
     name: Melanie Malachite Christmas Edition
     categories: [Junior's Club, Christmas]
+    credits:
+      image_author: いえすぱ

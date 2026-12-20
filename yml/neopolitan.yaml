@@ -3,6 +3,8 @@ name: Neopolitan
 type: character
 team: ""
 categories: [Cinder's Faction]
+credits:
+  image_author: Rooster Teeth Anim.
 base_stats:
   health: 187
   aura: 94
@@ -55,15 +57,25 @@ variants:
   - id: neopolitan/cny
     name: Neopolitan Chinese New Year Edition
     categories: [Cinder's Faction, Chinese New Year]
+    credits:
+      image_author: いえすぱ
   - id: neopolitan/easter
     name: Neopolitan Easter Edition
     categories: [Cinder's Faction, Easter]
+    credits:
+      image_author: いえすぱ
   - id: neopolitan/halloween-v2
     name: Neopolitan Halloween V2 Edition
     categories: [Cinder's Faction, Halloween V2]
+    credits:
+      image_author: いえすぱ
   - id: neopolitan/summer
     name: Neopolitan Summer Edition
     categories: [Cinder's Faction, Summer]
+    credits:
+      image_author: いえすぱ
   - id: neopolitan/xmas
     name: Neopolitan Christmas Edition
     categories: [Cinder's Faction, Christmas]
+    credits:
+      image_author: いえすぱ

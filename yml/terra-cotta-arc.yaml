@@ -3,6 +3,8 @@ name: Terra Cotta-Arc
 type: character
 team: ""
 categories: [Arc]
+credits:
+  image_author: RoosterTeeth Anim.
 base_stats:
   health: 160
   aura: 80

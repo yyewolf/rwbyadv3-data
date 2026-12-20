@@ -3,6 +3,8 @@ name: Ozma
 type: character
 team: ""
 categories: [Ozpin]
+credits:
+  image_author: RoosterTeeth Anim.
 base_stats:
   health: 180
   aura: 90

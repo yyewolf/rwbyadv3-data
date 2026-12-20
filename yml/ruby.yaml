@@ -3,6 +3,8 @@ name: Ruby Rose
 type: character
 team: RWBY
 categories: [Team RWBY]
+credits:
+  image_author: '@Hentaking'
 base_stats:
   health: 175
   aura: 90
@@ -53,3 +55,7 @@ variants:
   - id: ruby/summer
     name: Ruby Rose Summer Edition
     categories: [Team RWBY, Summer]
+    credits:
+      image_author: |-
+        @Hentaking
+        いえすぱ
