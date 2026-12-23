@@ -36,6 +36,7 @@ attacks:
   - id: feral_nova
     name: Feral Nova
     kind: melee
+    clash: ranged
     power: 56
     speed: 0
     stun: 44

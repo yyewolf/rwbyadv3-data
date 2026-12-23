@@ -23,6 +23,7 @@ attacks:
   - id: large_sickles
     name: Large Sickles
     kind: melee
+    clash: dash
     power: 58
     speed: 29
     stun: 18

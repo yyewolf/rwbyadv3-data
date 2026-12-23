@@ -29,6 +29,7 @@ attacks:
   - id: surprise
     name: Surprise !
     kind: melee
+    clash: ranged
     power: 72
     speed: 22
     stun: 42

@@ -23,6 +23,7 @@ attacks:
   - id: boomerang
     name: Boomerang
     kind: melee
+    clash: ranged
     power: 56
     speed: 31
     stun: 28
@@ -30,6 +31,7 @@ attacks:
   - id: lance
     name: Lance
     kind: melee
+    clash: dash
     power: 43
     speed: 27
     stun: 35

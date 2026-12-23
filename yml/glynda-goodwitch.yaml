@@ -23,6 +23,7 @@ attacks:
   - id: weather_manipulation
     name: Weather Manipulation
     kind: melee
+    clash: ranged
     power: 69
     speed: 26
     stun: 25
@@ -35,6 +36,7 @@ attacks:
   - id: levitate
     name: Levitate
     kind: melee
+    clash: dash
     power: 61
     speed: 25
     stun: 36

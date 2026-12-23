@@ -23,6 +23,7 @@ attacks:
   - id: curved_blades
     name: Curved Blades
     kind: melee
+    clash: dash
     power: 48
     speed: 0
     stun: 30

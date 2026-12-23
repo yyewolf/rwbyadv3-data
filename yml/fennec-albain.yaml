@@ -22,6 +22,7 @@ attacks:
   - id: double_daggers
     name: Double daggers!
     kind: melee
+    clash: dash
     power: 69
     speed: 14
     stun: 24

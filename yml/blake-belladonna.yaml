@@ -36,6 +36,7 @@ attacks:
   - id: nova_burst
     name: Nova Burst
     kind: melee
+    clash: ranged
     power: 51
     speed: 12
     stun: 33

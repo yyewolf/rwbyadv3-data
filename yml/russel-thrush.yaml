@@ -30,6 +30,7 @@ attacks:
   - id: quick_slash
     name: Quick Slash
     kind: melee
+    clash: dash
     power: 66
     speed: 31
     stun: 18

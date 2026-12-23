@@ -23,6 +23,7 @@ attacks:
   - id: sand_arch
     name: Sand Arch
     kind: melee
+    clash: dash
     power: 50
     speed: 28
     stun: 12

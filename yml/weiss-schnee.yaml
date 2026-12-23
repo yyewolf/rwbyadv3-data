@@ -25,6 +25,7 @@ attacks:
   - id: parade
     name: Parade
     kind: melee
+    clash: ranged
     power: 59
     speed: 54
     stun: 48

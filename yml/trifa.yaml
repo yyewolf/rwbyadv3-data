@@ -16,12 +16,14 @@ attacks:
   - id: cobweb
     name: Cobweb
     kind: melee
+    clash: ranged
     power: 70
     speed: 21
     stun: 25
   - id: venomous_bite
     name: Venomous Bite
     kind: melee
+    clash: dash
     power: 83
     speed: 18
     stun: 17

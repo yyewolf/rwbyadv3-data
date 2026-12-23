@@ -23,6 +23,7 @@ attacks:
   - id: clones
     name: Clones
     kind: melee
+    clash: dash
     power: 83
     speed: 0
     stun: 30

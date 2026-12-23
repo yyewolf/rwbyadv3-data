@@ -16,6 +16,7 @@ attacks:
   - id: arrogant_look
     name: Arrogant Look
     kind: melee
+    clash: ranged
     power: 62
     speed: 26
     stun: 24
@@ -23,6 +24,7 @@ attacks:
   - id: cold_greeting
     name: Cold Greeting
     kind: melee
+    clash: dash
     power: 66
     speed: 29
     stun: 28

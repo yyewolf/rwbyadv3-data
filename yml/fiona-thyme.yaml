@@ -23,6 +23,7 @@ attacks:
   - id: bayonet
     name: Bayonet
     kind: melee
+    clash: ranged
     power: 64
     speed: 23
     stun: 20
@@ -30,6 +31,7 @@ attacks:
   - id: swift_strike
     name: Swift Strike
     kind: melee
+    clash: dash
     power: 56
     speed: 30
     stun: 13

@@ -30,6 +30,7 @@ attacks:
   - id: hard_pound
     name: Hard Pound
     kind: melee
+    clash: dash
     power: 67
     speed: 4
     stun: 33

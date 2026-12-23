@@ -18,6 +18,7 @@ attacks:
   - id: skull_cracker
     name: Skull cracker
     kind: melee
+    clash: dash
     power: 56
     speed: 12
     stun: 42

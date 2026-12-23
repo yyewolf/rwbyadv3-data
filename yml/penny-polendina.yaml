@@ -23,6 +23,7 @@ attacks:
   - id: gotcha
     name: Gotcha!
     kind: melee
+    clash: dash
     power: 67
     speed: 28
     stun: 18

@@ -16,6 +16,7 @@ attacks:
   - id: flash_slash
     name: Flash Slash
     kind: melee
+    clash: dash
     power: 54
     speed: 42
     stun: 12
@@ -30,6 +31,7 @@ attacks:
   - id: cross
     name: Cross
     kind: melee
+    clash: ranged
     power: 61
     speed: 21
     stun: 21

@@ -16,6 +16,7 @@ attacks:
   - id: ballet_knives
     name: Ballet Knives
     kind: melee
+    clash: ranged
     power: 82
     speed: 42
     stun: 23
@@ -37,6 +38,7 @@ attacks:
   - id: assault
     name: Assault
     kind: melee
+    clash: dash
     power: 56
     speed: 18
     stun: 21

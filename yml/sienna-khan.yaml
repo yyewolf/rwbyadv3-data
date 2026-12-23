@@ -23,6 +23,7 @@ attacks:
   - id: grab
     name: Grab
     kind: melee
+    clash: dash
     power: 56
     speed: 14
     stun: 34

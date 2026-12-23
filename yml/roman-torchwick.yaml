@@ -36,6 +36,7 @@ attacks:
   - id: guess_who
     name: Guess who?
     kind: melee
+    clash: dash
     power: 70
     speed: 31
     stun: 12

@@ -37,6 +37,7 @@ attacks:
   - id: reap
     name: Reap
     kind: melee
+    clash: ranged
     power: 43
     speed: 12
     stun: 33

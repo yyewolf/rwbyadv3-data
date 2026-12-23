@@ -16,12 +16,14 @@ attacks:
   - id: lotus_attack
     name: Lotus Attack
     kind: melee
+    clash: dash
     power: 54
     speed: 54
     cooldown: 2
   - id: blossom_spirit
     name: Blossom Spirit
     kind: melee
+    clash: ranged
     power: 85
     speed: 13
     stun: 40

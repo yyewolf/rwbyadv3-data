@@ -30,6 +30,7 @@ attacks:
   - id: lily_smash
     name: Lily Smash
     kind: melee
+    clash: dash
     power: 83
     speed: 11
     stun: 21

@@ -23,6 +23,7 @@ attacks:
   - id: timewinder
     name: Timewinder
     kind: melee
+    clash: ranged
     power: 46
     speed: 38
     stun: 32
@@ -36,6 +37,7 @@ attacks:
   - id: rewind
     name: Rewind
     kind: melee
+    clash: dash
     power: 77
     speed: 29
     stun: 12

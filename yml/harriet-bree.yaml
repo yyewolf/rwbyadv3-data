@@ -23,6 +23,7 @@ attacks:
   - id: electric_speed
     name: Electric Speed
     kind: melee
+    clash: dash
     power: 58
     speed: 34
     stun: 32
@@ -30,6 +31,7 @@ attacks:
   - id: wombo_combo
     name: Wombo Combo
     kind: melee
+    clash: ranged
     power: 66
     speed: 56
     stun: 21

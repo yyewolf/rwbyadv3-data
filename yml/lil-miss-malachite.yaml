@@ -16,6 +16,7 @@ attacks:
   - id: a_beer_plz
     name: A beer plz!
     kind: melee
+    clash: ranged
     power: 77
     speed: 19
     stun: 24
@@ -28,6 +29,7 @@ attacks:
   - id: bodyguards
     name: Bodyguards!
     kind: melee
+    clash: dash
     power: 72
     speed: 19
     stun: 22

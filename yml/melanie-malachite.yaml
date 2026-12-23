@@ -23,6 +23,7 @@ attacks:
   - id: backflip_slash
     name: Backflip Slash
     kind: melee
+    clash: dash
     power: 61
     speed: 0
     stun: 32
@@ -36,6 +37,7 @@ attacks:
   - id: low_kick
     name: Low Kick
     kind: melee
+    clash: ranged
     power: 56
     speed: 0
     stun: 44

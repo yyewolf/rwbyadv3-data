@@ -36,6 +36,7 @@ attacks:
   - id: slash_of_death
     name: Slash of Death
     kind: melee
+    clash: dash
     power: 77
     speed: 15
     stun: 21

@@ -29,6 +29,7 @@ attacks:
   - id: your_death
     name: Your Death
     kind: melee
+    clash: dash
     power: 74
     speed: 21
     stun: 18

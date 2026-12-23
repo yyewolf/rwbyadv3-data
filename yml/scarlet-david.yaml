@@ -16,6 +16,7 @@ attacks:
   - id: grapple_hook
     name: Grapple Hook
     kind: melee
+    clash: ranged
     power: 40
     speed: 14
     stun: 31
@@ -36,6 +37,7 @@ attacks:
   - id: cutlass
     name: Cutlass
     kind: melee
+    clash: dash
     power: 75
     speed: 12
     stun: 36

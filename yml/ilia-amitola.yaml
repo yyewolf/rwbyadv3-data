@@ -16,6 +16,7 @@ attacks:
   - id: spinning_blade
     name: Spinning Blade
     kind: melee
+    clash: dash
     power: 58
     speed: 26
     stun: 23

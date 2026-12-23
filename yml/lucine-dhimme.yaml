@@ -36,6 +36,7 @@ attacks:
   - id: lash
     name: Lash
     kind: melee
+    clash: ranged
     power: 70
     speed: 14
     stun: 18

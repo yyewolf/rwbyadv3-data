@@ -16,11 +16,13 @@ attacks:
   - id: slash
     name: Wilt
     kind: melee
+    clash: ranged
     power: 80
     speed: 10
   - id: draw
     name: Quick Draw
     kind: melee
+    clash: dash
     power: 55
     speed: 25
     stun: 20

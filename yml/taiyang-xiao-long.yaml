@@ -29,6 +29,7 @@ attacks:
   - id: smash
     name: Smash !
     kind: melee
+    clash: ranged
     power: 67
     speed: 0
     stun: 17

@@ -16,6 +16,7 @@ attacks:
   - id: kick
     name: Kick
     kind: melee
+    clash: dash
     power: 66
     speed: 11
     stun: 62
@@ -30,6 +31,7 @@ attacks:
   - id: replica_slash
     name: Replica Slash
     kind: melee
+    clash: ranged
     power: 51
     speed: 31
     stun: 20

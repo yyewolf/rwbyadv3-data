@@ -30,6 +30,7 @@ attacks:
   - id: pierce
     name: Pierce
     kind: melee
+    clash: dash
     power: 53
     speed: 12
     stun: 26

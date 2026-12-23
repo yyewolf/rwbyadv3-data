@@ -37,6 +37,7 @@ attacks:
   - id: angry_jolt
     name: Angry Jolt
     kind: melee
+    clash: dash
     power: 40
     speed: 15
     stun: 8

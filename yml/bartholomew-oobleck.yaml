@@ -16,6 +16,7 @@ attacks:
   - id: flamethrower
     name: Flamethrower
     kind: ranged
+    clash: melee
     power: 82
     speed: 12
     stun: 18
@@ -35,6 +36,7 @@ attacks:
   - id: go_zwei_go
     name: Go Zwei Go!
     kind: melee
+    clash: dash
     power: 74
     speed: 25
     stun: 24

@@ -23,6 +23,7 @@ attacks:
   - id: guandao_mode
     name: Guandao Mode
     kind: melee
+    clash: dash
     power: 54
     speed: 15
     stun: 20
@@ -30,6 +31,7 @@ attacks:
   - id: rifle_mode
     name: Rifle Mode
     kind: melee
+    clash: ranged
     power: 48
     speed: 25
     stun: 25

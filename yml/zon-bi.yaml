@@ -16,6 +16,7 @@ attacks:
   - id: jump_rope_rampage
     name: Jump Rope Rampage
     kind: melee
+    clash: dash
     power: 83
     speed: 14
     stun: 15
@@ -30,6 +31,7 @@ attacks:
   - id: whirlwind
     name: Whirlwind !
     kind: melee
+    clash: ranged
     power: 56
     speed: 28
     stun: 31

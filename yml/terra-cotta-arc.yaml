@@ -28,6 +28,7 @@ attacks:
   - id: moonfall
     name: Moonfall
     kind: melee
+    clash: ranged
     power: 67
     speed: 26
     stun: 24

@@ -16,6 +16,7 @@ attacks:
   - id: revenge
     name: Revenge
     kind: melee
+    clash: dash
     power: 75
     speed: 25
     stun: 32
@@ -30,6 +31,7 @@ attacks:
   - id: salem_s_tears
     name: Salem's tears
     kind: melee
+    clash: ranged
     power: 61
     speed: 29
     stun: 40

@@ -36,6 +36,7 @@ attacks:
   - id: gloden_javelin
     name: Gloden Javelin
     kind: melee
+    clash: dash
     power: 58
     speed: 29
     stun: 23

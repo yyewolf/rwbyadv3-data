@@ -16,6 +16,7 @@ attacks:
   - id: persistent_look
     name: Persistent Look
     kind: melee
+    clash: ranged
     power: 61
     speed: 28
     stun: 28
@@ -36,6 +37,7 @@ attacks:
   - id: chic_kick
     name: Chic Kick
     kind: melee
+    clash: dash
     power: 69
     speed: 21
     stun: 16

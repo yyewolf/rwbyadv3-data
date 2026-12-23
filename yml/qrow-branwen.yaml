@@ -23,6 +23,7 @@ attacks:
   - id: croak
     name: Croak
     kind: melee
+    clash: dash
     power: 48
     speed: 24
     stun: 31

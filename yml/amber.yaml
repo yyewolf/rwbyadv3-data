@@ -16,6 +16,7 @@ attacks:
   - id: falling_leaves
     name: Falling Leaves
     kind: melee
+    clash: dash
     power: 86
     speed: 15
     stun: 18

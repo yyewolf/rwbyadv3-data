@@ -29,6 +29,7 @@ attacks:
   - id: rive
     name: Rive
     kind: melee
+    clash: dash
     power: 51
     speed: 0
     stun: 12

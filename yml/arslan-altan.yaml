@@ -16,6 +16,7 @@ attacks:
   - id: rope_dart
     name: Rope Dart
     kind: melee
+    clash: ranged
     power: 46
     speed: 0
     stun: 44
@@ -36,6 +37,7 @@ attacks:
   - id: launching_stab
     name: Launching Stab
     kind: melee
+    clash: dash
     power: 66
     speed: 0
     stun: 19

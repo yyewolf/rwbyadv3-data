@@ -16,6 +16,7 @@ attacks:
   - id: frenzy_strikes
     name: Frenzy Strikes
     kind: melee
+    clash: dash
     power: 69
     speed: 54
     stun: 8

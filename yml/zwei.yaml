@@ -16,6 +16,7 @@ attacks:
   - id: pat_pat
     name: Pat pat
     kind: melee
+    clash: dash
     power: 56
     speed: 32
     stun: 20
@@ -31,6 +32,7 @@ attacks:
   - id: distant_woofing
     name: Distant woofing
     kind: melee
+    clash: ranged
     power: 67
     speed: 31
     stun: 5

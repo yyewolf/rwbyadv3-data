@@ -28,12 +28,14 @@ attacks:
   - id: bah
     name: Bah
     kind: melee
+    clash: ranged
     power: 67
     speed: 21
     stun: 25
   - id: boohoo
     name: Boohoo
     kind: melee
+    clash: dash
     power: 61
     speed: 21
     stun: 26

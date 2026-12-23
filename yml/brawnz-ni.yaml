@@ -29,6 +29,7 @@ attacks:
   - id: claw_eruption
     name: Claw Eruption
     kind: melee
+    clash: ranged
     power: 34
     speed: 0
     stun: 54

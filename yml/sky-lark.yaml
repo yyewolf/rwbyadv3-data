@@ -30,6 +30,7 @@ attacks:
   - id: crippling_strike
     name: Crippling Strike
     kind: melee
+    clash: dash
     power: 54
     speed: 21
     stun: 22

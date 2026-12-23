@@ -23,6 +23,7 @@ attacks:
   - id: haymaker
     name: Haymaker
     kind: melee
+    clash: dash
     power: 50
     speed: 36
     stun: 32
@@ -36,6 +37,7 @@ attacks:
   - id: smash
     name: SMASH
     kind: melee
+    clash: ranged
     power: 69
     speed: 30
     stun: 10

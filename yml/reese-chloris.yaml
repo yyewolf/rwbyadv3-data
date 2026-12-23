@@ -23,6 +23,7 @@ attacks:
   - id: bludgeon
     name: Bludgeon
     kind: melee
+    clash: dash
     power: 46
     speed: 28
     stun: 31

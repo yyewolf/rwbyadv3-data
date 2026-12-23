@@ -36,6 +36,7 @@ attacks:
   - id: never_miss_a_beat
     name: Never Miss a Beat
     kind: melee
+    clash: ranged
     power: 56
     speed: 15
     stun: 32

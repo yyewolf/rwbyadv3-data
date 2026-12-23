@@ -16,6 +16,7 @@ attacks:
   - id: repeaters
     name: Repeaters
     kind: melee
+    clash: ranged
     power: 70
     speed: 25
     stun: 21
@@ -29,6 +30,7 @@ attacks:
   - id: summer_assaults
     name: Summer-Assaults
     kind: melee
+    clash: dash
     power: 75
     speed: 19
     stun: 22

@@ -16,6 +16,7 @@ attacks:
   - id: rose_petal
     name: Rose Petal
     kind: melee
+    clash: dash
     power: 77
     speed: 27
     stun: 14
@@ -23,6 +24,7 @@ attacks:
   - id: silver_eyes
     name: Silver Eyes
     kind: melee
+    clash: ranged
     power: 74
     speed: 18
     stun: 24

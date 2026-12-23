@@ -30,6 +30,7 @@ attacks:
   - id: wink_wink
     name: Wink Wink
     kind: melee
+    clash: dash
     power: 42
     speed: 19
     stun: 35

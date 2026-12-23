@@ -21,6 +21,7 @@ attacks:
   - id: shock_strike
     name: Shock Strike
     kind: melee
+    clash: ranged
     power: 40
     speed: 25
     stun: 25

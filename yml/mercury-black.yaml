@@ -23,6 +23,7 @@ attacks:
   - id: flurry
     name: Flurry
     kind: melee
+    clash: dash
     power: 59
     speed: 31
     stun: 19
@@ -36,6 +37,7 @@ attacks:
   - id: cripple
     name: Cripple
     kind: melee
+    clash: ranged
     power: 70
     speed: 25
     stun: 24

@@ -16,6 +16,7 @@ attacks:
   - id: grappling_hook
     name: Grappling hook
     kind: melee
+    clash: dash
     power: 72
     speed: 3
     stun: 40
@@ -23,6 +24,7 @@ attacks:
   - id: fishing_pole
     name: Fishing Pole
     kind: melee
+    clash: ranged
     power: 45
     speed: 0
     stun: 35

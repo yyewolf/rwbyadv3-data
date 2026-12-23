@@ -16,12 +16,14 @@ attacks:
   - id: sidekick
     name: Sidekick
     kind: melee
+    clash: dash
     power: 54
     speed: 54
     cooldown: 2
   - id: piercing_eyes
     name: Piercing Eyes
     kind: melee
+    clash: ranged
     power: 85
     speed: 13
     stun: 40

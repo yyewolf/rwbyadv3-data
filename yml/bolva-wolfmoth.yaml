@@ -16,6 +16,7 @@ attacks:
   - id: gravity_boost
     name: Gravity Boost
     kind: melee
+    clash: dash
     power: 78
     speed: 12
     stun: 28

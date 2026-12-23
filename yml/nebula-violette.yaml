@@ -30,6 +30,7 @@ attacks:
   - id: pluton
     name: Pluton
     kind: melee
+    clash: dash
     power: 43
     speed: 5
     stun: 20

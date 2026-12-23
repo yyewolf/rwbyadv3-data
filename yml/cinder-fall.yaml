@@ -16,6 +16,7 @@ attacks:
   - id: fire_sword_slash
     name: "Fire Sword Slash \U0001F525"
     kind: ranged
+    clash: dash
     power: 85
     speed: 12
     stun: 24

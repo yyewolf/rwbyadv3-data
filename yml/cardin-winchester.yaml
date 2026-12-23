@@ -16,12 +16,14 @@ attacks:
   - id: explosive_strike
     name: Explosive Strike
     kind: melee
+    clash: ranged
     power: 54
     speed: 4
     stun: 45
   - id: low_slash
     name: Low slash
     kind: melee
+    clash: dash
     power: 62
     speed: 20
     stun: 12

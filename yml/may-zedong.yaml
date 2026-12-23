@@ -30,6 +30,7 @@ attacks:
   - id: hilt_slap
     name: Hilt slap
     kind: melee
+    clash: dash
     power: 61
     speed: 18
     stun: 23

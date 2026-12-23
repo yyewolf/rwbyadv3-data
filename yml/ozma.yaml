@@ -23,6 +23,7 @@ attacks:
   - id: aphrodite
     name: Aphrodite
     kind: melee
+    clash: ranged
     power: 78
     speed: 24
     stun: 18
@@ -30,6 +31,7 @@ attacks:
   - id: goodbye
     name: Goodbye.
     kind: melee
+    clash: dash
     power: 75
     speed: 21
     stun: 24

@@ -36,6 +36,7 @@ attacks:
   - id: party_starter
     name: Party Starter
     kind: melee
+    clash: dash
     power: 74
     speed: 14
     stun: 18
