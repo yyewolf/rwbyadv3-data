@@ -3,6 +3,7 @@ name: Penny Polendina
 type: character
 team: Penny
 categories: [Team Penny]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

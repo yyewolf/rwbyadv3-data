@@ -3,6 +3,7 @@ name: Russel Thrush
 type: character
 team: CRDL
 categories: [Team CRDL]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

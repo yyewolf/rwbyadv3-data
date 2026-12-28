@@ -3,6 +3,7 @@ name: May Marigold
 type: character
 team: ""
 categories: [Happy Huntresses]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

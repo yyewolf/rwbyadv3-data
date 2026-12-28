@@ -3,6 +3,7 @@ name: Peter Port
 type: character
 team: ""
 categories: [Teachers]
+lootable: false
 credits:
   image_author: RWBY Amity Arena
 base_stats:

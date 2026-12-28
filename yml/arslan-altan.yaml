@@ -3,6 +3,7 @@ name: Arslan Altan
 type: character
 team: ABRN
 categories: [Team ABRN]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

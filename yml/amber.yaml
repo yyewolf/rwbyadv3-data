@@ -3,6 +3,7 @@ name: Amber
 type: character
 team: ""
 categories: [Maiden]
+lootable: false
 credits:
   image_author: Amino Autumn Garnet
 base_stats:

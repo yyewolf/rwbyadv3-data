@@ -3,6 +3,7 @@ name: Nadir Shiko
 type: character
 team: ABRN
 categories: [Team ABRN]
+lootable: false
 credits:
   image_author: doodlebugarts
 base_stats:

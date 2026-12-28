@@ -3,6 +3,7 @@ name: Glynda Goodwitch
 type: character
 team: ""
 categories: [Ozpin]
+lootable: false
 credits:
   image_author: RWBY Amity Arena
 base_stats:

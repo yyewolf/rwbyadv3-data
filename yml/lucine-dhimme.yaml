@@ -3,6 +3,7 @@ name: Lucine Dhimme
 type: character
 team: ""
 categories: [OC Contest 2]
+lootable: false
 credits:
   author: Lacinyc#0912
 base_stats:

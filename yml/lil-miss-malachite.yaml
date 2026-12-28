@@ -3,6 +3,7 @@ name: Lil Miss Malachite
 type: character
 team: ""
 categories: ["/"]
+lootable: false
 credits:
   image_author: RoosterTeeth Anim.
 base_stats:

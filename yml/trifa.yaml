@@ -3,6 +3,7 @@ name: Trifa
 type: character
 team: ""
 categories: [White Fang]
+lootable: false
 credits:
   image_author: Zentics
 base_stats:

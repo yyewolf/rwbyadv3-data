@@ -3,6 +3,7 @@ name: Higanbana Waitress
 type: character
 team: ""
 categories: [Random]
+lootable: false
 credits:
   image_author: ExtremeSoda
 base_stats:

@@ -3,6 +3,7 @@ name: Sunset Phoe
 type: character
 team: ""
 categories: [OC Contest 2]
+lootable: false
 credits:
   author: deboo#9678
 base_stats:

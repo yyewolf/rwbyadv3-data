@@ -3,6 +3,7 @@ name: Maria Calavera
 type: character
 team: ""
 categories: ["/"]
+lootable: false
 credits:
   image_author: RWBY Amity Arena
 base_stats:

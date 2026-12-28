@@ -3,6 +3,7 @@ name: Ozma
 type: character
 team: ""
 categories: [Ozpin]
+lootable: false
 credits:
   image_author: RoosterTeeth Anim.
 base_stats:

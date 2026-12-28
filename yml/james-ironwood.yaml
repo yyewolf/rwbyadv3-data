@@ -3,6 +3,7 @@ name: James Ironwood
 type: character
 team: ""
 categories: [Headmasters]
+lootable: false
 credits:
   image_author: RWBY Amity Arena
 base_stats:

@@ -3,6 +3,7 @@ name: Queen Lancer
 type: grimm
 team: Grimm
 categories: [Grimm, Classic]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

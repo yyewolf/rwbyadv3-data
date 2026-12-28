@@ -3,6 +3,7 @@ name: Summer Rose
 type: character
 team: STRQ
 categories: [Team STRQ]
+lootable: false
 credits:
   image_author: いえすぱ
 base_stats:
