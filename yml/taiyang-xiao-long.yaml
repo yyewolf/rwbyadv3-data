@@ -3,6 +3,7 @@ name: Taiyang Xiao Long
 type: character
 team: STRQ
 categories: [Team STRQ]
+lootable: false
 credits:
   image_author: RoosterTeeth Anim.
 base_stats:

@@ -3,6 +3,7 @@ name: Cenitaur
 type: grimm
 team: Grimm
 categories: [Grimm, Limited]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

@@ -3,6 +3,7 @@ name: Saphron Cotta-Arc
 type: character
 team: ""
 categories: [Arc]
+lootable: false
 credits:
   image_author: RoosterTeeth Anim.
 base_stats:

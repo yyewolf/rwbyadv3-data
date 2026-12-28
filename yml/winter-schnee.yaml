@@ -3,6 +3,7 @@ name: Winter Schnee
 type: character
 team: ""
 categories: [Schnee Family]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

@@ -3,6 +3,7 @@ name: Reese Chloris
 type: character
 team: ABRN
 categories: [Team ABRN]
+lootable: false
 credits:
   image_author: '@mojojoj27827860'
 base_stats:

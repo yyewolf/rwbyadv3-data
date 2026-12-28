@@ -3,6 +3,7 @@ name: May Zedong
 type: character
 team: BRNZ
 categories: [Team BRNZ]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

@@ -3,6 +3,7 @@ name: Vine Zeki
 type: character
 team: ""
 categories: [Ace Operatives]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

@@ -3,6 +3,7 @@ name: Tock
 type: character
 team: ""
 categories: [Salem's Inner Circle]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

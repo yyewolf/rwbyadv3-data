@@ -3,6 +3,7 @@ name: Ivori
 type: character
 team: FNKI
 categories: [Team FNKI]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

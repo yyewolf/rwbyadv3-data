@@ -3,6 +3,7 @@ name: Corsac Albain
 type: character
 team: ""
 categories: [White Fang]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

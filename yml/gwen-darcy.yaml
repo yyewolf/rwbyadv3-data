@@ -3,6 +3,7 @@ name: Gwen Darcy
 type: character
 team: NDGO
 categories: [Team NDGO]
+lootable: false
 credits:
   image_author: kyoukohorimiya
 base_stats:

@@ -3,6 +3,7 @@ name: Neopolitan
 type: character
 team: ""
 categories: [Cinder's Faction]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

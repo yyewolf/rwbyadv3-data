@@ -3,6 +3,7 @@ name: Fox Alistair
 type: character
 team: CFVY
 categories: [Team CFVY]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

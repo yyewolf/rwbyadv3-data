@@ -3,6 +3,7 @@ name: Miltiades Malachite
 type: character
 team: ""
 categories: [Junior's Club]
+lootable: false
 credits:
   image_author: Rooster Teeth Anim.
 base_stats:

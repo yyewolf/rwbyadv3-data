@@ -3,6 +3,7 @@ name: Octavia Ember
 type: character
 team: NDGO
 categories: [Team NDGO]
+lootable: false
 credits:
   image_author: いえすぱ
 base_stats:
